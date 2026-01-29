@@ -1,0 +1,13 @@
+{
+  "name": "pms-dossier-pdf-converter",
+  "version": "1.0.0",
+  "description": "Converts PMS Interview Dossier MD to PDF using Puppeteer",
+  "main": "generate_pdf.js",
+  "scripts": {
+    "start": "node generate_pdf.js"
+  },
+  "dependencies": {
+    "markdown-it": "^14.1.0",
+    "puppeteer": "^23.0.0"
+  }
+}
