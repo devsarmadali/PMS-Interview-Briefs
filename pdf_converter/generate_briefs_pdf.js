@@ -8,8 +8,8 @@ const md = require('markdown-it')({
 const puppeteer = require('puppeteer');
 
 // Paths
-const inputFile = path.join(__dirname, '../PMS_CSS_Conceptual_Interview_Briefs.md');
-const outputFile = path.join(__dirname, '../PMS_CSS_Conceptual_Interview_Briefs.pdf');
+const inputFile = path.join(__dirname, '../Book_Interview_Briefs.md');
+const outputFile = path.join(__dirname, '../Book_Interview_Briefs.pdf');
 
 // Professional CSS Styling
 const css = `
@@ -19,76 +19,71 @@ const css = `
     body {
         font-family: 'Open Sans', sans-serif;
         font-size: 11pt;
-        line-height: 1.6;
-        color: #333;
+        line-height: 1.5;
+        color: #000000;
         margin: 0;
         padding: 0;
-        background-color: white;
+        background-color: #ffffff;
     }
 
     /* Headings */
     h1, h2, h3, h4, h5, h6 {
         font-family: 'Merriweather', serif;
-        color: #2c3e50;
-        margin-top: 1.5em;
+        color: #1a1a1a;
+        margin-top: 1em;
         margin-bottom: 0.5em;
         page-break-after: avoid;
     }
 
     h1 {
-        font-size: 24pt;
-        border-bottom: 3px solid #2c3e50;
-        padding-bottom: 0.3em;
-        margin-top: 0; /* Clear top margin for first element on page */
-        /* Force page break before major Tiers (H1), except the very first one */
-        page-break-before: always;
+        font-size: 20pt;
+        border-bottom: 2px solid #000;
+        padding-bottom: 0.2em;
     }
     h1:first-of-type {
-        page-break-before: auto;
+        margin-top: 0;
     }
 
     h2 {
         font-size: 16pt;
-        border-bottom: 1px solid #bdc3c7;
+        border-bottom: 1px solid #ccc;
         padding-bottom: 5px;
-        margin-top: 2em;
     }
 
     h3 {
         font-size: 12pt;
         font-weight: 700;
         text-transform: uppercase;
-        color: #34495e;
-        margin-top: 1.5em;
+        color: #333;
     }
 
     /* Body Text */
     p {
-        margin-bottom: 1em;
+        margin-bottom: 0.8em;
         text-align: justify;
     }
 
     /* Lists */
     ul, ol {
-        margin-bottom: 1em;
+        margin-top: 0;
+        margin-bottom: 0.8em;
         padding-left: 1.5em;
     }
     li {
-        margin-bottom: 0.4em;
+        margin-bottom: 0.3em;
     }
 
-    /* Blockquotes/Highlights */
+    /* Blockquotes - Removed Background, keeping border */
     blockquote {
         font-family: 'Merriweather', serif;
         font-style: italic;
-        color: #555;
-        background: #f4f6f7;
-        border-left: 5px solid #3498db;
-        margin: 1.5em 0;
-        padding: 1em 1.5em;
+        color: #333;
+        background: #ffffff;
+        border-left: 4px solid #000;
+        margin: 1em 0;
+        padding: 0.5em 1em;
     }
 
-    /* Interview Hooks Styling */
     blockquote p {
         margin: 0;
     }
@@ -98,26 +93,77 @@ const css = `
         font-weight: 700;
     }
 
-    /* Code Blocks (if any) */
+    /* Code - Removed Background */
     code {
-        background: #ecf0f1;
-        padding: 2px 5px;
-        border-radius: 3px;
+        background: #ffffff;
+        border: 1px solid #ddd;
+        padding: 1px 4px;
+        border-radius: 2px;
         font-family: 'Courier New', monospace;
+        font-size: 10pt;
     }
 
     /* Links */
     a {
-        color: #2980b9;
+        color: #0056b3;
         text-decoration: none;
     }
     
-    /* Horizontal Rule */
     hr {
         border: 0;
         height: 1px;
-        background: #bdc3c7;
-        margin: 3em 0;
+        background: #ccc;
+        margin: 1.5em 0;
+    }
+
+    /* Table Styling - Clean White */
+    table {
+        width: 100%;
+        border-collapse: collapse;
+        margin: 1em 0;
+        font-size: 10pt; /* Increased from 9pt */
+        page-break-inside: auto;
+    }
+    
+    thead {
+        display: table-header-group;
+    }
+    
+    tr {
+        page-break-inside: avoid;
+        page-break-after: auto;
+    }
+    
+    th, td {
+        border: 1px solid #000;
+        padding: 8px 12px;
+        text-align: left;
+        vertical-align: top;
+    }
+    
+    /* Table Headers - White Background, Bold Text */
+    th {
+        background-color: #ffffff;
+        color: #000;
+        font-family: 'Merriweather', serif;
+        font-weight: 900;
+        font-size: 10pt;
+        text-transform: uppercase;
+        border-bottom: 2px solid #000;
+    }
+    
+    /* Removed Zebra Striping */
+    tbody tr:nth-child(even) {
+        background-color: #ffffff;
+    }
+    
+    tbody tr:hover {
+        background-color: #fafafa;
+    }
+    
+    td:first-child {
+        font-weight: 700;
+        color: #000;
     }
 </style>
 `;
@@ -169,14 +215,14 @@ const css = `
             headerTemplate: '<div></div>',
             footerTemplate: `
                 <div style="font-size: 8px; font-family: sans-serif; color: #7f8c8d; margin: 0 auto; width: 100%; text-align: center;">
-                    PMS/CSS Conceptual Interview Briefs 2026 | Compiled by AI Research Agent | Page <span class="pageNumber"></span> of <span class="totalPages"></span>
+                    Book Interview Briefs 2026 | PMS Interview Preparation | Page <span class="pageNumber"></span> of <span class="totalPages"></span>
                 </div>
             `,
             margin: {
-                top: '2.5cm',
-                bottom: '2.5cm', // Space for footer
-                left: '2cm',
-                right: '2cm'
+                top: '0.5in',
+                bottom: '0.5in',
+                left: '0.5in',
+                right: '0.5in'
             }
         });
 

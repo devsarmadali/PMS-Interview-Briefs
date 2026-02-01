@@ -119,6 +119,54 @@ const css = `
         background: #bdc3c7;
         margin: 3em 0;
     }
+
+    /* Table Styling */
+    table {
+        width: 100%;
+        border-collapse: collapse;
+        margin: 1.5em 0;
+        font-size: 10pt;
+        page-break-inside: auto;
+    }
+    
+    thead {
+        display: table-header-group;
+    }
+    
+    tr {
+        page-break-inside: avoid;
+        page-break-after: auto;
+    }
+    
+    th, td {
+        border: 1px solid #bdc3c7;
+        padding: 8px 12px;
+        text-align: left;
+        vertical-align: top;
+    }
+    
+    th {
+        background-color: #2c3e50;
+        color: white;
+        font-family: 'Merriweather', serif;
+        font-weight: 700;
+        font-size: 9pt;
+        text-transform: uppercase;
+        letter-spacing: 0.5px;
+    }
+    
+    tbody tr:nth-child(even) {
+        background-color: #f8f9fa;
+    }
+    
+    tbody tr:hover {
+        background-color: #ecf0f1;
+    }
+    
+    td:first-child {
+        font-weight: 600;
+        color: #34495e;
+    }
 </style>
 `;
 
@@ -173,10 +221,10 @@ const css = `
                 </div>
             `,
             margin: {
-                top: '2.5cm',
-                bottom: '2.5cm', // Space for footer
-                left: '2cm',
-                right: '2cm'
+                top: '0.5in',
+                bottom: '0.5in',
+                left: '0.5in',
+                right: '0.5in'
             }
         });
 
