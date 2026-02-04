@@ -2,11 +2,15 @@
 
 ---
 
+<div style='page-break-after: always;'></div>
+
 ## MGT101 - Financial Accounting
 
 Recording Financial Information, Double Entry Bookkeeping System - Rules of Debit and Credit, Journalizing – Books of Original Entries, Main Ledger / General Ledger / Nominal Ledger (Book of secondary entries) and Trial Balance, Preparation of Financial Statements, Bank Reconciliation Statement, Accrual Accounting, Provision for Doubtful Debts and Allowable Discounts, Accounting For Fixed Assets and Depreciation, Rectification of Errors, Final Accounts with Adjustments, Manufacturing Account, Accounting For Inventories, Accounting For Partnership Firms, Company Financial Statements, Statement of Cash Flows
 
 ---
+
+<div style='page-break-after: always;'></div>
 
 ## ECO401 - Economics
 
@@ -14,11 +18,15 @@ Branches of Economics, Factors of Production, Economic System, Rational Choice a
 
 ---
 
+<div style='page-break-after: always;'></div>
+
 ## MGT111 - Introduction to Public Administration
 
 Introduction, Evolution of Public Administration, Classical School of Thoughts, Human Relations Schools, Power and Politics, History of Public Administration, Civil Service, Civil Service Reforms, 1973 Constitution of Pakistan, Structure of Government, Public and Private Administration, Organization Departmentalization, Power and Authority, Delegation of Authority, Planning, Planning Commission and Planning Development, Decision Making, Human Resource Management (HRM), Selection Process and Training, Performance Appraisal, Selection and Training and Public Organizations, Public Finance, Budget, Public Budget, National Finance Commission, Administrative Control, Audit, Motivation and Leadership, Team, Communication, District Administration, Devolution Plan, Political Reforms, New Public Management (NPM), Managerial Program Agenda
 
 ---
+
+<div style='page-break-after: always;'></div>
 
 ## MGT211 - Introduction To Business
 
@@ -26,11 +34,15 @@ History and Introduction of Business Entrepreneurship, Ethics & Socially Respons
 
 ---
 
+<div style='page-break-after: always;'></div>
+
 ## STA301 - Statistics and Probability
 
 Introduction, Data Types, Frequency Distribution and Frequency Curves, Measures of Central Tendency, Measures of Dispersion, Chebycheve Inequality and Empirical Rule, The Five-Number Summary and Box and Whisker Plot, Coefficients of Skewness, Regression and Correlation, Set Theory, Permutations and Combinations, Definitions of Probability and Laws of Probability, Conditional Probability, Marginal Probability, Bayes Theorem, Discrete Random Variable, Distribution Function of a Discrete Random Variable, Continuous Probability Distribution, Bivariate Probability Distribution, Binomial Distribution, Hypergeometric Distribution, Poisson Distribution, Continuous Uniform Distribution, Normal Distribution, Sampling Distribution, Point Estimation, Interval Estimation, Confidence Interval, Hypothesis-Testing, Hypothesis-Testing regarding P (based on Z-statistic), Hypothesis Testing Regarding p1-p2, The Students t-distribution, Tests and Confidence Intervals based on the t-distribution, Hypothesis-Testing regarding Two Population Means, The Chi-square Distribution, The F-Distribution, Analysis of Variance, Experimental Design, Randomized Complete Block Design, LSD Test, Goodness of fit test, P-Value
 
 ---
+
+<div style='page-break-after: always;'></div>
 
 ## MGT401 - Financial Accounting II
 
@@ -53,11 +65,15 @@ Introduction, Data Types, Frequency Distribution and Frequency Curves, Measures 
 
 ---
 
+<div style='page-break-after: always;'></div>
+
 ## ECO402 - Microeconomics
 
 Introduction to Micro Economics, Factors of Production, Real versus Nominal Prices, Changes in Market Equilibrium, Elasticities of Supply and Demand, Consumer Behavior, Consumer Preferences, Marginal Utility and Consumer Choice, Review of Consumer Equilibrium, Income & Substitution Effects, Aggregate Demand, Risk Analysis, Preferences Toward Risk, Reducing Risk, The Technology of Production, Production with two variable inputs, Measuring Cost, A Firm's Short Run Costs, Cost in the Long Run, Production with Two Outputs, Perfectly Competitive Markets, Choosing Output in Short Run, The Short-Run Market Supply Curve, Long-Run Competitive Equilibrium, The Industry's Long-Run Supply Curve, The Efficiency of a Competitive Market, Price Supports, Import Quotas and Tariffs, Perfect Competition, Profit Maximization under Monopoly, Monopoly, Sources of Monopoly Power, Monopsony Power, Second-Degree Price Discrimination, The Two Part Tariff, Bundling, Monopolistic Competition, Oligopoly, The Prisoners' Dilemma, Competitive Factor Markets, Factor Markets with Monopoly Power
 
 ---
+
+<div style='page-break-after: always;'></div>
 
 ## MGT502 - Organizational Behaviour
 
@@ -65,11 +81,15 @@ Organizational Behavior, Organization - the Important Component, Understanding t
 
 ---
 
+<div style='page-break-after: always;'></div>
+
 ## MGT503 - Principles of Management
 
 Introduction, Management and Managers, Managerial Roles in Organizations, Managerial Levels and Skills, Management Ideas: Yesterday and Today, Classical View of Management, Administrative View of Management, Behavioral Theories of Management, Quantitative, Contemporary and Emerging Views of Management, System's View of Management and Organization, Analyzing Organizational Environment and Understanding Organizational Culture, 21st Century Management Trends, Understanding Global Environment, Decision Making and Decision Taking, Rational Decision Making, Nature and Types of Managerial Decisions, Non Rational Decision Making, Group Decision Making and Creativity, Planning and Decision Aids, Planning: Functions & Benefits, Planning Process and Goal Levels, Management by Objective (MBO), Strategic Management, Levels of Strategies, Porter's Model and Strategy Development (BCG) and Implementation, Entrepreneurship Management, Organizing, Job Design/Specialization and Departmentalization, Span of Command, Centralization vs Decentralization and Line vs Staff Authority, Organizational Design and Organic vs Mechanistic vs Virtual Structures, Leading and Leadership, Maslow's Needs Theory and its Analysis, Other Need and Cognitive Theories of Motivation, Expectancy, Goal Setting and Re-enforcement Theories, Motivating Knowledge Professionals, Behavioral and Situational Models of Leadership, Strategic Leadership Models, Understanding Group Dynamics in Organizations, Group Concepts, Stages of Group Development and Team Effectiveness, Understanding Managerial Communication, Communication Networks and Channels, Effect of ICT on Managerial Communication, Controlling as a Management Function, Controlling Organizational Performance through Productivity and Quality
 
 ---
+
+<div style='page-break-after: always;'></div>
 
 ## MGT501 - Human Resource Management
 
@@ -77,17 +97,23 @@ Introduction to HRM, Essentials of Management, Organization and Components of Or
 
 ---
 
+<div style='page-break-after: always;'></div>
+
 ## ECO403 - Macroeconomics
 
 Introduction to Macro Economics, Principles of Macroeconomics, Importance of Macroeconomics & Economic Models, National Income Accounting, Closed Economy, Market Clearing Model, Components of Aggregate Demand, The Role of Government & Money and Inflation, Money and Inflation, The Open Economy, Issues in Unemployment, Economic Growth, Aggregate Demand and Aggregate Supply, Keynesian Theory of Income & Unemployment, IS-LM Framework, IS-LM Framework and Aggregate Demand, The Mundell-Fleming Model, The Three Models of Aggregate Supply, Inflation, Unemployment and The Phillips Curve, Government Debt, Consumption Theories, Investment Theories, Money & Banking
 
 ---
 
+<div style='page-break-after: always;'></div>
+
 ## ACC501 - Business Finance
 
 Introduction to HRM, Essentials of Management, Organization and Components of Organization, People and their Behavior, Individual VS. Group Behavior, Personnel Management to Human Resource Management, HRM in a Changing Environment, Workplace Diversity, Functions and Environment of HRM, Line and Staff Aspects of HRM, Legal Context of HR Decisions, Human Resource Planning (HRP), Strategic Planning and HRIS, Job Analysis, Job analysis Methods, Sources of Data, Problems with job analysis, HR Planning and Forecasting, Job Description & Specification, Sources of Recruitment, Selection, Selection Tests, Selection Process, Socialization, Training and Development, Maximizing Learning, Career Management, Performance, Performance Appraisal, Job Evaluation and Pricing, Compensation System, Benefits, Role of Money in Performance of Employees, Motivation, Occupation and Health & Safety, Stress Management, Communication In Organization, Trade Unions, Conflict and Negotiation, Power & Political Behavior, Employee Rights and Discipline, Employee Separations, Leadership, International Dimensions of HRM
 
 ---
+
+<div style='page-break-after: always;'></div>
 
 ## MGT603 - Strategic Management
 
@@ -130,11 +156,15 @@ Introduction to HRM, Essentials of Management, Organization and Components of Or
 
 ---
 
+<div style='page-break-after: always;'></div>
+
 ## ENG301 - Business Communication
 
 Introduction to Communication, Flow of Communication, Theories of Communication, The Process of Communication and Misconceptions, Barriers in Effective Communication, Non-verbal Communication, Non-verbal Communication Traits of Good Communicators, Principles of Business Communication, Concreteness, Consideration, Intercultural Communication, Individual Cultural Variables, Process of Preparing Effective Business Messages, The Appearance and Design of Business Messages, Communication through Technology, Basic Organizational Plans, Inquiries and General Requests, Letter Writing (Placing Orders), Letter Writing (Claim Letter), Letter Writing (Adjustment Letter), Collection Letter, Sales Letter, Memorandum and Circular, Minutes of the Meeting, Business Reports, Business Reports (Letter Reports), Business Reports (Formal Reports), Market Reports, Job Search and Employment, Resume Writing, Resume and Application Letter, Job Inquiry Letter and Interview, Process of Preparing the Interview, Oral Presentation, Language Practice and Negotiation Skill, Negotiation and Listening, Thesis Writing and Presentation, Research Methodology
 
 ---
+
+<div style='page-break-after: always;'></div>
 
 ## MCM401 - Fundamentals of Public Relations
 
@@ -184,6 +214,8 @@ Introduction to Communication, Flow of Communication, Theories of Communication,
 
 ---
 
+<div style='page-break-after: always;'></div>
+
 ## MGMT611 - Human Relations
 
 - Introduction to Human relations
@@ -222,6 +254,8 @@ Introduction to Communication, Flow of Communication, Theories of Communication,
 
 ---
 
+<div style='page-break-after: always;'></div>
+
 ## MGT201 - Financial Management
 
 1. Scope of Financial Management
@@ -240,11 +274,15 @@ Introduction to Communication, Flow of Communication, Theories of Communication,
 
 ---
 
+<div style='page-break-after: always;'></div>
+
 ## MGT301 - Principles of Marketing
 
 About the Course, Recommended Readings, How to Study?, Course Activities & Assessments, Marketing and My Life, What is Marketing?, Defining Marketing, Marketing Vocabulary, Marketing As Demand Management, Demand Situations, Marketing Orientations, Defining Marketing Management, Managing Customer Relationships, Capturing Customer Value, New Trends in Marketing, Changing Marketing Landscape, How Does Marketing Work?, The Marketing Environment, Marketing Micro Environment, Actors of Microenvironment, Publics, The Macroenvironment, Demographic Environment, Economic Environment, Natural Environment, Technological Environment, Political Environment, Cultural Environment, Responding to Environment, Organization & Marketing Strategy, Environment Analysis, Internal Analysis, Vision, Mission, Objectives, Business Portfolio, Portfolio Analysis (BCG Matrix), Product-Market Expansion Grid, Value Chain, Market Segmentation, Managing Marketing Strategy, Return on Marketing Investment, Managing Marketing Information, Internal data, How does Marketing Information System Work?, Marketing Research Process, Types of Research, Meaning of Data, Types of Research Techniques, Different Contact Methods for Data Collection, Consumer Buyer Behaviour
 
 ---
+
+<div style='page-break-after: always;'></div>
 
 ## MGT601 - SME Management
 
@@ -285,11 +323,15 @@ About the Course, Recommended Readings, How to Study?, Course Activities & Asses
 
 ---
 
+<div style='page-break-after: always;'></div>
+
 ## MGMT623 - Leadership & Team Management
 
 INTRODUCTION, ORGANIZATION THE STAGE FOR LEADERSHIP, FOCUSING ON PEOPLE: THE KEY TO SUCCESS, LEADERSHIP MANAGERS VS LEADERS, FOLLOWER-SHIP, LEADERSHIP PROCESS, LEADERSHIP THEORIES/APPROACHES, CONTINGENCY THEORIES OF LEADERSHIP, TRANSACTIONAL, CHARISMATIC AND TRANSFORMATIONAL LEADERSHIP, THE LEADER AS AN INDIVIDUAL, ATTITUDE-PERSONALITY, BIG FIVE MODEL, MYERS BRIGGS TYPE INDICATOR (MBTI), SITUATIONAL FACTORS, BECOMING A LEADER! WHAT DOES IT MEAN & HOW DO YOU GET IT?, LEADERSHIP POWER & INFLUENCE, LEADERSHIP AND EMPOWERMENT, MOTIVATION AT WORK, MOTIVATION AND LEADERSHIP, LEADERSHIP COMMUNICATION, GROUP & TEAM CONCEPT, TEAM DYNAMICS, BUILDING THE TEAM, A TEAM-BASED ORGANIZATION, TEAM DECISION MAKING, EFFECTIVE TEAM COMMUNICATION, CONFLICT IN TEAM, TRAINING/LEARNING OF TEAM, LEARNING ORGANIZATION, REWARDING & RECOGNIZING TEAMWORK, MANAGING/LEADING VIRTUAL TEAMS, EFFECTIVE TEAM MEETINGS, LEADING TEAM, STRATEGIC LEADERSHIP, LEADING CHANGE, CREATIVE LEADERSHIP, ETHICS IN LEADERSHIP, LOOKING AT THE FUTURE: WHAT COMES NEXT, TEAMWORK: LEARNING FROM NATURE
 
 ---
+
+<div style='page-break-after: always;'></div>
 
 ## MGMT625 - Change Management
 
@@ -297,17 +339,23 @@ Course Orientation, Benefits and Significance of Change Management, Kurt Lewin M
 
 ---
 
+<div style='page-break-after: always;'></div>
+
 ## MGT402 - Cost & Management Accounting
 
 Cost Classification and Cost Behavior, Financial Statements, Material, Control over Material, Accounting for Losses, Labor, Payroll and Incentives, Labor Turnover and Labor Efficiency Ratios, Factory overhead cost, Allocation and Apportionment of FOH Cost, Job Order Accounting System, Process Costing System, Costing/Valuation of Joint and By Products, Marginal and Absorption Costing, Cost – Volume – Profit Analysis, Break Even Analysis – Margin of Safety, Charts and Graphs, What Is a Budget? Types of Budget, Decision Making In Management Accounting
 
 ---
 
+<div style='page-break-after: always;'></div>
+
 ## MGT610 - Business Ethics
 
 Introduction, Theory of Ethical Relativism, Moral Developments and Moral Reasoning, Utilitarianism, Universalizability & Reversibility, Egalitarians' View, The Ethics of Care, Morality in International Contexts, Free Market & Planned Economy, Law of Nature, Free Markets and Utility: Adam Smith, Free Market Economy, Competition and the Market, Oligopolies and Public Policy, Forests and Biodiversity, Ethics & the Environment, The Ethics of Pollution control, Ethics of Care, The Ethics of Consumer - Production and Marketing, Consumers & Information, The contract view of business duties to consumers, The Due Care Theory, The social costs view of the manufacturers's duties, Advertising Ethics, Advertising and Self-Regulation, Consumer Privacy, Ethics of Job Discrimination
 
 ---
+
+<div style='page-break-after: always;'></div>
 
 ## PAD603 - Governance, Democracy and Society
 
@@ -359,11 +407,15 @@ Introduction, Theory of Ethical Relativism, Moral Developments and Moral Reasoni
 
 ---
 
+<div style='page-break-after: always;'></div>
+
 ## MGMT628 - Organizational Development
 
 The Challenge for Organizations, Evolution of OD, Organization Culture, Nature of Planned Change, Action Research Model, General Model of Planned Change, Creating a Climate for Change, OD Practitioner Skills and Activities, Diagnosing Organizations, Diagnosing Groups and Jobs, Collecting and Analyzing Diagnostic information, Designing Interventions, Leading and Managing Change, Evaluating and Institutionalizing Organization Development, Interpersonal and Group Process Approaches, Restructuring Organizations, Employee Involvement, Work Design, Performance Management, Developing and Assisting Members, Organization and Environment Relationships, Organization Transformation, Behavioral Approach, Seven Practices of Successful Organizations
 
 ---
+
+<div style='page-break-after: always;'></div>
 
 ## MGMT630 - Knowledge Management
 
@@ -371,11 +423,15 @@ Managing Intangible Resources and Knowledge Workers, Dynamics and Interconnected
 
 ---
 
+<div style='page-break-after: always;'></div>
+
 ## MGT613 - Production / Operations Management
 
 Introduction to production & operations Management, Competitiveness, Strategy and Productivity, Distinctive competencies, Productivity, The Decision Process, Forecasting, Product and Service Design, Reliability, Capacity Planning, Process Selection, Facilities Layouts, Design of Work Systems, Location Planning and Analysis, Management of Quality, Service Quality, Total Quality Management, Quality Control & Quality Assurance, Acceptance Sampling, Aggregate Planning, Inventory Management, Material requirements planning / Enterprise resource planning, Just in Time Production Systems, Supply Chain Management, Scheduling, Sequencing, Project Management, Waiting Lines
 
 ---
+
+<div style='page-break-after: always;'></div>
 
 ## PSY101 - Introduction to Psychology
 
@@ -383,11 +439,15 @@ What is Psychology?, Historical Roots of Modern Psychology, Schools of Thought, 
 
 ---
 
+<div style='page-break-after: always;'></div>
+
 ## STA630 - Research Methods
 
 Introduction, Definition & Value of Research, Scientific Method of Research & Its Special Features, Classification of Research, Theory and Research, Concepts, Variables and Types of Variables, Hypothesis Testing and Characteristics, Review of Literature, Conducting a Systematic Literature Review, Theoretical Framework, Problem Definition & Research Proposal, The Research Process, Ethical Issues in Research, Measurement of Concepts, Criteria for Good Measurement, Research Design, Survey Research, Intercept Interviews in Malls and other high-traffic area, Self-Administered Questionnaire, Tools for Data Collection, Pilot Testing of the Questionnaire, Interviewing, Sample & Sampling Terminology, Probability & Non-Probability Sampling, Types of Probability Sampling, Data Analysis, Data Transformation, Data Presentation, The Parts of the Table, Experimental Research, Non-Reactive Research, Use of Secondary Data, Qualitative Research: Observation Studies/Field Research, Historical Comparative Research, Focus Group Discussion, Report Writing, Referencing
 
 ---
+
+<div style='page-break-after: always;'></div>
 
 ## HRM624 - Conflict Management
 

@@ -45,6 +45,8 @@
 
 ---
 
+<div style='page-break-after: always;'></div>
+
 ## Book Title: Chopal (چوپال)
 
 ### 1. Basic Metadata
@@ -211,6 +213,8 @@ A: Qasmi was imprisoned in the 1950s and 1970s for his association with the Prog
 
 ---
 
+<div style='page-break-after: always;'></div>
+
 ## Book Title: Aab-e-Gum (آب گُم)
 
 ### 1. Basic Metadata
@@ -375,6 +379,8 @@ A: His humor is deeply rooted in Urdu's linguistic nuances, idiomatic expression
 5. The Wire India - Literary Analysis
 
 ---
+
+<div style='page-break-after: always;'></div>
 
 ## Book Title: Shahabnama (شہاب نامہ)
 
@@ -559,6 +565,8 @@ A: Readers should approach it as both memoir and literary work, recognizing that
 5. Scribd - Book Summaries and Analysis
 
 ---
+
+<div style='page-break-after: always;'></div>
 
 ## Book Title: Animal Farm
 
@@ -779,6 +787,8 @@ A: Orwell deliberately used simple, clear prose and the accessible fable form to
 
 ---
 
+<div style='page-break-after: always;'></div>
+
 ## Book Title: Pitras ke Mazameen (پطرس کے مضامین)
 
 ### 1. Basic Metadata
@@ -957,6 +967,8 @@ A: The essays address universal human experiences and behaviors—procrastinatio
 
 ---
 
+<div style='page-break-after: always;'></div>
+
 ## 📋 Interview Cram Card (Last-Minute Revision)
 
 > **Quick Reference for Interview Day — One page, all essentials**
@@ -970,6 +982,8 @@ A: The essays address universal human experiences and behaviors—procrastinatio
 | **Pitras ke Mazameen** | Pitras Bukhari (1898–1958)        | 1927 | Intellectual humor from everyday situations            | 11 essays • Cambridge-educated • First Pakistan UN Rep                |
 
 ---
+
+<div style='page-break-after: always;'></div>
 
 ## 💬 Famous Quotations & Excerpts
 
@@ -1069,6 +1083,8 @@ A: The essays address universal human experiences and behaviors—procrastinatio
 
 ---
 
+<div style='page-break-after: always;'></div>
+
 ## ⚠️ Trap Questions & Controversies
 
 > **Purpose:** Prepare for challenging panel questions that test your critical thinking
@@ -1112,6 +1128,8 @@ A: The essays address universal human experiences and behaviors—procrastinatio
 
 ---
 
+<div style='page-break-after: always;'></div>
+
 ## 🇵🇰 Contemporary Pakistan Relevance
 
 ### Chopal — Ahmad Nadeem Qasmi
@@ -1146,6 +1164,8 @@ A: The essays address universal human experiences and behaviors—procrastinatio
 
 ---
 
+<div style='page-break-after: always;'></div>
+
 ## 🗣️ Pronunciation Guide
 
 | Term               | Phonetic           | Notes                       |
@@ -1163,6 +1183,8 @@ A: The essays address universal human experiences and behaviors—procrastinatio
 | **Yousufi**        | yoo-SU-fi          | Not "YOOSE-fi"              |
 
 ---
+
+<div style='page-break-after: always;'></div>
 
 ## 📚 CSS/PMS Syllabus Mapping
 
@@ -1185,6 +1207,8 @@ A: The essays address universal human experiences and behaviors—procrastinatio
 | **East-West Cultural Synthesis**        | All Urdu works (colonial-era educated authors) |
 
 ---
+
+<div style='page-break-after: always;'></div>
 
 ## 📖 Other Works Quick Reference (If They Ask)
 
@@ -1260,6 +1284,8 @@ A: The essays address universal human experiences and behaviors—procrastinatio
 
 ---
 
+<div style='page-break-after: always;'></div>
+
 ## 🎬 Multimedia Resources
 
 > **Audio/Video resources for deeper engagement**
@@ -1275,6 +1301,8 @@ A: The essays address universal human experiences and behaviors—procrastinatio
 | **Pitras Bukhari**     | Rekhta recordings                    | rekhta.org/authors/patras-bukhari        |
 
 ---
+
+<div style='page-break-after: always;'></div>
 
 ## 🎯 Interview Hooks and Strategic Angles
 
@@ -1444,6 +1472,8 @@ A: The essays address universal human experiences and behaviors—procrastinatio
 
 ---
 
+<div style='page-break-after: always;'></div>
+
 ## 📊 Cross-Book Connections (Advanced Discussion Points)
 
 ### Theme: **Humor as Serious Literature**
@@ -1482,6 +1512,8 @@ A: The essays address universal human experiences and behaviors—procrastinatio
 
 ---
 
+<div style='page-break-after: always;'></div>
+
 ## 🎯 Quick Reference: One-Liner Hooks for Each Book
 
 | Book                   | One-Liner Hook                                                 |
@@ -1493,6 +1525,8 @@ A: The essays address universal human experiences and behaviors—procrastinatio
 | **Pitras ke Mazameen** | "From Cambridge to the UN, wit was his weapon."                |
 
 ---
+
+<div style='page-break-after: always;'></div>
 
 ## Quick Comparison Table
 

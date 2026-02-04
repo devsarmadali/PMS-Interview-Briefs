@@ -15,6 +15,15 @@
 | 4   | [Human Rights in Islam](#4-human-rights-in-islam)                                          |
 | 5   | [Islam and the World](#5-islam-and-the-world)                                              |
 | 6   | [Islamic Code of Life](#6-islamic-code-of-life)                                            |
+| 7   | [Islam in Pakistan](#7-islam-in-pakistan-constitutional--institutional-framework)          |
+| 8   | [Contemporary Concepts](#8-contemporary-concepts--clarifications)                          |
+| 9   | [Islam and Modernity](#9-islam-and-modernity-advancedniche)                                |
+| 10  | [Islamic History](#10-early--medieval-islamic-history-expanded)                            |
+| 2   | [Seerat-un-Nabi (PBUH)](#2-seerat-un-nabi-pbuh)                                            |
+| 3   | [Early Islamic History – Khulfa-e-Rashideen](#3-early-islamic-history--khulfa-e-rashideen) |
+| 4   | [Human Rights in Islam](#4-human-rights-in-islam)                                          |
+| 5   | [Islam and the World](#5-islam-and-the-world)                                              |
+| 6   | [Islamic Code of Life](#6-islamic-code-of-life)                                            |
 
 ---
 
@@ -33,6 +42,9 @@
 | Hijrah to Madinah                | 622 CE (1 AH)                 | Islamic calendar begins; first Islamic state established |
 | Conquest of Makkah               | 630 CE (8 AH)                 | Bloodless victory, general amnesty declared              |
 | Farewell Pilgrimage              | 632 CE (10 AH)                | Last sermon at Arafat; ~124,000 companions present       |
+
+
+<div style='page-break-after: always;'></div>
 
 ### Fundamentals of Islam
 
@@ -55,6 +67,9 @@
 5. **Day of Judgment** – Accountability, Paradise (Jannah), Hell (Jahannam)
 6. **Qadr** – Divine decree; belief in Allah's knowledge and will
 
+
+<div style='page-break-after: always;'></div>
+
 ### Deen vs Religion
 
 | Aspect          | Deen (Islam)                      | Religion (Western Concept)     |
@@ -69,6 +84,9 @@
 - **Spiritual**: Direct connection with Allah; purpose of life (Ibadah)
 - **Moral**: Character building (Akhlaq); honesty, justice, compassion
 - **Social**: Brotherhood (Ukhuwwah); social welfare (Zakat, Sadaqah); family structure
+
+
+<div style='page-break-after: always;'></div>
 
 ### Amar Bil Ma'roof wa Nahi Anil Munkar
 
@@ -88,6 +106,9 @@
 - Media as public conscience
 - Civic responsibility in democracy
 
+
+<div style='page-break-after: always;'></div>
+
 ### Quick-Fire Definitions
 
 | Term        | Definition                                                      |
@@ -103,15 +124,20 @@
 | **Fard**    | Obligatory act (Fard Ain: individual; Fard Kifayah: collective) |
 | **Haram**   | Strictly prohibited                                             |
 
+
+<div style='page-break-after: always;'></div>
+
 ### Interview Angles
 
-_"What distinguishes Islam as a 'Deen' rather than just a religion?"_
+#### _**"What distinguishes Islam as a 'Deen' rather than just a religion?"**_
 
-> Islam is a comprehensive system (Deen) governing all aspects of life—spiritual, moral, social, economic, and political. Unlike secular religions confined to private worship, Islam provides guidance from personal hygiene to state governance. The Quran addresses prayer alongside trade ethics (Surah Al-Mutaffifin), inheritance law, and international relations. This holistic nature makes implementation challenging but ensures no aspect of human life is left without divine guidance.
+Islam is a comprehensive system (Deen) governing all aspects of life—spiritual, moral, social, economic, and political. Unlike secular religions confined to private worship, Islam provides guidance from personal hygiene to state governance. The Quran addresses prayer alongside trade ethics (Surah Al-Mutaffifin), inheritance law, and international relations. This holistic nature makes implementation challenging but ensures no aspect of human life is left without divine guidance.
 
-_"How is Amar Bil Ma'roof relevant to modern governance?"_
+---
 
-> It establishes the principle of public accountability—citizens have both right and duty to correct wrongdoing. In governance terms, this translates to: independent oversight bodies, free press, ombudsman institutions, and anti-corruption mechanisms. The Hadith's three levels recognize that different people have different capacities to act—from rulers with authority to ordinary citizens who can at least disapprove in their hearts.
+#### _**"How is Amar Bil Ma'roof relevant to modern governance?"**_
+
+It establishes the principle of public accountability—citizens have both right and duty to correct wrongdoing. In governance terms, this translates to: independent oversight bodies, free press, ombudsman institutions, and anti-corruption mechanisms. The Hadith's three levels recognize that different people have different capacities to act—from rulers with authority to ordinary citizens who can at least disapprove in their hearts.
 
 ---
 
@@ -131,12 +157,15 @@ _"How is Amar Bil Ma'roof relevant to modern governance?"_
 | **595 CE**  | **Marriage**               | Married Khadijah (RA); He was 25, She was 40.                                              |
 | **610 CE**  | **First Revelation**       | Cave Hira; Jibreel brings Surah Al-Alaq (96:1-5).                                          |
 | **616 CE**  | **Migration to Abyssinia** | First migration of Muslims to escape persecution (Negus gave refuge).                      |
-| **617-620** | **Shib-e-Abi Talib**       | 3-year social boycott of Banu Hashim by Quraish.                                           |
+| **616-619** | **Shib-e-Abi Talib**       | 3-year social boycott of Banu Hashim by Quraish (7th-10th year of Prophethood).            |
 | **620 CE**  | **Taif & Miraj**           | Year of Sorrow (Aam-ul-Huzn); Journey to Taif; Isra & Miraj (5 prayers gifted).            |
 | **622 CE**  | **Hijrah (Migration)**     | Cave Thawr (with Abu Bakr); Suraqa bin Malik incident; Arrival in Quba (First Mosque).     |
 
 - **Method**: Gradual revelation addressing situations as they arose
 - **Key Teaching**: Tawheed (monotheism) against polytheism of Arabia
+
+
+<div style='page-break-after: always;'></div>
 
 ### Prophet as Reformer
 
@@ -149,6 +178,9 @@ _"How is Amar Bil Ma'roof relevant to modern governance?"_
 | Class discrimination | "No Arab over non-Arab except by piety" (Farewell Sermon)       |
 | Women as property    | Inheritance rights; consent in marriage; Mahr (dower) ownership |
 | Idol worship         | Pure monotheism; destruction of 360 Kaaba idols                 |
+
+
+<div style='page-break-after: always;'></div>
 
 ### Prophet as Administrator
 
@@ -174,6 +206,9 @@ _First written constitution of the world (53 Clauses)_
 | **Final Authority**    | Disputes referred to Allah and Muhammad (PBUH).                                 |
 | **Sanctity**           | Valley of Madinah declared Haram (Sanctuary); no fighting allowed.              |
 
+
+<div style='page-break-after: always;'></div>
+
 ### Prophet as Educator
 
 | Educational Practice  | Description                                                                             |
@@ -183,6 +218,31 @@ _First written constitution of the world (53 Clauses)_
 | **Women's Education** | Separate sessions; Aisha (RA) narrated 2,210 Hadiths; Hafsa (RA) entrusted with Mushaf. |
 | **Curriculum**        | Quran, Sunnah, Genealogy, Archery, Swimming, Arithmetic (Faraid).                       |
 
+
+<div style='page-break-after: always;'></div>
+
+### Prophet as Diplomat (Deep Dive)
+
+**Strategic Masterstrokes**:
+
+- **Treaty of Hudaybiyyah**: Initially seen as a defeat by Umar (RA), it was a victory of **strategic patience**. It neutralized the Meccan threat, allowing focus on Khaybar and spreading Islam (letters to kings). The 10-year truce was the incubator for the eventual conquest of Makkah.
+- **Charter of Madinah (Mithaq)**: A precedent for **pluralism**. It didn't just tolerate Jews; it integrated them into a mutual defense pact, establishing equal citizenship rights while preserving religious autonomy.
+- **Pledge of Aqabah**: The foundation of the Islamic State. It wasn't just a religious oath but a **political coalition** with the Aws and Khazraj tribes, demonstrating the Prophet's skill in alliance-building before migration.
+
+
+<div style='page-break-after: always;'></div>
+
+### Overlooked Critical Events
+
+| Event                          | Significance for Analysis                                                                                                                                                                             |
+| ------------------------------ | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **Boycott of Shi'b Abi Talib** | (3 Years) Demonstrates **resilience** and economic steadfastness. Muslims ate leaves but didn't compromise on principles. Lesson: Integrity under pressure.                                           |
+| **Taif Incident**              | The angel of mountains offered to crush Taif, but the Prophet (PBUH) chose **forgiveness** and hope ("Maybe their progeny will worship Allah"). Lesson: Visionary leadership over short-term revenge. |
+| **Mueakhaat (Brotherhood)**    | Pairing Ansar and Muhajireen. More than charity, it was **economic integration** and social engineering to prevent a refugee crisis.                                                                  |
+
+
+<div style='page-break-after: always;'></div>
+
 ### Prophet as Diplomat
 
 | Diplomatic Initiative              | Outcome                                                                                                                                                           |
@@ -190,6 +250,9 @@ _First written constitution of the world (53 Clauses)_
 | **Treaty of Hudaybiyyah (628 CE)** | 10-year peace; recognized Muslim state; enabled letters to kings. **Prophet's Wisdom**: Accepted "Muhammad bin Abdullah" instead of "Rasulullah" to secure peace. |
 | **Letters to Kings (628-629)**     | Heraclius (Byzantium), Khosrow (Persia - tore letter), Negus (Abyssinia - accepted), Muqawqis (Egypt - sent gifts/Maria Qibtiya).                                 |
 | **Pledge of Ridwan**               | Pledge of death taken under tree when rumor of Uthman's death spread (precursor to Hudaybiyyah).                                                                  |
+
+
+<div style='page-break-after: always;'></div>
 
 ### Prophet as Statesman & The Farewell Sermon
 
@@ -204,6 +267,9 @@ _The Magna Carta of Human Rights delivered at Arafat_
 | **Economic Reform**  | "All Riba (interest) of Jahiliyyah is abolished" (Started with Abbas bin Abdul Muttalib's interest). |
 | **End of Vendetta**  | "All blood feuds of Jahiliyyah abolished" (Started with his cousin Ibn Rabiah's blood claim).        |
 | **Finality**         | "I have left two things: Quran and Sunnah. You will never go astray if you hold them."               |
+
+
+<div style='page-break-after: always;'></div>
 
 ### Prophet as Military Leader
 
@@ -224,6 +290,9 @@ _The Magna Carta of Human Rights delivered at Arafat_
 - Humane treatment of prisoners (Badr captives fed better than captors)
 - War as last resort after diplomacy exhausted
 
+
+<div style='page-break-after: always;'></div>
+
 ### Quick-Fire Definitions
 
 | Term            | Definition                                                 |
@@ -237,15 +306,20 @@ _The Magna Carta of Human Rights delivered at Arafat_
 | **Muhtasib**    | Market inspector for fair trade                            |
 | **Bayt-ul-Mal** | State treasury                                             |
 
+
+<div style='page-break-after: always;'></div>
+
 ### Interview Angles
 
-_"What leadership lessons can modern administrators learn from the Prophet (PBUH)?"_
+#### _**"What leadership lessons can modern administrators learn from the Prophet (PBUH)?"**_
 
-> The Prophet (PBUH) exemplified consultative leadership (Shura), delegating to competent people while remaining accessible. He led from the front—digging the trench himself at Khandaq. He balanced firmness with mercy—strategic at Hudaybiyyah, forgiving at Makkah. For administrators, this means: consult stakeholders, delegate with trust, lead by example, and prioritize reconciliation over retribution.
+The Prophet (PBUH) exemplified consultative leadership (Shura), delegating to competent people while remaining accessible. He led from the front—digging the trench himself at Khandaq. He balanced firmness with mercy—strategic at Hudaybiyyah, forgiving at Makkah. For administrators, this means: consult stakeholders, delegate with trust, lead by example, and prioritize reconciliation over retribution.
 
-_"How was the Prophet's diplomacy ahead of its time?"_
+---
 
-> The Treaty of Hudaybiyyah seemed disadvantageous but revealed strategic wisdom—peace enabled preaching, and Quraish's breach led to Makkah's conquest. His letters to world leaders established Islam's international presence. The Mithaq-e-Madinah created a pluralistic charter 1,400 years before the UN Charter. Modern diplomacy echoes these principles: negotiated settlements, treaty obligations, and minority protections.
+#### _**"How was the Prophet's diplomacy ahead of its time?"**_
+
+The Treaty of Hudaybiyyah seemed disadvantageous but revealed strategic wisdom—peace enabled preaching, and Quraish's breach led to Makkah's conquest. His letters to world leaders established Islam's international presence. The Mithaq-e-Madinah created a pluralistic charter 1,400 years before the UN Charter. Modern diplomacy echoes these principles: negotiated settlements, treaty obligations, and minority protections.
 
 ---
 
@@ -263,6 +337,9 @@ _"How was the Prophet's diplomacy ahead of its time?"_
 | **Ali (RA)**      | 656-661 CE | 5 years  | Internal conflicts; shift to Kufa; emphasis on justice     |
 
 ---
+
+
+<div style='page-break-after: always;'></div>
 
 ### Abu Bakr Siddiq (RA) – 632-634 CE
 
@@ -284,6 +361,9 @@ _"How was the Prophet's diplomacy ahead of its time?"_
 **Famous Quote**: "If a single rope of camel is due to the treasury, I will fight for it."
 
 ---
+
+
+<div style='page-break-after: always;'></div>
 
 ### Umar ibn al-Khattab (RA) – 634-644 CE
 
@@ -325,6 +405,9 @@ _"How was the Prophet's diplomacy ahead of its time?"_
 
 ---
 
+
+<div style='page-break-after: always;'></div>
+
 ### Uthman ibn Affan (RA) – 644-656 CE
 
 **Title**: Dhun-Nurain (Possessor of Two Lights – married two Prophet's daughters)
@@ -352,6 +435,9 @@ _"How was the Prophet's diplomacy ahead of its time?"_
 **Martyrdom**: Assassinated while reciting Quran (656 CE); first major civil strife (Fitna) begins
 
 ---
+
+
+<div style='page-break-after: always;'></div>
 
 ### Ali ibn Abi Talib (RA) – 656-661 CE
 
@@ -385,6 +471,9 @@ _"How was the Prophet's diplomacy ahead of its time?"_
 
 ---
 
+
+<div style='page-break-after: always;'></div>
+
 ### Comparison of Administrative Systems
 
 | Aspect          | Abu Bakr      | Umar                   | Uthman          | Ali               |
@@ -393,6 +482,9 @@ _"How was the Prophet's diplomacy ahead of its time?"_
 | **Leadership**  | Continuity    | Innovation             | Stability       | Justice emphasis  |
 | **Appointment** | Shura         | Named successor        | 6-member Shura  | Bay'ah            |
 | **Economy**     | Frugal        | Structured Bayt-ul-Mal | Economic growth | War-depleted      |
+
+
+<div style='page-break-after: always;'></div>
 
 ### Quick-Fire Definitions
 
@@ -408,15 +500,20 @@ _"How was the Prophet's diplomacy ahead of its time?"_
 | **Ahl-e-Dhimma** | Protected non-Muslim citizens            |
 | **Khawarij**     | Extremist sect rejecting arbitration     |
 
+
+<div style='page-break-after: always;'></div>
+
 ### Interview Angles
 
-_"What lessons can Pakistan learn from Khulfa-e-Rashideen's governance?"_
+#### _**"What lessons can Pakistan learn from Khulfa-e-Rashideen's governance?"**_
 
-> Key lessons: (1) **Accountability** – Umar's auditing of governors' wealth; (2) **Consultation** – decisions through Shura, not autocracy; (3) **Austerity** – Abu Bakr continued working; Umar patrolled streets at night; (4) **Rule of Law** – Umar's letter to judges emphasized equality before law; (5) **Meritocracy** – appointments based on competence (Umar appointed Amr ibn al-As despite past opposition). These principles address Pakistan's governance deficits: corruption, centralization, and elitism.
+Key lessons: (1) **Accountability** – Umar's auditing of governors' wealth; (2) **Consultation** – decisions through Shura, not autocracy; (3) **Austerity** – Abu Bakr continued working; Umar patrolled streets at night; (4) **Rule of Law** – Umar's letter to judges emphasized equality before law; (5) **Meritocracy** – appointments based on competence (Umar appointed Amr ibn al-As despite past opposition). These principles address Pakistan's governance deficits: corruption, centralization, and elitism.
 
-_"Why did the first Fitna occur despite the Rashidun's piety?"_
+---
 
-> The Fitna arose from: (1) Rapid expansion straining administration; (2) Generational shift – newer Muslims lacked Prophetic companionship; (3) Economic disparities from conquest wealth; (4) Tribal rivalries resurfacing; (5) Political opportunism exploiting legitimate grievances. The lesson: even ideal leadership faces institutional challenges—systems matter alongside character.
+#### _**"Why did the first Fitna occur despite the Rashidun's piety?"**_
+
+The Fitna arose from: (1) Rapid expansion straining administration; (2) Generational shift – newer Muslims lacked Prophetic companionship; (3) Economic disparities from conquest wealth; (4) Tribal rivalries resurfacing; (5) Political opportunism exploiting legitimate grievances. The lesson: even ideal leadership faces institutional challenges—systems matter alongside character.
 
 ---
 
@@ -433,6 +530,9 @@ _"Why did the first Fitna occur despite the Rashidun's piety?"_
 | **Justice**       | "Be just, that is closer to piety" (5:8)                                     | Even against one's own interests                                     |
 | **Freedom**       | "No compulsion in religion" (2:256)                                          | Freedom of belief guaranteed                                         |
 
+
+<div style='page-break-after: always;'></div>
+
 ### Core Human Rights in Islam
 
 | Right                     | Islamic Basis                                                      | Modern Equivalent |
@@ -447,6 +547,9 @@ _"Why did the first Fitna occur despite the Rashidun's piety?"_
 | **Freedom of Expression** | Shura (consultation) requires open discourse                       | UDHR Article 19   |
 
 ---
+
+
+<div style='page-break-after: always;'></div>
 
 ### Status of Women in Islam
 
@@ -477,6 +580,9 @@ _"Why did the first Fitna occur despite the Rashidun's piety?"_
 - Challenges: honor killings, forced marriages – condemned by Islam
 
 ---
+
+
+<div style='page-break-after: always;'></div>
 
 ### Rights of Minorities in Islam
 
@@ -518,6 +624,9 @@ _"Why did the first Fitna occur despite the Rashidun's piety?"_
 
 ---
 
+
+<div style='page-break-after: always;'></div>
+
 ### Cairo Declaration on Human Rights in Islam (1990)
 
 | Feature          | Description                                     |
@@ -528,6 +637,9 @@ _"Why did the first Fitna occur despite the Rashidun's piety?"_
 | **Key Rights**   | Life, freedom, equality, justice, fair trial    |
 | **Limitation**   | Rights exercised within Shariah bounds          |
 | **Significance** | Islamic alternative to Western rights discourse |
+
+
+<div style='page-break-after: always;'></div>
 
 ### Quick-Fire Definitions
 
@@ -542,19 +654,26 @@ _"Why did the first Fitna occur despite the Rashidun's piety?"_
 | **Iddah**          | Waiting period after divorce/death of spouse      |
 | **Mithaq**         | Charter/covenant                                  |
 
+
+<div style='page-break-after: always;'></div>
+
 ### Interview Angles
 
-_"How does Islam's concept of human rights differ from UDHR?"_
+#### _**"How does Islam's concept of human rights differ from UDHR?"**_
 
-> Islam roots rights in divine mandate, not social contract—making them non-negotiable. Both share core protections (life, property, dignity), but Islam adds responsibilities: rights come with duties. The Western model is individualistic; Islam balances individual with community. Where UDHR is secular, Islam's framework is theocentric—rights as sacred trust. This doesn't make them incompatible; rather, they have different philosophical foundations reaching similar conclusions on most fundamental rights.
+Islam roots rights in divine mandate, not social contract—making them non-negotiable. Both share core protections (life, property, dignity), but Islam adds responsibilities: rights come with duties. The Western model is individualistic; Islam balances individual with community. Where UDHR is secular, Islam's framework is theocentric—rights as sacred trust. This doesn't make them incompatible; rather, they have different philosophical foundations reaching similar conclusions on most fundamental rights.
 
-_"How would you address criticism of women's status in Muslim societies?"_
+---
 
-> I would distinguish between Islamic injunctions and cultural practices. Islam granted women inheritance, property rights, and consent in marriage 1,400 years before Western suffrage movements. Practices like honor killings, forced marriages, and education denial contradict explicit Quranic and Prophetic teachings. Pakistan's challenge is implementing Islamic rights, not abandoning them. The Quran commands: "Live with them in kindness" (4:19)—this is the standard.
+#### _**"How would you address criticism of women's status in Muslim societies?"**_
 
-_"Are minority rights adequately protected in Pakistan?"_
+I would distinguish between Islamic injunctions and cultural practices. Islam granted women inheritance, property rights, and consent in marriage 1,400 years before Western suffrage movements. Practices like honor killings, forced marriages, and education denial contradict explicit Quranic and Prophetic teachings. Pakistan's challenge is implementing Islamic rights, not abandoning them. The Quran commands: "Live with them in kindness" (4:19)—this is the standard.
 
-> Pakistan's Constitution guarantees religious freedom (Article 20) and minority representation. However, implementation gaps exist: blasphemy law misuse, forced conversions, temple attacks. Islamic precedent—Mithaq-e-Madinah, Assurance of Umar—sets a higher standard than current practice. Quaid-e-Azam's August 11, 1947 speech affirmed equal citizenship. The solution is enforcing existing constitutional protections and following Islamic principles of minority protection.
+---
+
+#### _**"Are minority rights adequately protected in Pakistan?"**_
+
+Pakistan's Constitution guarantees religious freedom (Article 20) and minority representation. However, implementation gaps exist: blasphemy law misuse, forced conversions, temple attacks. Islamic precedent—Mithaq-e-Madinah, Assurance of Umar—sets a higher standard than current practice. Quaid-e-Azam's August 11, 1947 speech affirmed equal citizenship. The solution is enforcing existing constitutional protections and following Islamic principles of minority protection.
 
 ---
 
@@ -594,6 +713,9 @@ _"Are minority rights adequately protected in Pakistan?"_
 
 ---
 
+
+<div style='page-break-after: always;'></div>
+
 ### Western Impact on Muslim World
 
 **Colonial Period (18th-20th Century)**:
@@ -614,6 +736,9 @@ _"Are minority rights adequately protected in Pakistan?"_
 - Military interventions (Iraq, Afghanistan, Libya)
 
 ---
+
+
+<div style='page-break-after: always;'></div>
 
 ### Islam's Role in the Modern World
 
@@ -639,6 +764,9 @@ _"Are minority rights adequately protected in Pakistan?"_
 
 ---
 
+
+<div style='page-break-after: always;'></div>
+
 ### Contemporary Challenges
 
 **Internal Challenges**:
@@ -663,6 +791,9 @@ _"Are minority rights adequately protected in Pakistan?"_
 
 ---
 
+
+<div style='page-break-after: always;'></div>
+
 ### Muslim Minorities in the World
 
 | Region       | Population                 | Key Issues                                                     |
@@ -680,6 +811,9 @@ _"Are minority rights adequately protected in Pakistan?"_
 - Civic engagement and political participation
 - Interfaith dialogue and coalition-building
 
+
+<div style='page-break-after: always;'></div>
+
 ### Quick-Fire Definitions
 
 | Term             | Definition                                                                       |
@@ -692,19 +826,26 @@ _"Are minority rights adequately protected in Pakistan?"_
 | **Tajdid**       | Renewal/reform of Islamic thought                                                |
 | **Wasatiyyah**   | Moderation; middle path                                                          |
 
+
+<div style='page-break-after: always;'></div>
+
 ### Interview Angles
 
-_"What was Islam's contribution to Western civilization?"_
+#### _**"What was Islam's contribution to Western civilization?"**_
 
-> The Islamic Golden Age (8th-15th century) preserved and advanced Greek philosophy, Indian mathematics, and Persian sciences when Europe was in the Dark Ages. Al-Khwarizmi gave us algebra; Ibn Sina's Canon remained Europe's medical textbook for 600 years; Ibn Rushd's Aristotle commentaries sparked Scholasticism. The translation movement in Toledo transferred this knowledge to Europe, laying foundations for the Renaissance. Modern science, medicine, and philosophy owe an acknowledged debt to Muslim scholars.
+The Islamic Golden Age (8th-15th century) preserved and advanced Greek philosophy, Indian mathematics, and Persian sciences when Europe was in the Dark Ages. Al-Khwarizmi gave us algebra; Ibn Sina's Canon remained Europe's medical textbook for 600 years; Ibn Rushd's Aristotle commentaries sparked Scholasticism. The translation movement in Toledo transferred this knowledge to Europe, laying foundations for the Renaissance. Modern science, medicine, and philosophy owe an acknowledged debt to Muslim scholars.
 
-_"How should Muslims respond to Islamophobia?"_
+---
 
-> Three approaches: (1) **Engagement** – participate in media, politics, civic life; counter narratives with positive contributions; (2) **Education** – bridge knowledge gaps; interfaith dialogue; (3) **Excellence** – the Prophet's method was exemplary character. Integration without assimilation—retaining identity while being productive citizens. Legal advocacy against discrimination, but also self-reflection on how Muslim communities can better represent Islam's true message of mercy and justice.
+#### _**"How should Muslims respond to Islamophobia?"**_
 
-_"What is the way forward for the Muslim world?"_
+Three approaches: (1) **Engagement** – participate in media, politics, civic life; counter narratives with positive contributions; (2) **Education** – bridge knowledge gaps; interfaith dialogue; (3) **Excellence** – the Prophet's method was exemplary character. Integration without assimilation—retaining identity while being productive citizens. Legal advocacy against discrimination, but also self-reflection on how Muslim communities can better represent Islam's true message of mercy and justice.
 
-> The challenges require: (1) **Educational reform** – integrating religious and modern sciences; reviving Ijtihad; (2) **Governance** – moving toward Shura-based models; accountability; (3) **Unity** – transcending sectarian divisions; OIC as effective bloc; (4) **Economic** – diversification beyond oil; Islamic finance as ethical alternative; (5) **Narrative** – reclaiming discourse from extremists and Islamophobes alike. The goal is a confident, contributing Ummah embodying Wasatiyyah (moderation) as the Quran describes: "a moderate nation, witnesses over humanity" (2:143).
+---
+
+#### _**"What is the way forward for the Muslim world?"**_
+
+The challenges require: (1) **Educational reform** – integrating religious and modern sciences; reviving Ijtihad; (2) **Governance** – moving toward Shura-based models; accountability; (3) **Unity** – transcending sectarian divisions; OIC as effective bloc; (4) **Economic** – diversification beyond oil; Islamic finance as ethical alternative; (5) **Narrative** – reclaiming discourse from extremists and Islamophobes alike. The goal is a confident, contributing Ummah embodying Wasatiyyah (moderation) as the Quran describes: "a moderate nation, witnesses over humanity" (2:143).
 
 ---
 
@@ -744,6 +885,9 @@ _"What is the way forward for the Muslim world?"_
 
 ---
 
+
+<div style='page-break-after: always;'></div>
+
 ### Economic System
 
 **Core Principles**:
@@ -758,13 +902,13 @@ _"What is the way forward for the Muslim world?"_
 
 **Islamic Economic Institutions**:
 
-| Institution     | Function                                       |
-| --------------- | ---------------------------------------------- |
-| **Zakat**       | 2.5% on savings; obligatory wealth tax         |
-| **Sadaqah**     | Voluntary charity                              |
-| **Waqf**        | Charitable endowments (land, buildings, funds) |
-| **Bayt-ul-Mal** | State treasury for public welfare              |
-| **Ushr**        | 10% on agricultural produce (irrigated: 5%)    |
+| Institution     | Function                                                                           |
+| --------------- | ---------------------------------------------------------------------------------- |
+| **Zakat**       | 2.5% on savings; obligatory wealth tax                                             |
+| **Sadaqah**     | Voluntary charity                                                                  |
+| **Waqf**        | Charitable endowments (land, buildings, funds)                                     |
+| **Bayt-ul-Mal** | State treasury for public welfare                                                  |
+| **Ushr**        | Agricultural tax: **10%** on rain-fed land; **5%** on artificially irrigated land. |
 
 **Prohibited Practices**:
 
@@ -784,6 +928,9 @@ _"What is the way forward for the Muslim world?"_
 - Musharakah (joint venture)
 
 ---
+
+
+<div style='page-break-after: always;'></div>
 
 ### Judicial System
 
@@ -833,6 +980,9 @@ _"What is the way forward for the Muslim world?"_
 
 ---
 
+
+<div style='page-break-after: always;'></div>
+
 ### Administrative System
 
 **Key Institutions**:
@@ -856,6 +1006,9 @@ _"What is the way forward for the Muslim world?"_
 - Documentation and record-keeping
 
 ---
+
+
+<div style='page-break-after: always;'></div>
 
 ### Ijtihad and Its Forms
 
@@ -902,6 +1055,9 @@ _"What is the way forward for the Muslim world?"_
 - COVID-19 mosque closures
 - Digital Zakat calculations
 
+
+<div style='page-break-after: always;'></div>
+
 ### Quick-Fire Definitions
 
 | Term             | Definition                                            |
@@ -921,25 +1077,272 @@ _"What is the way forward for the Muslim world?"_
 | **Ta'zir**       | Discretionary punishment                              |
 | **Mujtahid**     | Scholar qualified to perform Ijtihad                  |
 
+
+<div style='page-break-after: always;'></div>
+
 ### Interview Angles
 
-_"Is the Islamic political system compatible with democracy?"_
+#### _**"Is the Islamic political system compatible with democracy?"**_
 
-> The core Islamic principle of Shura (consultation) aligns with democratic participation. The Prophet (PBUH) consulted companions; Khulfa were chosen through consultation. Differences exist: in Islam, sovereignty belongs to Allah, and legislation cannot contradict Shariah. However, on matters Shariah is silent, elected representatives can legislate. Pakistan's Constitution attempts this synthesis—declaring Quran and Sunnah supreme while having an elected parliament. The challenge is implementation, not incompatibility.
-
-_"How does Islamic economics differ from capitalism and socialism?"_
-
-> Islamic economics is a middle path. Unlike capitalism, it prohibits interest (Riba), mandates Zakat (wealth redistribution), and prevents hoarding—addressing inequality. Unlike socialism, it protects private property andencourages entrepreneurship. Key distinctions: (1) Wealth is trust, not absolute ownership; (2) Risk-sharing replaces fixed interest; (3) Social welfare is obligatory, not optional; (4) Economic activity must be Halal. Islamic finance's growth ($3 trillion) shows viability in the modern economy.
-
-_"Is Ijtihad still valid today? Who can perform it?"_
-
-> Ijtihad is essential for addressing contemporary challenges. The claim that the "gate of Ijtihad is closed" is historically disputed—scholars continued reasoning within their schools. Today, collective Ijtihad (Ijtihad Jama'i) through councils like the OIC Fiqh Academy addresses issues like Islamic finance, bioethics, and technology. Individual Ijtihad requires immense qualification, but collective scholarly deliberation is both valid and necessary. Without Ijtihad, Islam cannot address modern realities.
-
-_"How would you implement Shariah in a modern state like Pakistan?"_
-
-> Pakistan's constitution already declares Quran and Sunnah supreme (Article 2, 227). Implementation requires: (1) Reforming laws contradicting Shariah through parliament; (2) Strengthening Federal Shariat Court; (3) Promoting Islamic banking as mainstream; (4) Ensuring criminal law reforms are gradual, with social conditions met (e.g., Hudud requires welfare state first—Umar suspended theft punishment during famine); (5) Education on Islamic values. The approach should be gradualist, consultative, and focused on justice—Maqasid al-Shariah (higher objectives of Shariah).
+The core Islamic principle of Shura (consultation) aligns with democratic participation. The Prophet (PBUH) consulted companions; Khulfa were chosen through consultation. Differences exist: in Islam, sovereignty belongs to Allah, and legislation cannot contradict Shariah. However, on matters Shariah is silent, elected representatives can legislate. Pakistan's Constitution attempts this synthesis—declaring Quran and Sunnah supreme while having an elected parliament. The challenge is implementation, not incompatibility.
 
 ---
+
+#### _**"How does Islamic economics differ from capitalism and socialism?"**_
+
+Islamic economics is a middle path. Unlike capitalism, it prohibits interest (Riba), mandates Zakat (wealth redistribution), and prevents hoarding—addressing inequality. Unlike socialism, it protects private property and encourages entrepreneurship. Key distinctions: (1) Wealth is trust, not absolute ownership; (2) Risk-sharing replaces fixed interest; (3) Social welfare is obligatory, not optional; (4) Economic activity must be Halal. Islamic finance's growth ($3 trillion) shows viability in the modern economy.
+
+---
+
+#### _**"Is Ijtihad still valid today? Who can perform it?"**_
+
+Ijtihad is essential for addressing contemporary challenges. The claim that the "gate of Ijtihad is closed" is historically disputed—scholars continued reasoning within their schools. Today, collective Ijtihad (Ijtihad Jama'i) through councils like the OIC Fiqh Academy addresses issues like Islamic finance, bioethics, and technology. Individual Ijtihad requires immense qualification, but collective scholarly deliberation is both valid and necessary. Without Ijtihad, Islam cannot address modern realities.
+
+---
+
+#### _**"How would you implement Shariah in a modern state like Pakistan?"**_
+
+Pakistan's constitution already declares Quran and Sunnah supreme (Article 2, 227). Implementation requires: (1) Reforming laws contradicting Shariah through parliament; (2) Strengthening Federal Shariat Court; (3) Promoting Islamic banking as mainstream; (4) Ensuring criminal law reforms are gradual, with social conditions met (e.g., Hudud requires welfare state first—Umar suspended theft punishment during famine); (5) Education on Islamic values. The approach should be gradualist, consultative, and focused on justice—Maqasid al-Shariah (higher objectives of Shariah).
+
+---
+
+---
+
+<div style='page-break-after: always;'></div>
+
+## 7. Islam in Pakistan (Constitutional & Institutional Framework)
+
+### Constitutional Provisions (1973 Constitution)
+
+| Article    | Provision                 | Key Details                                                                                                            |
+| ---------- | ------------------------- | ---------------------------------------------------------------------------------------------------------------------- |
+| **2A**     | **Objectives Resolution** | Sovereignty belongs to Allah; State to exercise power as sacred trust. Made substantive part via 8th Amendment (1985). |
+| **2**      | **State Religion**        | "Islam shall be the State religion of Pakistan."                                                                       |
+| **31**     | **Islamic Way of Life**   | State to enable Muslims to order lives per Quran & Sunnah.                                                             |
+| **227**    | **Repugnancy Clause**     | All existing laws to be brought in conformity with Injunctions of Islam; no new law to be repugnant.                   |
+| **62/63**  | **Qualifications**        | Sadiq (Truthful) & Ameen (Trustworthy) requirements for Parliamentarians.                                              |
+| **260(3)** | **Definition of Muslim**  | Believes in Unity of Allah and **Finality of Prophethood** (Khatm-e-Nabuwwat).                                         |
+
+
+<div style='page-break-after: always;'></div>
+
+### Key Institutions
+
+**1. Council of Islamic Ideology (CII)** (Articles 228-230)
+
+- **Role**: Advisory body.
+- **Functions**:
+  - Recommend ways to encourage Islamic way of life.
+  - Advise Parliament/President if a proposed law is repugnant to Islam.
+  - Compile guidance on Fiqh issues.
+- **Limitation**: Advice is **not binding** on Parliament.
+
+**2. Federal Shariat Court (FSC)** (Article 203C)
+
+- **Established**: 1980.
+- **Powers**:
+  - **Suo Moto Notice**: Can examine any law for repugnancy to Islam.
+  - **Revisional Jurisdiction**: Appeals in Hudood cases.
+- **Jurisdiction Limits**: Cannot review the **Constitution**, Muslim Personal Law, or Fiscal/Banking laws (though recent Ribah judgments challenge this).
+- **Impact**: Declared Riba (Interest) haram (historic decision).
+
+
+<div style='page-break-after: always;'></div>
+
+### Islamization Timeline
+
+- **1949**: Objectives Resolution passed.
+- **1973**: New Constitution declares Islam as State Religion.
+- **1979**: **Hudood Ordinances** (Zina, Qazf, Theft, Alcohol) promulgated by Zia-ul-Haq.
+- **1980**: Zakat and Ushr Ordinance; FSC established.
+- **2006**: **Women's Protection Act** (amended Hudood laws to return Zina to Penal Code procedure).
+
+
+<div style='page-break-after: always;'></div>
+
+### Interview Angles
+
+#### _**"Is the Council of Islamic Ideology irrelevant if its advice isn't binding?"**_
+
+It serves as a moral compass and legislative filter. While not legally binding, its parliamentary weight is significant. Ignoring CII advice carries heavy political cost. Its value lies in scholarly debate—producing reports on DNA evidence, family planning, and procedural laws—bridging the gap between traditional Fiqh and modern statecraft.
+
+#### _**"What is the significance of Article 62 & 63 in modern politics?"**_
+
+Originally intended to ensure moral integrity of leaders, these articles have become central to judicial activism (e.g., disqualifications of PMs). Critics argue terms like "Sadiq" and "Ameen" are subjective and open to political weaponization. Supporters argue that in an Islamic state, leadership requires higher moral standards than just legality.
+
+---
+
+<div style='page-break-after: always;'></div>
+
+## 8. Contemporary Concepts & Clarifications
+
+### Jihad vs. Terrorism (The Critical Distinction)
+
+| Feature            | Jihad (Struggle)                                                                    | Terrorism (Fasad-fil-Ardh)                                         |
+| :----------------- | :---------------------------------------------------------------------------------- | :----------------------------------------------------------------- |
+| **Authority**      | Must be declared by a **State/Head of State**. Individuals cannot declare war.      | Declared by non-state actors/groups.                               |
+| **Target**         | **Combatants only**. Strict prohibition on killing women, children, elderly, monks. | **Indiscriminate**. Targets civilians to create fear.              |
+| **Intent**         | Reformation, self-defense, or removing oppression.                                  | Spreading fear (Irhab), chaos, and political coercion.             |
+| **Limits**         | Bound by ethical rules (no burning trees, no poisoning water).                      | No limits; uses horrific violence as a tool.                       |
+| **Islamic Ruling** | Fard (Obligatory) under specific conditions.                                        | **Haram (Forbidden)**; considered "Hirabah" (war against society). |
+
+**Key Verse**: "Make ready against them whatever force you can..." (8:60) – refers to deterrence and state readiness, not terrorism.
+**Key Verse**: "Whoever kills an innocent life... it is as if he killed all of humanity." (5:32) – explicit condemnation of terrorism.
+
+
+<div style='page-break-after: always;'></div>
+
+### Islamophobia
+
+**Definition**: Irrational fear, hatred, or prejudice against Islam and Muslims.
+
+**Types**:
+
+1.  **State-Sponsored**: Discriminatory laws (e.g., Hijab bans, citizenship laws).
+2.  **Media-Driven**: Framing Muslims solely as security threats.
+3.  **Intellectual**: Attacking Islamic core values under guise of "free speech".
+
+**Strategy to Counter**:
+
+- **Internal**: Reclaim the narrative through "Wasatiyyah" (Moderation).
+- **External**: Legal challenges to discrimination; Inter-faith alliances.
+- **Diplomatic**: OIC's role in combatting defamation of religion at UN.
+
+
+<div style='page-break-after: always;'></div>
+
+### Extremism (The Khawarij Parallel)
+
+Modern extremists (ISIS/TTP) are often compared to the historic **Khawarij** sect.
+
+- **Takfir**: Declaring other Muslims non-believers to justify killing them.
+- **Rejection of Authority**: Revolting against established Muslim rulers.
+- **Literalism**: Interpreting verses out of context without scholarly backing.
+  **Counter-Narrative**: Paigham-e-Pakistan (2018 Fatwa) signed by 1800+ scholars declared suicide attacks and revolt against the state as Haram.
+
+---
+
+<div style='page-break-after: always;'></div>
+
+## 9. Islam and Modernity (Advanced/Niche)
+
+### Artificial Intelligence & Tech Ethics
+
+- **Theological View**: AI is a tool (_Al-Aalah_). Creating "intelligence" is not creating "life" (Ruh), so it's not Shirk.
+- **Ethical Red Lines**:
+  - **Deepfakes**: Prohibited under _Qawl az-Zur_ (False Witness) and deception.
+  - **Bias**: AI algorithms must satisfy _Adl_ (Justice); biased hiring/policing AI is discriminatory.
+  - **Privacy**: Islam protects _Awrah_ (privacy); surveillance capitalism violates "Do not spy" (49:12).
+
+
+<div style='page-break-after: always;'></div>
+
+### Bioethics
+
+- **Organ Transplantation**:
+  - **Permitted** by IFA/OIC if: (1) Donor consent, (2) No commercial sale, (3) Brain death confirmed.
+  - **Basis**: "Whoever saves a life..." (5:32) and Maslaha (Public Interest).
+- **Euthanasia (Mercy Killing)**:
+  - **Active Euthanasia**: Haram (Suicide/Murder). Life is Allah's trust.
+  - **Passive Euthanasia**: Permissible to withdraw life support if brain death is confirmed (treatment is futile).
+
+
+<div style='page-break-after: always;'></div>
+
+### Financial Debates
+
+- **Cryptocurrency**:
+  - **Haram View**: It has _Gharar_ (uncertainty), no intrinsic value, used for gambling/crime. (Egypt/Turkey Fatwas).
+  - **Halal View**: Any medium accepted by people is money (_Mal_). Blockchain offers transparency.
+- **Insurance vs Takaful**:
+  - **Conventional Insurance**: Haram due to _Riba_ (investing premiums in interest) and _Gharar_ (uncertainty of payout).
+  - **Takaful**: Halal alternative based on **Tabarru** (donation) and mutual assistance. Members "donate" to a pool to help those in need.
+
+
+<div style='page-break-after: always;'></div>
+
+### Feminism vs. Islamic Rights
+
+- **Western Feminism**: Often focuses on absolute equality (sameness) and autonomy from religion.
+- **Islamic Rights**: Focuses on **Equity** (Justness). Men and women are equal in spirituality and reward but have different, complementary functional roles in family/society.
+- **Interview Angle**: "Islam liberated women 1400 years ago (Property, Inheritance, Consent) but cultural patriarchy in Muslim lands has rolled back these rights. True feminism in Pakistan should mean _implementing_ Shariah rights, not importing secular values."
+
+---
+
+<div style='page-break-after: always;'></div>
+
+## 10. Early & Medieval Islamic History (Expanded)
+
+### The Umayyad Dynasty (661-750 CE)
+
+**Founder**: Muawiyah I.
+**Achievements**:
+
+- **Administrative Unification**: Arabization of Diwan (State language changed from Persian/Greek to Arabic).
+- **Postal System**: _Barid_ system expanded for intelligence and communication.
+- **Architecture**: Dome of the Rock (Jerusalem), Umayyad Mosque (Damascus).
+- **Expansion**: Reached Spain (Tariq bin Ziyad, 711) and Sindh (Muhammad bin Qasim, 712).
+
+**Causes of Decline**:
+
+- **Mawali Discontent**: Non-Arab Muslims (Persians/Berbers) treated as second-class citizens, taxed despite conversion.
+- **Tribal Feuds**: Qays vs Kalb rivalries weakened the military.
+- **Karbala Legacy**: Lasting legitimacy crisis after tragedy of Imam Hussain (RA).
+
+
+<div style='page-break-after: always;'></div>
+
+### The Abbasid Golden Age (750-1258 CE)
+
+**Achievements**:
+
+- **The House of Wisdom (Bayt al-Hikmah)**: Ma'mun-ur-Rashid's academy for translating Greek/Indian knowledge.
+- **Scientific Method**: Ibn al-Haytham (Optics), Al-Biruni (Astronomy), Al-Khwarizmi (Algebra), Ibn Sina (Medicine/Canon).
+- **Trade**: Baghdad became the center of the world (Silk Road hub).
+- **Fiqh codification**: The four major Imams lived/taught during this era.
+
+**Decline**:
+
+- **Mongol Invasion**: Hulagu Khan sacked Baghdad (1258), destroying libraries and killing Caliph Al-Musta'sim.
+- **Fragmented Authority**: Rise of independent dynasties (Buwayhids, Seljuks) reduced Caliph to figurehead.
+
+
+<div style='page-break-after: always;'></div>
+
+### The Crusades (1095-1291 CE)
+
+**Islamic Perspective**: Viewed as "Frankish Invasions" aiming to colonize lands and desecrate sanctuaries.
+
+- **Causes**: Political fragmentation of Muslims (Fatimid vs Abbasid split) allowed initial Crusader success (Fall of Jerusalem 1099).
+- **Saladin (Salahuddin Ayyubi)**:
+  - **Battle of Hattin (1187)**: Decisive victory, recaptured Jerusalem.
+  - **Chivalry**: Unlike Crusaders who massacred Jerusalem, Saladin granted amnesty.
+- **Impact**: Unification of Muslim Egypt and Syria; transfer of science/goods to Europe (sugar, cotton, carpets); hardened religious identities.
+
+
+<div style='page-break-after: always;'></div>
+
+### Interview Angles
+
+#### _**"Why did the Golden Age of Islam end?"**_
+
+It wasn't just the Mongol invasion (external). **Internal factors** were key: (1) **Gate of Ijtihad** perception—stagnation of thought; (2) **Sectarianism**—distracting from scientific pursuit; (3) **Political Instability**—palace intrigues weakened state patronage of science. Revival requires returning to the spirit of _Tafakkur_ (Reflection) and critical inquiry.
+
+#### _**"Comparing Saladin's leadership to modern Muslim leaders."**_
+
+Saladin prioritized **unity before liberation**. He spent years uniting Syria and Egypt before facing the Crusaders. Modern leaders often skip the internal consolidation/unity phase. His _moral authority_ (chivalry) won him respect even from enemies, a soft power asset often missing today.
+
+---
+
+> **Quick Revision Tip**: Focus on dates, names, and specific Quranic references—panels test factual recall. Prepare for comparative questions (Islam vs West, Khulfa comparisons, rights frameworks).
+
+---
+
+_Compiled for CSS/PMS Interview Preparation 2026_
+
+---
+
+<div style='page-break-after: always;'></div>
 
 ## Cross-Reference Index
 
@@ -951,11 +1354,7 @@ _"How would you implement Shariah in a modern state like Pakistan?"_
 | Human Rights          | Introduction to Islam, Islam and the World              |
 | Islam and the World   | All topics (historical context)                         |
 | Islamic Code of Life  | All topics (practical application)                      |
-
----
-
-> **Quick Revision Tip**: Focus on dates, names, and specific Quranic references—panels test factual recall. Prepare for comparative questions (Islam vs West, Khulfa comparisons, rights frameworks).
-
----
-
-_Compiled for CSS/PMS Interview Preparation 2026_
+| Islam in Pakistan     | History, Legal Systems                                  |
+| Contemporary Issues   | Jihad/Terrorism, Extremism, Islamophobia                |
+| Modern Debates        | Bioethics, AI, Finance, Feminism                        |
+| Islamic History       | Umayyads, Abbasids, Crusades, Ottomans                  |

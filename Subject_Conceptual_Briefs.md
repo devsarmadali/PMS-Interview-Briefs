@@ -18,12 +18,18 @@
 | 5   | MGT613 | [Production/Operations Management](#mgt613-productionoperations-management) |
 | 6   | MGT601 | [SME Management](#mgt601-sme-management)                                    |
 
+
+<div style='page-break-after: always;'></div>
+
 ### PART V: PUBLIC ADMINISTRATION & GOVERNANCE (Priority)
 
 | #   | Code   | Subject                                                                                |
 | --- | ------ | -------------------------------------------------------------------------------------- |
 | 7   | MGT111 | [Introduction to Public Administration](#mgt111-introduction-to-public-administration) |
 | 8   | PAD603 | [Governance, Democracy and Society](#pad603-governance-democracy-and-society)          |
+
+
+<div style='page-break-after: always;'></div>
 
 ### PART IV: LEADERSHIP & HR DEVELOPMENT
 
@@ -36,6 +42,9 @@
 | 13  | MGMT611 | [Human Relations](#mgmt611-human-relations)                          |
 | 14  | HRM624  | [Conflict Management](#hrm624-conflict-management)                   |
 
+
+<div style='page-break-after: always;'></div>
+
 ### PART I: FINANCIAL & ACCOUNTING
 
 | #   | Code   | Subject                                                             |
@@ -46,6 +55,9 @@
 | 18  | MGT201 | [Financial Management](#mgt201-financial-management)                |
 | 19  | ACC501 | [Business Finance](#acc501-business-finance)                        |
 
+
+<div style='page-break-after: always;'></div>
+
 ### PART II: ECONOMICS
 
 | #   | Code   | Subject                                  |
@@ -53,6 +65,9 @@
 | 20  | ECO401 | [Economics](#eco401-economics)           |
 | 21  | ECO402 | [Microeconomics](#eco402-microeconomics) |
 | 22  | ECO403 | [Macroeconomics](#eco403-macroeconomics) |
+
+
+<div style='page-break-after: always;'></div>
 
 ### PART VI: BUSINESS & MARKETING
 
@@ -63,6 +78,9 @@
 | 25  | ENG301 | [Business Communication](#eng301-business-communication)                     |
 | 26  | MCM401 | [Fundamentals of Public Relations](#mcm401-fundamentals-of-public-relations) |
 | 27  | MGT610 | [Business Ethics](#mgt610-business-ethics)                                   |
+
+
+<div style='page-break-after: always;'></div>
 
 ### PART VII: RESEARCH & QUANTITATIVE
 
@@ -80,6 +98,8 @@
 
 ---
 
+<div style='page-break-after: always;'></div>
+
 ## MGT503: Principles of Management
 
 ### Core Concepts
@@ -92,6 +112,9 @@
 - **Administrative Theory (Fayol)**: 14 Principles including Unity of Command, Scalar Chain
 - **Bureaucracy (Weber)**: Hierarchy, formal rules, impersonal relationships, merit-based selection
 
+
+<div style='page-break-after: always;'></div>
+
 ### Key Theories/Models
 
 | Theory                       | Core Idea                                                                 |
@@ -103,6 +126,9 @@
 | **Systems Theory**           | Organization as interconnected subsystems                                 |
 | **Contingency Theory**       | No one best way; management depends on situation                          |
 
+
+<div style='page-break-after: always;'></div>
+
 ### Pakistani Context
 
 - **Civil Service Structure**: Pakistan's bureaucracy follows Weberian model with BPS grades
@@ -110,6 +136,9 @@
 - **District Administration**: DC/AC roles exemplify scalar chain and unity of command
 - **E-governance**: Modernizing traditional bureaucracy (Dastak App, Punjab Portal)
 - **Challenge**: Balancing bureaucratic rigidity with citizen-centric flexibility
+
+
+<div style='page-break-after: always;'></div>
 
 ### Interview Angles
 
@@ -120,6 +149,9 @@ _"What management principles are most relevant to public administration?"_
 _"How would you handle resistance to change in a district office?"_
 
 > I would apply Lewin's Change Model: Unfreeze (communicate the 'why'), Change (provide training, quick wins), Refreeze (institutionalize new procedures). Involving stakeholders early reduces resistance—a principle from participative management.
+
+
+<div style='page-break-after: always;'></div>
 
 ### Quick-Fire Definitions
 
@@ -134,11 +166,16 @@ _"How would you handle resistance to change in a district office?"_
 | **MBO**               | Management by Objectives—goal-setting with subordinates |
 | **SWOT**              | Strengths, Weaknesses, Opportunities, Threats analysis  |
 
+
+<div style='page-break-after: always;'></div>
+
 ### Cross-Links
 
 → MGT502 (Organizational Behaviour), MGT111 (Public Administration), MGT603 (Strategic Management)
 
 ---
+
+<div style='page-break-after: always;'></div>
 
 ## MGT502: Organizational Behaviour
 
@@ -151,6 +188,9 @@ _"How would you handle resistance to change in a district office?"_
 - **Motivation Theories**: Maslow, Herzberg, McGregor, Expectancy Theory
 - **Leadership Styles**: Autocratic, Democratic, Laissez-faire, Transformational
 
+
+<div style='page-break-after: always;'></div>
+
 ### Key Theories/Models
 
 | Theory                   | Core Idea                                                               |
@@ -162,6 +202,9 @@ _"How would you handle resistance to change in a district office?"_
 | **Big Five Personality** | Openness, Conscientiousness, Extraversion, Agreeableness, Neuroticism   |
 | **Tuckman's Stages**     | Forming → Storming → Norming → Performing → Adjourning                  |
 
+
+<div style='page-break-after: always;'></div>
+
 ### Pakistani Context
 
 - **Civil Service Motivation**: Beyond salary—prestige, power, public service as motivators
@@ -169,6 +212,9 @@ _"How would you handle resistance to change in a district office?"_
 - **Seniority Culture**: Impacts merit vs experience debates in promotions
 - **Team Dynamics in Govt**: Coordination between police, revenue, and admin officers
 - **Resistance to Change**: Bureaucratic inertia requires change management skills
+
+
+<div style='page-break-after: always;'></div>
 
 ### Interview Angles
 
@@ -179,6 +225,9 @@ _"How would you motivate demoralized staff in a tehsil office?"_
 _"How do you handle a subordinate who challenges your authority?"_
 
 > I would avoid reactive discipline. Instead, I'd have a private conversation to understand their perspective—perhaps they have valid concerns. Using the hierarchy consciously, I'd clarify expectations while showing respect. If performance issues persist, formal mechanisms exist, but trust-building comes first.
+
+
+<div style='page-break-after: always;'></div>
 
 ### Quick-Fire Definitions
 
@@ -192,11 +241,16 @@ _"How do you handle a subordinate who challenges your authority?"_
 | **Power Distance**         | Acceptance of unequal power distribution in society                     |
 | **Emotional Intelligence** | Ability to recognize and manage emotions in self and others             |
 
+
+<div style='page-break-after: always;'></div>
+
 ### Cross-Links
 
 → MGMT623 (Leadership), HRM624 (Conflict Management), MGT501 (HRM)
 
 ---
+
+<div style='page-break-after: always;'></div>
 
 ## MGT501: Human Resource Management
 
@@ -209,6 +263,9 @@ _"How do you handle a subordinate who challenges your authority?"_
 - **Performance Management**: Continuous process of goal-setting, feedback, and development
 - **Employee Relations**: Managing employer-employee relationship, grievances, discipline
 
+
+<div style='page-break-after: always;'></div>
+
 ### Key Theories/Models
 
 | Model                    | Core Idea                                               |
@@ -220,6 +277,9 @@ _"How do you handle a subordinate who challenges your authority?"_
 | **Training Cycle**       | Needs Analysis → Design → Delivery → Evaluation         |
 | **ADDIE Model**          | Analyze, Design, Develop, Implement, Evaluate           |
 
+
+<div style='page-break-after: always;'></div>
+
 ### Pakistani Context
 
 - **CSS/PMS Recruitment**: Competitive exam system measuring aptitude and knowledge
@@ -227,6 +287,9 @@ _"How do you handle a subordinate who challenges your authority?"_
 - **Seniority vs Merit**: Ongoing tension in promotion policies
 - **Training Institutions**: Civil Services Academy, MPDD, Provincial Training Academies
 - **Cadre System**: DMG, Police Service, Pakistan Audit & Accounts—specialized career tracks
+
+
+<div style='page-break-after: always;'></div>
 
 ### Interview Angles
 
@@ -237,6 +300,9 @@ _"What reforms would you suggest for the PER system?"_
 _"How would you handle staff shortage in a district office?"_
 
 > Short-term: Prioritize critical functions, redistribute workload, request deputation. Long-term: Conduct workforce planning to forecast needs, advocate to establishment division for sanctioned posts. Importantly, I'd audit existing staff utilization—often the issue is misallocation, not absolute shortage.
+
+
+<div style='page-break-after: always;'></div>
 
 ### Quick-Fire Definitions
 
@@ -251,11 +317,16 @@ _"How would you handle staff shortage in a district office?"_
 | **Compensation**          | Total rewards including salary and benefits      |
 | **Succession Planning**   | Identifying and developing future leaders        |
 
+
+<div style='page-break-after: always;'></div>
+
 ### Cross-Links
 
 → MGT502 (OB), MGMT628 (OD), MGMT611 (Human Relations)
 
 ---
+
+<div style='page-break-after: always;'></div>
 
 ## MGT603: Strategic Management
 
@@ -268,6 +339,9 @@ _"How would you handle staff shortage in a district office?"_
 - **Core Competencies**: Distinctive capabilities difficult to imitate
 - **Strategic Levels**: Corporate, Business, Functional strategies
 
+
+<div style='page-break-after: always;'></div>
+
 ### Key Theories/Models
 
 | Model                           | Core Idea                                                                         |
@@ -279,6 +353,9 @@ _"How would you handle staff shortage in a district office?"_
 | **Ansoff Matrix**               | Market Penetration, Development, Product Development, Diversification             |
 | **Balanced Scorecard**          | Strategy execution across four perspectives                                       |
 
+
+<div style='page-break-after: always;'></div>
+
 ### Pakistani Context
 
 - **National Security Policy 2022-26**: Pakistan's strategic pivot from geopolitics to geoeconomics
@@ -286,6 +363,9 @@ _"How would you handle staff shortage in a district office?"_
 - **CPEC**: Strategic economic initiative requiring multi-level coordination
 - **SIFC**: Special Investment Facilitation Council as strategic economic intervention
 - **Public Sector Strategy**: Often reactive rather than proactive; need for long-term planning
+
+
+<div style='page-break-after: always;'></div>
 
 ### Interview Angles
 
@@ -296,6 +376,9 @@ _"How would you apply strategic thinking to district administration?"_
 _"What is Pakistan's strategic challenge today?"_
 
 > The fundamental shift outlined in NSP 2022 is from "security state" to "economic security state." Our strategy must balance: (1) Fiscal discipline (IMF compliance), (2) Regional connectivity (CPEC, CAR trade), (3) Human capital (education emergency). The challenge is implementation—we have many plans, fewer completions.
+
+
+<div style='page-break-after: always;'></div>
 
 ### Quick-Fire Definitions
 
@@ -309,11 +392,16 @@ _"What is Pakistan's strategic challenge today?"_
 | **Vertical Integration** | Controlling supply chain stages                       |
 | **Blue Ocean Strategy**  | Creating uncontested market space                     |
 
+
+<div style='page-break-after: always;'></div>
+
 ### Cross-Links
 
 → MGT503 (Management Principles), PAD603 (Governance), MGT610 (Business Ethics)
 
 ---
+
+<div style='page-break-after: always;'></div>
 
 ## MGT613: Production/Operations Management
 
@@ -326,6 +414,9 @@ _"What is Pakistan's strategic challenge today?"_
 - **Capacity Planning**: Matching production capability with demand
 - **Inventory Management**: Balancing stock levels against costs
 
+
+<div style='page-break-after: always;'></div>
+
 ### Key Theories/Models
 
 | Model                        | Core Idea                                               |
@@ -337,6 +428,9 @@ _"What is Pakistan's strategic challenge today?"_
 | **ISO 9001**                 | International quality management standard               |
 | **PDCA Cycle**               | Plan-Do-Check-Act for continuous improvement            |
 
+
+<div style='page-break-after: always;'></div>
+
 ### Pakistani Context
 
 - **Public Service Delivery**: Applying operations thinking to government services
@@ -344,6 +438,9 @@ _"What is Pakistan's strategic challenge today?"_
 - **Agricultural Operations**: Wheat procurement, storage, distribution challenges
 - **Infrastructure Projects**: CPEC project management, delays, cost overruns
 - **Healthcare Operations**: Hospital management, patient flow, resource allocation
+
+
+<div style='page-break-after: always;'></div>
 
 ### Interview Angles
 
@@ -354,6 +451,9 @@ _"How can operations management improve government efficiency?"_
 _"What causes delays in government projects?"_
 
 > From an operations perspective: poor scope definition (scope creep), inadequate capacity planning (contractor capability), inventory issues (material shortages), quality problems (rework). The solution is disciplined project management—clear milestones, regular monitoring, and accountability for delays. CPEC's ML-1 delays exemplify these issues.
+
+
+<div style='page-break-after: always;'></div>
 
 ### Quick-Fire Definitions
 
@@ -368,11 +468,16 @@ _"What causes delays in government projects?"_
 | **Kaizen**            | Continuous incremental improvement             |
 | **Process Mapping**   | Visual representation of workflow steps        |
 
+
+<div style='page-break-after: always;'></div>
+
 ### Cross-Links
 
 → MGT503 (Management), MGT402 (Cost Accounting), STA301 (Statistics)
 
 ---
+
+<div style='page-break-after: always;'></div>
 
 ## MGT601: SME Management
 
@@ -385,6 +490,9 @@ _"What causes delays in government projects?"_
 - **Funding Sources**: Bootstrapping, Angel investors, VC, Bank loans
 - **Family Business**: Unique governance and succession challenges
 
+
+<div style='page-break-after: always;'></div>
+
 ### Key Theories/Models
 
 | Model                     | Core Idea                                            |
@@ -395,6 +503,9 @@ _"What causes delays in government projects?"_
 | **MSME Classification**   | Micro (<10), Small (10-50), Medium (50-250)          |
 | **Break-even Analysis**   | Point where revenue equals costs                     |
 
+
+<div style='page-break-after: always;'></div>
+
 ### Pakistani Context
 
 - **SMEDA**: SME Development Authority—policy and support body
@@ -402,6 +513,9 @@ _"What causes delays in government projects?"_
 - **Women Entrepreneurs**: Growing segment with specific support programs
 - **Cottage Industry**: Traditional crafts, textiles—significant rural employment
 - **Challenges**: Access to finance, formalization, regulatory burden, energy costs
+
+
+<div style='page-break-after: always;'></div>
 
 ### Interview Angles
 
@@ -412,6 +526,9 @@ _"What is the role of SMEs in Pakistan's economy?"_
 _"How would you promote entrepreneurship in your district?"_
 
 > I would establish a "District Business Facilitation Cell" providing one-window services. Partner with SMEDA for training, connect youth with Kamyab Pakistan loans, and identify local value chains (e.g., mango processing in Multan). Special focus on women entrepreneurs through women-only facilitation days. Success stories should be publicized to inspire others.
+
+
+<div style='page-break-after: always;'></div>
 
 ### Quick-Fire Definitions
 
@@ -425,6 +542,9 @@ _"How would you promote entrepreneurship in your district?"_
 | **Venture Capital**    | Institutional investment in high-growth potential firms  |
 | **Business Incubator** | Organization supporting early-stage startups             |
 
+
+<div style='page-break-after: always;'></div>
+
 ### Cross-Links
 
 → ACC501 (Business Finance), MGT211 (Introduction to Business), MGT301 (Marketing)
@@ -437,6 +557,8 @@ _"How would you promote entrepreneurship in your district?"_
 
 ---
 
+<div style='page-break-after: always;'></div>
+
 ## MGT111: Introduction to Public Administration
 
 ### Core Concepts
@@ -448,6 +570,9 @@ _"How would you promote entrepreneurship in your district?"_
 - **Good Governance**: Participatory, transparent, accountable, effective administration
 - **Public Interest**: Acting for collective benefit rather than private gain
 
+
+<div style='page-break-after: always;'></div>
+
 ### Key Theories/Models
 
 | Theory                  | Core Idea                                          |
@@ -458,6 +583,9 @@ _"How would you promote entrepreneurship in your district?"_
 | **New Public Service**  | Serve citizens, not customers; democratic values   |
 | **Governance**          | State + Market + Civil Society collaboration       |
 
+
+<div style='page-break-after: always;'></div>
+
 ### Pakistani Context
 
 - **Civil Services Structure**: Federal (CSS), Provincial (PMS), specialized cadres
@@ -465,6 +593,9 @@ _"How would you promote entrepreneurship in your district?"_
 - **18th Amendment**: Devolution of subjects to provinces
 - **E-governance Initiatives**: NADRA, FBR digitization, Punjab Portal
 - **Challenges**: Politicization, transfers, capacity gaps, legacy mindset
+
+
+<div style='page-break-after: always;'></div>
 
 ### Interview Angles
 
@@ -475,6 +606,9 @@ _"What is the role of a civil servant in a democracy?"_
 _"How do you see the politics-administration relationship in Pakistan?"_
 
 > The classical dichotomy has blurred. Senior bureaucrats inevitably influence policy, while political interference in transfers is common. The ideal is "collaborative but bounded"—civil servants advise frankly in private, execute loyally in public, but refuse unlawful orders. Security of tenure and merit-based postings are essential for this balance.
+
+
+<div style='page-break-after: always;'></div>
 
 ### Quick-Fire Definitions
 
@@ -489,11 +623,16 @@ _"How do you see the politics-administration relationship in Pakistan?"_
 | **Discretion**            | Authority to make decisions within legal bounds                  |
 | **Public Policy**         | Government's course of action to address issues                  |
 
+
+<div style='page-break-after: always;'></div>
+
 ### Cross-Links
 
 → PAD603 (Governance), MGT503 (Principles of Management), MGMT625 (Change Management)
 
 ---
+
+<div style='page-break-after: always;'></div>
 
 ## PAD603: Governance, Democracy and Society
 
@@ -506,6 +645,9 @@ _"How do you see the politics-administration relationship in Pakistan?"_
 - **Civil Society**: Non-state actors (NGOs, media, professional bodies) in public sphere
 - **Decentralization**: Transferring authority to lower government levels
 
+
+<div style='page-break-after: always;'></div>
+
 ### Key Theories/Models
 
 | Concept                    | Core Idea                                                     |
@@ -516,6 +658,9 @@ _"How do you see the politics-administration relationship in Pakistan?"_
 | **Local Government**       | Third tier closest to citizens—service delivery               |
 | **E-Governance**           | Using ICT to improve government services and participation    |
 
+
+<div style='page-break-after: always;'></div>
+
 ### Pakistani Context
 
 - **Democratic Journey**: Interrupted by military interventions; civilian continuity since 2008
@@ -523,6 +668,9 @@ _"How do you see the politics-administration relationship in Pakistan?"_
 - **Local Government**: Inconsistent—varies by province, often suspended
 - **Judiciary**: Recent tensions (26th Amendment)—independence vs accountability debate
 - **Governance Indices**: Low rankings (Rule of Law Index: 130/143)
+
+
+<div style='page-break-after: always;'></div>
 
 ### Interview Angles
 
@@ -533,6 +681,9 @@ _"What are the main governance challenges in Pakistan?"_
 _"How does federalism work in Pakistan post-18th Amendment?"_
 
 > The 18th Amendment devolved 47 subjects to provinces, abolishing the Concurrent List. It strengthened provincial autonomy and resources (NFC Award). However, tensions remain: the Federal Government struggles with revenue constraints while provinces resist contributing to national fiscal targets. The "National Fiscal Pact" (2024) attempts to rebalance responsibilities—a test case for cooperative federalism.
+
+
+<div style='page-break-after: always;'></div>
 
 ### Quick-Fire Definitions
 
@@ -547,6 +698,9 @@ _"How does federalism work in Pakistan post-18th Amendment?"_
 | **Transparency**   | Openness allowing public scrutiny                                    |
 | **Participation**  | Citizen involvement in governance processes                          |
 
+
+<div style='page-break-after: always;'></div>
+
 ### Cross-Links
 
 → MGT111 (Public Administration), MGMT625 (Change Management), MGT610 (Ethics)
@@ -559,6 +713,8 @@ _"How does federalism work in Pakistan post-18th Amendment?"_
 
 ---
 
+<div style='page-break-after: always;'></div>
+
 ## MGMT623: Leadership & Team Management
 
 ### Core Concepts
@@ -568,6 +724,9 @@ _"How does federalism work in Pakistan post-18th Amendment?"_
 - **Situational Leadership**: Adapting style to follower readiness
 - **Team Building**: Creating cohesive, high-performing groups
 - **Power Sources**: Legitimate, Reward, Coercive, Expert, Referent
+
+
+<div style='page-break-after: always;'></div>
 
 ### Key Theories/Models
 
@@ -580,6 +739,9 @@ _"How does federalism work in Pakistan post-18th Amendment?"_
 | **Servant Leadership**             | Leader serves followers first                                              |
 | **Path-Goal Theory**               | Clear path to goals, remove obstacles                                      |
 
+
+<div style='page-break-after: always;'></div>
+
 ### Pakistani Context
 
 - **Administrative Leadership**: DC/AC as field leaders coordinating multiple agencies
@@ -587,6 +749,9 @@ _"How does federalism work in Pakistan post-18th Amendment?"_
 - **Crisis Leadership**: Floods, terrorism, pandemics requiring decisive action
 - **Mentorship Culture**: Senior officers shaping juniors—positive and negative patterns
 - **Women in Leadership**: Increasing but facing structural barriers
+
+
+<div style='page-break-after: always;'></div>
 
 ### Interview Angles
 
@@ -597,6 +762,9 @@ _"What is your leadership style?"_
 _"How would you lead during a crisis (flood, law & order)?"_
 
 > Crisis demands decisive, visible leadership. I would: (1) Establish a command center with clear communication protocols, (2) Prioritize life-saving measures, (3) Delegate specific tasks with accountability, (4) Communicate frequently with the public to prevent panic, (5) Ensure subordinates are supported—crisis exhausts people. Post-crisis, I'd conduct an honest review for institutional learning.
+
+
+<div style='page-break-after: always;'></div>
 
 ### Quick-Fire Definitions
 
@@ -610,11 +778,16 @@ _"How would you lead during a crisis (flood, law & order)?"_
 | **Team Cohesion**          | Degree of unity and commitment among team members           |
 | **Emotional Intelligence** | Understanding and managing emotions effectively             |
 
+
+<div style='page-break-after: always;'></div>
+
 ### Cross-Links
 
 → MGT502 (OB), MGMT625 (Change Management), HRM624 (Conflict)
 
 ---
+
+<div style='page-break-after: always;'></div>
 
 ## MGMT625: Change Management
 
@@ -626,6 +799,9 @@ _"How would you lead during a crisis (flood, law & order)?"_
 - **Change Agents**: Individuals who champion and facilitate change
 - **Sustainability**: Embedding changes into organizational culture
 
+
+<div style='page-break-after: always;'></div>
+
 ### Key Theories/Models
 
 | Model                    | Core Idea                                                                                |
@@ -636,6 +812,9 @@ _"How would you lead during a crisis (flood, law & order)?"_
 | **Force Field Analysis** | Driving forces vs Restraining forces                                                     |
 | **McKinsey 7-S**         | Strategy, Structure, Systems, Shared Values, Style, Staff, Skills                        |
 
+
+<div style='page-break-after: always;'></div>
+
 ### Pakistani Context
 
 - **E-governance Transformation**: NADRA, FBR digitization—change in citizen experience
@@ -643,6 +822,9 @@ _"How would you lead during a crisis (flood, law & order)?"_
 - **18th Amendment**: Constitutional change requiring administrative adjustment
 - **Cultural Resistance**: Seniority culture, risk aversion, "chalta hai" attitude
 - **Successful Cases**: Punjab's Safe Cities, Citizen Feedback System
+
+
+<div style='page-break-after: always;'></div>
 
 ### Interview Angles
 
@@ -653,6 +835,9 @@ _"How would you implement a new policy in a resistant department?"_
 _"Why do civil service reforms fail?"_
 
 > Multiple factors: (1) Lack of political will—reform creates losers who lobby, (2) No change coalition—isolated efforts fade, (3) Ignoring the "unfreeze" stage—pushing new systems while mindsets remain old, (4) Reform fatigue—too many initiatives, none completed. Success requires sustained commitment over multiple tenures, not just one government's agenda.
+
+
+<div style='page-break-after: always;'></div>
 
 ### Quick-Fire Definitions
 
@@ -666,11 +851,16 @@ _"Why do civil service reforms fail?"_
 | **Institutionalization** | Embedding changes into standard practice                           |
 | **Stakeholder Analysis** | Identifying who affects and is affected by change                  |
 
+
+<div style='page-break-after: always;'></div>
+
 ### Cross-Links
 
 → MGMT628 (OD), MGT111 (Public Admin), MGMT623 (Leadership)
 
 ---
+
+<div style='page-break-after: always;'></div>
 
 ## MGMT628: Organizational Development
 
@@ -682,6 +872,9 @@ _"Why do civil service reforms fail?"_
 - **Team Development**: Building effective work groups
 - **Process Consultation**: Helping organizations solve problems themselves
 
+
+<div style='page-break-after: always;'></div>
+
 ### Key Techniques
 
 | Technique                | Purpose                                          |
@@ -692,6 +885,9 @@ _"Why do civil service reforms fail?"_
 | **Sensitivity Training** | Improving interpersonal awareness                |
 | **Grid OD**              | Leadership development and team improvement      |
 
+
+<div style='page-break-after: always;'></div>
+
 ### Pakistani Context
 
 - **MPDD**: Management & Professional Development Department—civil service training
@@ -700,11 +896,17 @@ _"Why do civil service reforms fail?"_
 - **Training Academies**: CSA, NIPA, provincial training institutes
 - **Challenge**: Moving from event-based training to continuous development
 
+
+<div style='page-break-after: always;'></div>
+
 ### Interview Angles
 
 _"How would you improve organizational effectiveness in a government department?"_
 
 > OD requires diagnosis first. I'd conduct an organizational assessment—workflows, culture, skills gaps. Then targeted interventions: if communication is poor, regular staff meetings and feedback mechanisms; if skills lacking, training programs; if culture toxic, leadership modeling new behavior. The key is treating it as a process, not an event—continuous improvement, not a one-time workshop.
+
+
+<div style='page-break-after: always;'></div>
 
 ### Quick-Fire Definitions
 
@@ -717,11 +919,16 @@ _"How would you improve organizational effectiveness in a government department?
 | **Organizational Culture**     | Shared values and practices                     |
 | **Change Readiness**           | Organization's capacity to embrace change       |
 
+
+<div style='page-break-after: always;'></div>
+
 ### Cross-Links
 
 → MGMT625 (Change Management), MGT502 (OB), MGT501 (HRM)
 
 ---
+
+<div style='page-break-after: always;'></div>
 
 ## MGMT630: Knowledge Management
 
@@ -733,6 +940,9 @@ _"How would you improve organizational effectiveness in a government department?
 - **Organizational Learning**: Collective ability to learn and improve
 - **Communities of Practice**: Groups sharing expertise on common topics
 
+
+<div style='page-break-after: always;'></div>
+
 ### Key Models
 
 | Model                             | Core Idea                                                      |
@@ -740,6 +950,9 @@ _"How would you improve organizational effectiveness in a government department?
 | **SECI Model (Nonaka)**           | Socialization, Externalization, Combination, Internalization   |
 | **Knowledge Spiral**              | Knowledge grows through individual-group-organization transfer |
 | **Learning Organization (Senge)** | 5 disciplines for continuous organizational learning           |
+
+
+<div style='page-break-after: always;'></div>
 
 ### Pakistani Context
 
@@ -749,11 +962,17 @@ _"How would you improve organizational effectiveness in a government department?
 - **Best Practice Sharing**: Limited mechanisms across districts
 - **Challenge**: Incentivizing documentation in a verbal culture
 
+
+<div style='page-break-after: always;'></div>
+
 ### Interview Angles
 
 _"How would you preserve institutional knowledge despite frequent transfers?"_
 
 > I would: (1) Mandate proper briefing notes before relief, (2) Create digital knowledge repositories for key processes, (3) Establish "Communities of Practice" among similar-role officers (DCs networking), (4) Document case studies of successful projects. When I leave, my successor should find a comprehensive handover file—that's professional responsibility.
+
+
+<div style='page-break-after: always;'></div>
 
 ### Quick-Fire Definitions
 
@@ -765,11 +984,16 @@ _"How would you preserve institutional knowledge despite frequent transfers?"_
 | **Best Practice**         | Superior method achieving outstanding results            |
 | **Learning Organization** | Entity that continuously transforms itself               |
 
+
+<div style='page-break-after: always;'></div>
+
 ### Cross-Links
 
 → MGMT628 (OD), MGT613 (Operations), STA630 (Research)
 
 ---
+
+<div style='page-break-after: always;'></div>
 
 ## MGMT611: Human Relations
 
@@ -781,6 +1005,9 @@ _"How would you preserve institutional knowledge despite frequent transfers?"_
 - **Morale**: Employee attitude toward work and organization
 - **Communication**: Key to healthy work relationships
 
+
+<div style='page-break-after: always;'></div>
+
 ### Key Theories
 
 | Theory                       | Core Idea                                              |
@@ -790,6 +1017,9 @@ _"How would you preserve institutional knowledge despite frequent transfers?"_
 | **Likert's Systems**         | Participative management most effective                |
 | **Two-Way Communication**    | Listening as important as telling                      |
 
+
+<div style='page-break-after: always;'></div>
+
 ### Pakistani Context
 
 - **Hierarchical Culture**: Affects open communication between ranks
@@ -797,11 +1027,17 @@ _"How would you preserve institutional knowledge despite frequent transfers?"_
 - **Grievance Handling**: Informal resolution preferred to formal mechanisms
 - **Challenge**: Balancing professionalism with relationship-building
 
+
+<div style='page-break-after: always;'></div>
+
 ### Interview Angles
 
 _"How would you build a positive work environment?"_
 
 > I'd focus on: (1) Open door policy—being accessible without undermining hierarchy, (2) Regular informal interactions—knowing staff beyond their files, (3) Recognition—public appreciation for good work, (4) Fairness—consistent treatment builds trust. The research is clear: people work better when they feel valued as humans, not just "resources."
+
+
+<div style='page-break-after: always;'></div>
 
 ### Quick-Fire Definitions
 
@@ -812,11 +1048,16 @@ _"How would you build a positive work environment?"_
 | **Hawthorne Effect**         | Improved performance from being observed           |
 | **Participative Management** | Involving employees in decision-making             |
 
+
+<div style='page-break-after: always;'></div>
+
 ### Cross-Links
 
 → MGT502 (OB), MGT501 (HRM), MGMT623 (Leadership)
 
 ---
+
+<div style='page-break-after: always;'></div>
 
 ## HRM624: Conflict Management
 
@@ -828,6 +1069,9 @@ _"How would you build a positive work environment?"_
 - **Conflict Styles**: Competing, Collaborating, Compromising, Avoiding, Accommodating
 - **Negotiation**: Process of reaching agreement between parties
 
+
+<div style='page-break-after: always;'></div>
+
 ### Key Models
 
 | Model                               | Core Idea                                                       |
@@ -837,6 +1081,9 @@ _"How would you build a positive work environment?"_
 | **Mediation**                       | Third party facilitates agreement                               |
 | **Arbitration**                     | Third party imposes decision                                    |
 
+
+<div style='page-break-after: always;'></div>
+
 ### Pakistani Context
 
 - **Revenue vs Police Conflicts**: Coordination issues at district level
@@ -844,6 +1091,9 @@ _"How would you build a positive work environment?"_
 - **Inter-departmental**: Competing priorities among line departments
 - **Citizen Grievances**: Land disputes, service complaints
 - **Local Conflicts**: Caste, tribal, or sectarian tensions
+
+
+<div style='page-break-after: always;'></div>
 
 ### Interview Angles
 
@@ -854,6 +1104,9 @@ _"How would you handle conflict between police and revenue departments?"_
 _"How would you manage a community dispute (land/caste)?"_
 
 > I'd first ensure law and order—prevent violence. Then, listen to all parties separately to understand grievances. Facilitate dialogue—often conflicts arise from perceived disrespect. Explore win-win options. Document agreements. Involve respected community figures (elders, UC members). Legal matters go to courts, but many disputes can be resolved through patient mediation.
+
+
+<div style='page-break-after: always;'></div>
 
 ### Quick-Fire Definitions
 
@@ -867,6 +1120,9 @@ _"How would you manage a community dispute (land/caste)?"_
 | **Collaboration** | Working together for mutually beneficial outcome     |
 | **Win-Win**       | Solution satisfying all parties' core interests      |
 
+
+<div style='page-break-after: always;'></div>
+
 ### Cross-Links
 
 → MGMT623 (Leadership), MGT502 (OB), PAD603 (Governance)
@@ -879,6 +1135,8 @@ _"How would you manage a community dispute (land/caste)?"_
 
 ---
 
+<div style='page-break-after: always;'></div>
+
 ## MGT101: Financial Accounting
 
 ### Core Concepts
@@ -889,6 +1147,9 @@ _"How would you manage a community dispute (land/caste)?"_
 - **Financial Statements**: Income Statement, Balance Sheet, Cash Flow Statement
 - **Accrual vs Cash Basis**: Record when earned/incurred vs when cash moves
 - **GAAP**: Generally Accepted Accounting Principles
+
+
+<div style='page-break-after: always;'></div>
 
 ### Key Terms
 
@@ -903,6 +1164,9 @@ _"How would you manage a community dispute (land/caste)?"_
 | **Journal Entry** | Record of a transaction with debits and credits  |
 | **Trial Balance** | List of all account balances to verify equality  |
 
+
+<div style='page-break-after: always;'></div>
+
 ### Pakistani Context
 
 - **Public Finance**: Government accounting follows cash basis (transitioning to accrual)
@@ -910,17 +1174,25 @@ _"How would you manage a community dispute (land/caste)?"_
 - **Budgetary Control**: Allocation vs expenditure tracking
 - **PIFRA**: Project to Improve Financial Reporting and Auditing
 
+
+<div style='page-break-after: always;'></div>
+
 ### Interview Angles
 
 _"Why should a civil servant understand accounting?"_
 
 > Budget execution requires understanding allocations, expenditures, and reconciliation. When I manage a district budget, I must track spending against heads, ensure compliance, and answer AG objections. Financial literacy prevents misuse and enables effective resource allocation.
 
+
+<div style='page-break-after: always;'></div>
+
 ### Cross-Links
 
 → MGT401 (Financial Accounting II), MGT402 (Cost Accounting), ACC501 (Business Finance)
 
 ---
+
+<div style='page-break-after: always;'></div>
 
 ## MGT401: Financial Accounting II
 
@@ -932,6 +1204,9 @@ _"Why should a civil servant understand accounting?"_
 - **Financial Analysis**: Ratio analysis for decision-making
 - **Cash Flow Statement**: Operating, Investing, Financing activities
 
+
+<div style='page-break-after: always;'></div>
+
 ### Key Ratios
 
 | Ratio              | Purpose                                          |
@@ -941,11 +1216,17 @@ _"Why should a civil servant understand accounting?"_
 | **ROA/ROE**        | Profitability (Net Income / Assets or Equity)    |
 | **Gross Margin**   | Profitability (Gross Profit / Revenue)           |
 
+
+<div style='page-break-after: always;'></div>
+
 ### Pakistani Context
 
 - **SECP Compliance**: Company financial reporting requirements
 - **SOE Accounts**: State-owned enterprises' financial health
 - **Audit Paras**: AG findings on government financial statements
+
+
+<div style='page-break-after: always;'></div>
 
 ### Interview Angles
 
@@ -953,11 +1234,16 @@ _"How would you assess a government department's financial health?"_
 
 > I'd analyze: (1) Budget utilization rate—underspending signals poor planning or absorption capacity, (2) Audit paras trend—are objections recurring?, (3) Receivables aging—are revenues collected timely?, (4) Cash management—avoiding year-end rushes. Financial metrics apply to government, not just business.
 
+
+<div style='page-break-after: always;'></div>
+
 ### Cross-Links
 
 → MGT101 (Financial Accounting), MGT201 (Financial Management)
 
 ---
+
+<div style='page-break-after: always;'></div>
 
 ## MGT402: Cost & Management Accounting
 
@@ -970,6 +1256,9 @@ _"How would you assess a government department's financial health?"_
 - **Variance Analysis**: Comparing actual vs budgeted costs
 - **Break-even Analysis**: Point where revenue equals total costs
 
+
+<div style='page-break-after: always;'></div>
+
 ### Key Terms
 
 | Term                    | Definition                                      |
@@ -980,6 +1269,9 @@ _"How would you assess a government department's financial health?"_
 | **Standard Costing**    | Predetermined costs as benchmarks               |
 | **Overhead**            | Indirect costs not traceable to specific output |
 
+
+<div style='page-break-after: always;'></div>
+
 ### Pakistani Context
 
 - **Public Sector Costing**: Understanding unit costs of government services
@@ -987,17 +1279,25 @@ _"How would you assess a government department's financial health?"_
 - **Cost Overruns**: Common in infrastructure; need for better estimation
 - **PC-I/PC-III/PC-IV**: Project documents requiring cost data
 
+
+<div style='page-break-after: always;'></div>
+
 ### Interview Angles
 
 _"How can cost accounting improve government efficiency?"_
 
 > We rarely know the unit cost of government services—what does issuing one domicile actually cost? Cost analysis reveals inefficiencies (why does District A cost twice District B?), enables comparison, and supports pricing decisions for cost recovery. E-governance investments should show reduced unit costs.
 
+
+<div style='page-break-after: always;'></div>
+
 ### Cross-Links
 
 → MGT613 (Operations), ACC501 (Business Finance), STA301 (Statistics)
 
 ---
+
+<div style='page-break-after: always;'></div>
 
 ## MGT201: Financial Management
 
@@ -1010,6 +1310,9 @@ _"How can cost accounting improve government efficiency?"_
 - **Capital Structure**: Mix of debt and equity financing
 - **Dividend Policy**: Distributing profits to shareholders
 
+
+<div style='page-break-after: always;'></div>
+
 ### Key Models
 
 | Concept                           | Core Idea                                           |
@@ -1019,6 +1322,9 @@ _"How can cost accounting improve government efficiency?"_
 | **Payback Period**                | Time to recover initial investment                  |
 | **WACC**                          | Weighted Average Cost of Capital                    |
 
+
+<div style='page-break-after: always;'></div>
+
 ### Pakistani Context
 
 - **Development Finance**: Evaluating ADP projects via cost-benefit analysis
@@ -1026,17 +1332,25 @@ _"How can cost accounting improve government efficiency?"_
 - **PSDP Allocation**: Federal development priorities
 - **SOE Viability**: Financial health of state enterprises
 
+
+<div style='page-break-after: always;'></div>
+
 ### Interview Angles
 
 _"How should government prioritize development projects?"_
 
 > Apply capital budgeting principles: (1) Calculate cost-benefit ratios—prioritize projects with highest social return, (2) Consider opportunity cost—what else could funds achieve?, (3) Assess fiscal sustainability—recurrent costs after completion, (4) Factor in distributional impact—who benefits? The Rs 100 billion question: school or road?
 
+
+<div style='page-break-after: always;'></div>
+
 ### Cross-Links
 
 → ACC501 (Business Finance), MGT402 (Cost Accounting), ECO403 (Macroeconomics)
 
 ---
+
+<div style='page-break-after: always;'></div>
 
 ## ACC501: Business Finance
 
@@ -1047,6 +1361,9 @@ _"How should government prioritize development projects?"_
 - **Risk and Return**: Higher returns require accepting higher risk
 - **Financial Markets**: Where securities are traded
 - **Corporate Governance**: Systems controlling and directing companies
+
+
+<div style='page-break-after: always;'></div>
 
 ### Key Terms
 
@@ -1059,6 +1376,9 @@ _"How should government prioritize development projects?"_
 | **Leverage**  | Using debt to amplify returns            |
 | **Liquidity** | Ease of converting assets to cash        |
 
+
+<div style='page-break-after: always;'></div>
+
 ### Pakistani Context
 
 - **Pakistan Stock Exchange**: PSX-100 index, key listed companies
@@ -1066,11 +1386,17 @@ _"How should government prioritize development projects?"_
 - **Government Borrowing**: Treasury Bills, PIBs, Sukuk
 - **SME Financing Gap**: Limited access to formal finance
 
+
+<div style='page-break-after: always;'></div>
+
 ### Interview Angles
 
 _"Why is financial literacy important for administrators?"_
 
 > Administrators manage public money—budgets, projects, procurement. Understanding finance helps: (1) Evaluate contractor financial capacity, (2) Understand fiscal constraints (why money is tight), (3) Make better resource allocation decisions, (4) Detect financial irregularities. Financial literacy is professional competence.
+
+
+<div style='page-break-after: always;'></div>
 
 ### Cross-Links
 
@@ -1084,6 +1410,8 @@ _"Why is financial literacy important for administrators?"_
 
 ---
 
+<div style='page-break-after: always;'></div>
+
 ## ECO401: Economics
 
 ### Core Concepts
@@ -1095,6 +1423,9 @@ _"Why is financial literacy important for administrators?"_
 - **Market Equilibrium**: Price where supply equals demand
 - **Economic Systems**: Market, Command, Mixed economies
 
+
+<div style='page-break-after: always;'></div>
+
 ### Key Principles
 
 | Principle               | Core Idea                                       |
@@ -1104,6 +1435,9 @@ _"Why is financial literacy important for administrators?"_
 | **Incentives Matter**   | People respond to changes in costs and benefits |
 | **Trade Creates Value** | Voluntary exchange benefits both parties        |
 
+
+<div style='page-break-after: always;'></div>
+
 ### Pakistani Context
 
 - **Mixed Economy**: Private enterprise with significant state role
@@ -1111,17 +1445,25 @@ _"Why is financial literacy important for administrators?"_
 - **IMF Programs**: External support shaping economic policy
 - **Informal Economy**: Large undocumented sector
 
+
+<div style='page-break-after: always;'></div>
+
 ### Interview Angles
 
 _"What is Pakistan's core economic challenge?"_
 
 > Structural: we consume more than we produce (twin deficits—fiscal and current account). Every few years, we face balance of payments crisis, seek IMF support, stabilize briefly, then return to old patterns. Breaking this cycle requires export-led growth, not import-compression austerity.
 
+
+<div style='page-break-after: always;'></div>
+
 ### Cross-Links
 
 → ECO402 (Microeconomics), ECO403 (Macroeconomics), MGT201 (Financial Management)
 
 ---
+
+<div style='page-break-after: always;'></div>
 
 ## ECO402: Microeconomics
 
@@ -1134,6 +1476,9 @@ _"What is Pakistan's core economic challenge?"_
 - **Elasticity**: Responsiveness of demand/supply to price changes
 - **Market Failures**: Externalities, Public Goods, Information Asymmetry
 
+
+<div style='page-break-after: always;'></div>
+
 ### Key Concepts
 
 | Concept              | Definition                                                 |
@@ -1144,6 +1489,9 @@ _"What is Pakistan's core economic challenge?"_
 | **Externality**      | Cost/benefit affecting parties not in the transaction      |
 | **Public Good**      | Non-excludable, non-rivalrous good                         |
 
+
+<div style='page-break-after: always;'></div>
+
 ### Pakistani Context
 
 - **Agricultural Markets**: Price support, subsidies, market interventions
@@ -1151,17 +1499,25 @@ _"What is Pakistan's core economic challenge?"_
 - **Externalities**: Environmental pollution lacking proper pricing
 - **Public Goods**: Defense, law enforcement, public health
 
+
+<div style='page-break-after: always;'></div>
+
 ### Interview Angles
 
 _"Should government set wheat prices?"_
 
 > This involves trade-offs. Support prices incentivize production (food security) but distort markets and burden treasury. Low prices hurt farmers; high prices hurt consumers. The goal should be predictable, transparent mechanisms—perhaps income support to farmers rather than price controls that distort signals.
 
+
+<div style='page-break-after: always;'></div>
+
 ### Cross-Links
 
 → ECO401 (Economics), ECO403 (Macroeconomics), MGT301 (Marketing)
 
 ---
+
+<div style='page-break-after: always;'></div>
 
 ## ECO403: Macroeconomics
 
@@ -1174,6 +1530,9 @@ _"Should government set wheat prices?"_
 - **Monetary Policy**: Central bank managing money supply and interest rates
 - **Fiscal Policy**: Government taxing and spending
 
+
+<div style='page-break-after: always;'></div>
+
 ### Key Indicators
 
 | Indicator          | Pakistan (Jan 2026) |
@@ -1184,12 +1543,18 @@ _"Should government set wheat prices?"_
 | **Forex Reserves** | $16 billion         |
 | **Debt/GDP**       | ~70%                |
 
+
+<div style='page-break-after: always;'></div>
+
 ### Pakistani Context
 
 - **Fiscal Deficit**: Persistent—spending exceeds revenue
 - **Current Account**: Imports exceed exports, forex pressure
 - **IMF Programs**: External conditionalities shaping policy
 - **SBP Independence**: Monetary policy autonomy (post-2022)
+
+
+<div style='page-break-after: always;'></div>
 
 ### Interview Angles
 
@@ -1200,6 +1565,9 @@ _"What drives Pakistan's inflation?"_
 _"Why do we keep returning to the IMF?"_
 
 > We stabilize through demand compression (cut imports), not structural change (increase exports). Once pressure eases, we relax reforms, consumption rises, imports surge, forex depletes—repeat cycle. Breaking this requires sustained export promotion, energy reform, and tax net expansion beyond the usual suspects.
+
+
+<div style='page-break-after: always;'></div>
 
 ### Cross-Links
 
@@ -1213,6 +1581,8 @@ _"Why do we keep returning to the IMF?"_
 
 ---
 
+<div style='page-break-after: always;'></div>
+
 ## MGT211: Introduction to Business
 
 ### Core Concepts
@@ -1224,6 +1594,9 @@ _"Why do we keep returning to the IMF?"_
 - **Stakeholders**: Anyone affected by business activities
 - **Entrepreneurship**: Starting and managing businesses
 
+
+<div style='page-break-after: always;'></div>
+
 ### Key Concepts
 
 | Concept                   | Definition                                     |
@@ -1233,6 +1606,9 @@ _"Why do we keep returning to the IMF?"_
 | **Social Responsibility** | Obligations beyond profit                      |
 | **Value Chain**           | Activities adding value from input to customer |
 
+
+<div style='page-break-after: always;'></div>
+
 ### Pakistani Context
 
 - **Business Registration**: SECP, provincial registrations
@@ -1240,17 +1616,25 @@ _"Why do we keep returning to the IMF?"_
 - **Industrial Zones**: SEZs, industrial estates
 - **Informal Sector**: Large portion unregistered
 
+
+<div style='page-break-after: always;'></div>
+
 ### Interview Angles
 
 _"How can government support business growth?"_
 
 > (1) Reduce regulatory burden—simplify registration, licensing, (2) Improve infrastructure—reliable power, transport, (3) Access to finance—facilitate credit, (4) Skill development—align training with industry needs, (5) Fair dispute resolution—contract enforcement. The DC can be a facilitator, not just regulator.
 
+
+<div style='page-break-after: always;'></div>
+
 ### Cross-Links
 
 → MGT601 (SME), MGT301 (Marketing), MGT610 (Business Ethics)
 
 ---
+
+<div style='page-break-after: always;'></div>
 
 ## MGT301: Principles of Marketing
 
@@ -1263,6 +1647,9 @@ _"How can government support business growth?"_
 - **Branding**: Creating distinctive identity and associations
 - **Digital Marketing**: Online channels for reaching customers
 
+
+<div style='page-break-after: always;'></div>
+
 ### Key Concepts
 
 | Concept                   | Definition                                       |
@@ -1272,6 +1659,9 @@ _"How can government support business growth?"_
 | **Market Research**       | Gathering data to understand markets             |
 | **Customer Satisfaction** | Meeting or exceeding customer expectations       |
 
+
+<div style='page-break-after: always;'></div>
+
 ### Pakistani Context
 
 - **Government Marketing**: Promoting public programs (Sehat Card, BISP)
@@ -1279,17 +1669,25 @@ _"How can government support business growth?"_
 - **Social Marketing**: Campaigns for behavior change (health, education)
 - **Brand Pakistan**: Country image promotion
 
+
+<div style='page-break-after: always;'></div>
+
 ### Interview Angles
 
 _"How is marketing relevant to public administration?"_
 
 > Marketing thinking improves public services: (1) Understand citizen needs before designing programs, (2) Communicate benefits effectively—many programs fail due to low awareness, (3) Make access easy ("place" in 4Ps), (4) Apply social marketing for behavior change (vaccination, education enrollment). Citizens are our "customers."
 
+
+<div style='page-break-after: always;'></div>
+
 ### Cross-Links
 
 → MCM401 (Public Relations), ENG301 (Business Communication), MGT211 (Business)
 
 ---
+
+<div style='page-break-after: always;'></div>
 
 ## ENG301: Business Communication
 
@@ -1302,6 +1700,9 @@ _"How is marketing relevant to public administration?"_
 - **Active Listening**: Fully concentrating on speaker's message
 - **Feedback**: Response confirming message received and understood
 
+
+<div style='page-break-after: always;'></div>
+
 ### Key Principles
 
 | Principle        | Application                        |
@@ -1312,6 +1713,9 @@ _"How is marketing relevant to public administration?"_
 | **Completeness** | All necessary information included |
 | **Correctness**  | Accurate facts, proper grammar     |
 
+
+<div style='page-break-after: always;'></div>
+
 ### Pakistani Context
 
 - **Official Noting**: Proper file noting conventions
@@ -1319,17 +1723,25 @@ _"How is marketing relevant to public administration?"_
 - **Press Releases**: Government communication to media
 - **Public Speaking**: Addressing gatherings, press conferences
 
+
+<div style='page-break-after: always;'></div>
+
 ### Interview Angles
 
 _"How would you communicate unpopular decisions to citizens?"_
 
 > Effective communication of difficult decisions requires: (1) Transparency about reasons—explain the 'why', (2) Acknowledge concerns—show empathy, (3) Highlight mitigation steps, (4) Use appropriate channels—local leaders, press, social media. Avoid bureaucratic jargon; speak plainly. Poor communication makes good decisions seem bad.
 
+
+<div style='page-break-after: always;'></div>
+
 ### Cross-Links
 
 → MCM401 (Public Relations), MGMT623 (Leadership), HRM624 (Conflict)
 
 ---
+
+<div style='page-break-after: always;'></div>
 
 ## MCM401: Fundamentals of Public Relations
 
@@ -1342,6 +1754,9 @@ _"How would you communicate unpopular decisions to citizens?"_
 - **Reputation Management**: Building and protecting organizational image
 - **Corporate Social Responsibility**: Ethical obligations to society
 
+
+<div style='page-break-after: always;'></div>
+
 ### Key Tools
 
 | Tool                    | Purpose                      |
@@ -1351,6 +1766,9 @@ _"How would you communicate unpopular decisions to citizens?"_
 | **Social Media**        | Direct public engagement     |
 | **Community Relations** | Building local goodwill      |
 
+
+<div style='page-break-after: always;'></div>
+
 ### Pakistani Context
 
 - **DGPR**: Directorate General of Public Relations
@@ -1358,17 +1776,25 @@ _"How would you communicate unpopular decisions to citizens?"_
 - **Crisis PR**: Managing natural disasters, security incidents
 - **Political Communication**: Election campaigns, policy announcements
 
+
+<div style='page-break-after: always;'></div>
+
 ### Interview Angles
 
 _"How would you handle negative media coverage of your district?"_
 
 > (1) Respond promptly—silence is perceived as guilt, (2) Acknowledge valid concerns factually, (3) Correct misinformation with evidence, (4) Highlight corrective actions being taken, (5) Build relationships with journalists before crises. Proactive communication—sharing positive stories regularly—builds credibility for difficult times.
 
+
+<div style='page-break-after: always;'></div>
+
 ### Cross-Links
 
 → ENG301 (Communication), MGT301 (Marketing), MGMT623 (Leadership)
 
 ---
+
+<div style='page-break-after: always;'></div>
 
 ## MGT610: Business Ethics
 
@@ -1381,6 +1807,9 @@ _"How would you handle negative media coverage of your district?"_
 - **Whistleblowing**: Reporting organizational wrongdoing
 - **Conflict of Interest**: Personal interests conflicting with duty
 
+
+<div style='page-break-after: always;'></div>
+
 ### Key Frameworks
 
 | Framework                | Core Idea                                 |
@@ -1390,6 +1819,9 @@ _"How would you handle negative media coverage of your district?"_
 | **Virtue Ethics**        | Character and integrity matter            |
 | **Stakeholder Approach** | Balance interests of all affected parties |
 
+
+<div style='page-break-after: always;'></div>
+
 ### Pakistani Context
 
 - **Corruption Challenges**: Transparency International rankings
@@ -1397,6 +1829,9 @@ _"How would you handle negative media coverage of your district?"_
 - **ESTACODE**: Civil servants' conduct rules
 - **Asset Declaration**: Requirements for public officials
 - **Conflict of Interest**: Rules governing outside interests
+
+
+<div style='page-break-after: always;'></div>
 
 ### Interview Angles
 
@@ -1407,6 +1842,9 @@ _"How would you handle pressure to do something unethical?"_
 _"What is your view on 'grease payments' to expedite work?"_
 
 > "Speed money" is corruption—period. It perpetuates inefficiency (why fix the system if payments flow?) and excludes those who cannot pay. As an administrator, I'd streamline processes to eliminate opportunities for extortion while ensuring accountability for delays. Zero tolerance must mean zero tolerance.
+
+
+<div style='page-break-after: always;'></div>
 
 ### Cross-Links
 
@@ -1420,6 +1858,8 @@ _"What is your view on 'grease payments' to expedite work?"_
 
 ---
 
+<div style='page-break-after: always;'></div>
+
 ## STA301: Statistics and Probability
 
 ### Core Concepts
@@ -1430,6 +1870,9 @@ _"What is your view on 'grease payments' to expedite work?"_
 - **Probability**: Likelihood of events occurring
 - **Distributions**: Patterns of data (Normal, Binomial)
 - **Hypothesis Testing**: Testing claims about populations
+
+
+<div style='page-break-after: always;'></div>
 
 ### Key Terms
 
@@ -1442,6 +1885,9 @@ _"What is your view on 'grease payments' to expedite work?"_
 | **Correlation**        | Relationship strength between variables |
 | **Sample**             | Subset of population studied            |
 
+
+<div style='page-break-after: always;'></div>
+
 ### Pakistani Context
 
 - **PBS**: Pakistan Bureau of Statistics—national data
@@ -1449,17 +1895,25 @@ _"What is your view on 'grease payments' to expedite work?"_
 - **Economic Surveys**: Annual economic data compilation
 - **Data Quality**: Challenges in reliable statistics
 
+
+<div style='page-break-after: always;'></div>
+
 ### Interview Angles
 
 _"How would you use data in district administration?"_
 
 > Data-driven decisions: (1) Track KPIs—immunization rates, school enrollment, revenue collection, (2) Identify disparities—which tehsils lagging?, (3) Allocate resources based on need, (4) Monitor trends—is intervention working? Good administrators obsess over numbers because "what gets measured gets managed."
 
+
+<div style='page-break-after: always;'></div>
+
 ### Cross-Links
 
 → STA630 (Research Methods), MGT613 (Operations), ECO401 (Economics)
 
 ---
+
+<div style='page-break-after: always;'></div>
 
 ## STA630: Research Methods
 
@@ -1472,6 +1926,9 @@ _"How would you use data in district administration?"_
 - **Sampling**: Selecting representative participants
 - **Validity and Reliability**: Accuracy and consistency of findings
 
+
+<div style='page-break-after: always;'></div>
+
 ### Key Concepts
 
 | Concept               | Definition                              |
@@ -1482,6 +1939,9 @@ _"How would you use data in district administration?"_
 | **Primary Data**      | Data collected firsthand                |
 | **Secondary Data**    | Pre-existing data sources               |
 
+
+<div style='page-break-after: always;'></div>
+
 ### Pakistani Context
 
 - **Policy Research**: Evidence base for government decisions
@@ -1489,17 +1949,25 @@ _"How would you use data in district administration?"_
 - **Field Surveys**: Ground-truthing official data
 - **Academic Research**: Universities, think tanks (PIDE, SDPI)
 
+
+<div style='page-break-after: always;'></div>
+
 ### Interview Angles
 
 _"How would you evaluate a government program's effectiveness?"_
 
 > Rigorous evaluation requires: (1) Clear objectives—what was the program meant to achieve?, (2) Baseline data—conditions before intervention, (3) Appropriate indicators—outputs and outcomes, (4) Control/comparison where possible, (5) Mixed methods—quantitative data plus qualitative insights. Too often we declare success without proper measurement.
 
+
+<div style='page-break-after: always;'></div>
+
 ### Cross-Links
 
 → STA301 (Statistics), MGMT630 (Knowledge Management), PSY101 (Psychology)
 
 ---
+
+<div style='page-break-after: always;'></div>
 
 ## PSY101: Introduction to Psychology
 
@@ -1512,6 +1980,9 @@ _"How would you evaluate a government program's effectiveness?"_
 - **Personality**: Enduring patterns of behavior and thought
 - **Stress and Coping**: Managing psychological demands
 
+
+<div style='page-break-after: always;'></div>
+
 ### Key Theories
 
 | Theory                          | Core Idea                           |
@@ -1521,12 +1992,18 @@ _"How would you evaluate a government program's effectiveness?"_
 | **Humanistic (Maslow, Rogers)** | Self-actualization, personal growth |
 | **Social Psychology**           | How others influence behavior       |
 
+
+<div style='page-break-after: always;'></div>
+
 ### Pakistani Context
 
 - **Mental Health**: Underrecognized, stigmatized
 - **Stress in Service**: Burnout among civil servants, police
 - **Behavioral Insights**: Nudges for policy compliance
 - **Community Psychology**: Social support networks
+
+
+<div style='page-break-after: always;'></div>
 
 ### Interview Angles
 
@@ -1537,6 +2014,9 @@ _"How is psychology relevant to administration?"_
 _"How would you handle work-related stress?"_
 
 > I'd practice: (1) Time management—prioritizing what matters, (2) Delegation—trusting subordinates, (3) Boundaries—protecting personal time, (4) Physical activity—proven stress reducer, (5) Social support—colleagues, family. Self-care isn't selfish; an exhausted officer serves no one well. I'd also watch for burnout signs in my team.
+
+
+<div style='page-break-after: always;'></div>
 
 ### Cross-Links
 

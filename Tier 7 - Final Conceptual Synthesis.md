@@ -37,6 +37,8 @@
 
 ---
 
+<div style='page-break-after: always;'></div>
+
 # I. Islam & Ideology of Pakistan (Applied & Interview-Grade)
 
 ## 1. Ideology of Pakistan: Constitutional Vision vs. Governance Reality
@@ -64,6 +66,8 @@ Pakistan is **not** a Theocracy (rule by clergy) but a **Democratic State with I
 
 ---
 
+<div style='page-break-after: always;'></div>
+
 ## 2. Islam vs. Extremism: State Response Failures
 
 ### **The Problem:**
@@ -77,6 +81,8 @@ Why has the state failed to defeat the narrative of TTP/extremists who also clai
 - **Narrative Failure:** We fought kinetically (guns) but lost the battle of narratives because we ceded the _pulpit_ (Minbar) to private actors unchecked by the state.
 
 ---
+
+<div style='page-break-after: always;'></div>
 
 # II. History (Analytical, Lessons-Based)
 
@@ -95,6 +101,8 @@ Why has the state failed to defeat the narrative of TTP/extremists who also clai
 
 ---
 
+<div style='page-break-after: always;'></div>
+
 ## 4. Lessons from East Pakistan (1971) for Modern Federalism
 
 ### **The "Three D's" of Failure:**
@@ -109,6 +117,8 @@ Why has the state failed to defeat the narrative of TTP/extremists who also clai
 
 ---
 
+<div style='page-break-after: always;'></div>
+
 ## 5. Politicization of Bureaucracy
 
 - **Phases:**
@@ -118,6 +128,8 @@ Why has the state failed to defeat the narrative of TTP/extremists who also clai
   - **1990s-2024:** "Patronage System" – Postings/Transfers based on loyalty, not merit.
 
 ---
+
+<div style='page-break-after: always;'></div>
 
 # III. Scenario-Based Governance (The "Hot Seat")
 
@@ -136,6 +148,8 @@ Why has the state failed to defeat the narrative of TTP/extremists who also clai
 
 ---
 
+<div style='page-break-after: always;'></div>
+
 ## 7. Protest Management: Red Zone Strategy
 
 **Scenario:** _Violent mob marching to D-Chowk. Women/children in front row. Response?_
@@ -152,6 +166,8 @@ Why has the state failed to defeat the narrative of TTP/extremists who also clai
 
 ---
 
+<div style='page-break-after: always;'></div>
+
 ## 8. Wheat Crisis Management (The 2024 Failure)
 
 **Scenario:** _Bumper crop, but Govt isn't buying. Prices crash to Rs 3000 (Support Price Rs 3900). Farmers protesting._
@@ -167,6 +183,8 @@ Why has the state failed to defeat the narrative of TTP/extremists who also clai
 
 ---
 
+<div style='page-break-after: always;'></div>
+
 # IV. Structural Challenges (The "Silent Killers")
 
 ## 9. Elite Capture
@@ -174,11 +192,15 @@ Why has the state failed to defeat the narrative of TTP/extremists who also clai
 **Data (UNDP 2020):** 8 Elite Groups (Military, Feudals, Corporate, etc.) capture **$17.4 Billion (PKR 2.66 Trillion)** annually in privileges (tax breaks, subsidies, preferential access). This is ~8% of GDP.
 **Argument:** We are not a poor country; we are a "poorly managed" country where the state subsidizes the rich.
 
+<div style='page-break-after: always;'></div>
+
 ## 10. The Informal Economy ("The Black Hole")
 
 **Data:** Estimated at **$457 Billion (Oct 2025)**, roughly 40% of GDP.
 **Tax Failure:** FBR Tax-to-GDP ratio is stuck at **10.2%**. 72.5% of non-agri workforce is informal.
 **Solution:** Digitization (POS integration), not just more taxes on the salaried class (who paid Rs 243bn in 6 months of FY24).
+
+<div style='page-break-after: always;'></div>
 
 ## 11. Energy Circular Debt
 
@@ -187,12 +209,16 @@ Why has the state failed to defeat the narrative of TTP/extremists who also clai
 **Failure:** We buy power at Rs 24/unit and sell at subsidized rates, or fail to recover bills (Discos).
 **Reform:** Privatize DISCOs, renegotiate IPP terms (as done in 2025 debt restructuring), shift to B2B wheeling.
 
+<div style='page-break-after: always;'></div>
+
 ## 12. Youth Bulge: Dividend or Disaster?
 
 **Stats:** 64% under 30. Unemployment 11.1% (15-24 age group). **31% of Graduates are unemployed** (PIDE).
 **Risk:** If not employed, this demographic becomes fodder for extremism (TLP) or unrest (Arab Spring style).
 
 ---
+
+<div style='page-break-after: always;'></div>
 
 # V. Muslim World Strategy
 
@@ -201,6 +227,8 @@ Why has the state failed to defeat the narrative of TTP/extremists who also clai
 **Policy:** "Pakistan will not be a party to any regional conflict."
 **2024 Test:** Post-tit-for-tat strikes with Iran, Pakistan de-escalated immediately.
 **2025 Shift:** **Strategic Mutual Defense Agreement (SMDA)** with Saudi Arabia. Pakistan positioning as "Security Provider" (nuclear/military professional) while maintaining diplomatic warmth with Iran.
+
+<div style='page-break-after: always;'></div>
 
 ## 14. Muslim Leadership Crisis
 
@@ -212,6 +240,8 @@ Why has the state failed to defeat the narrative of TTP/extremists who also clai
 
 ---
 
+<div style='page-break-after: always;'></div>
+
 # VI. Ethics & Civil Service (The "Steel Frame" Reforged)
 
 ## 15. Neutrality vs. Loyalty
@@ -220,12 +250,16 @@ Why has the state failed to defeat the narrative of TTP/extremists who also clai
 - **Rule:** A civil servant is **not bound to obey illegal orders**.
 - **The "Estacode" Ethical Line:** If an order is illegal, record dissent on the file. If forced, prioritize Article 5 (Loyalty to State/Const) over loyalty to a political boss.
 
+<div style='page-break-after: always;'></div>
+
 ## 16. Administrative Courage
 
 **Concept:** The ability to say "No" to a dominant elite for public interest.
 **Interview Hook:** "Sir, loyalty to the government of the day is essential for continuity, but loyalty to the _State_ is absolute. When they conflict, the State wins."
 
 ---
+
+<div style='page-break-after: always;'></div>
 
 # VII. Future Trajectory (2025-2030)
 
@@ -234,6 +268,8 @@ Why has the state failed to defeat the narrative of TTP/extremists who also clai
 **Policy:** **National AI Policy 2025**. Aims for "Responsible AI".
 **Gap:** Governance framework is weak (no risk-based classification like EU AI Act).
 **Digital Trust Deficit:** Internet shutdowns (X ban since Feb 2024) caused **$1.62 Billion** loss in 2024. IT exports suffer when the "Digital State" is unreliable.
+
+<div style='page-break-after: always;'></div>
 
 ## 18. Climate Migration (The Existential Threat)
 

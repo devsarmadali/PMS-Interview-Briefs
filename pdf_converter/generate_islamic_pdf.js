@@ -26,6 +26,15 @@ const css = `
         background-color: #ffffff;
     }
 
+    /* Page Break Handling */
+    .page-break, div[style*="page-break-after"] {
+        page-break-after: always !important;
+        break-after: page !important;
+        display: block;
+        height: 0;
+        visibility: hidden;
+    }
+
     /* Headings */
     h1, h2, h3, h4, h5, h6 {
         font-family: 'Merriweather', serif;
@@ -61,7 +70,15 @@ const css = `
         margin-top: 0.8em;
     }
 
-    h4, h5, h6 {
+    h4 {
+        font-size: 12pt;
+        font-weight: 700;
+        margin-top: 1em;
+        margin-bottom: 0.5em;
+        color: #2c3e50;
+    }
+
+    h5, h6 {
         font-size: 11pt;
         margin-top: 0.5em;
     }

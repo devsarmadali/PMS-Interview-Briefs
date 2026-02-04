@@ -21,6 +21,8 @@
 
 ---
 
+<div style='page-break-after: always;'></div>
+
 ## 1. Introduction & Institutional Mandate
 
 The Excise, Taxation, and Narcotics Control (ET&NC) Department is the **primary revenue-generating engine** of the Punjab Government (after PRA) and the **first line of defense** against narcotics proliferation. It bridges the gap between **Fiscal Sovereignty** (Taxation) and **Social Protection** (Narcotics Control).
@@ -33,6 +35,8 @@ The Excise, Taxation, and Narcotics Control (ET&NC) Department is the **primary 
 
 ---
 
+<div style='page-break-after: always;'></div>
+
 ## 2. Historical Evolution
 
 - **Colonial Era (1914):** Established under the **Punjab Excise Act, 1914**.
@@ -40,6 +44,8 @@ The Excise, Taxation, and Narcotics Control (ET&NC) Department is the **primary 
 - **2024-25 (The Statutory Overhaul):** The shift from "Annual Rental Value" to **"Taxable Value" (Section 5)** detailed below.
 
 ---
+
+<div style='page-break-after: always;'></div>
 
 ## 3. Comprehensive List of Functions & Services (The "Inspector's Handbook")
 
@@ -69,6 +75,8 @@ The Excise, Taxation, and Narcotics Control (ET&NC) Department is the **primary 
 - **Powers:** Section-backed authority to enter, search, seize, and arrest **without warrant** in narcotics cases.
 
 ---
+
+<div style='page-break-after: always;'></div>
 
 ## 4. DEEP DIVE: The 2025 Property Tax Reforms (Act V of 1958 Amended)
 
@@ -114,6 +122,8 @@ The flat "5%" rate is dead. The new **Schedule (Section 3(2))** introduces a pro
 
 ---
 
+<div style='page-break-after: always;'></div>
+
 ## 5. Key Reforms & Initiatives (2024-2026)
 
 ### 5.1 "Maryam Ki Dastak" (Doorstep Service Delivery)
@@ -128,6 +138,8 @@ The flat "5%" rate is dead. The new **Schedule (Section 3(2))** introduces a pro
 
 ---
 
+<div style='page-break-after: always;'></div>
+
 ## 6. Key Statistics & Data (FY25)
 
 - **FY 2024-25 Revenue Target:** **Rs 55 Billion**.
@@ -137,6 +149,8 @@ The flat "5%" rate is dead. The new **Schedule (Section 3(2))** introduces a pro
 
 ---
 
+<div style='page-break-after: always;'></div>
+
 ## 7. Challenges & Bottlenecks (The "Inspector's View")
 
 1.  **Staffing vs Workload:** Millions of units vs limited Inspectors.
@@ -144,6 +158,8 @@ The flat "5%" rate is dead. The new **Schedule (Section 3(2))** introduces a pro
 3.  **Section 16-A Implementation:** Ensuring Sub-Registrars actually check tax clearance before registering deeds is an inter-departmental challenge.
 
 ---
+
+<div style='page-break-after: always;'></div>
 
 ## 8. Interview Hooks (High-Value "Insider" Lines)
 

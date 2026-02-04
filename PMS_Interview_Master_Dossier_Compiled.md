@@ -129,6 +129,8 @@ _(Last updated: January 2026)_
 - "The unique feature of this 24th program is the focus on the Provinces: specifically, the condition to align Provincial Agricultural Income Tax with Federal Personal Income Tax rates."
 - "We have traded 'immediate default' for 'slow suffocation' unless we pivot from _stabilization_ to _structural export growth_—currently, our growth relies on import compression."
 
+<div style='page-break-after: always;'></div>
+
 ## 2. Inflation, Taxation & Energy Crises (2024–2026)
 
 _(Last updated: January 2026)_
@@ -183,6 +185,8 @@ _(Last updated: January 2026)_
 - "Sir, the tragedy is that **94% of our net revenue** goes to debt servicing. We are running the country on borrowed money, which is why the IMF dictates our sovereign choices."
 - "The **Tajir Dost Scheme's failure** is a case study in political economy: the state could not politically compel the traders to register, eventually conceding to the IMF to scrap it."
 - "While inflation is down to 5.6%, this is largely due to the **high base effect** and demand suppression. It is not structural efficiency."
+
+<div style='page-break-after: always;'></div>
 
 ## 3. Civil–Military Balance & Constitutional Order (2024–2026)
 
@@ -240,6 +244,8 @@ _(Last updated: January 2026)_
 - "The SIFC represents a paradigm shift: we have moved from asking 'Why is the military in business?' to 'How can the military's efficiency rescue the economy?' It is the formalization of the hybrid regime."
 - "While the SIFC has streamlined FDI approvals, the concern remains that 'economic security' is superseding 'democratic accountability,' as seen in the hurried passage of the 26th Amendment."
 
+<div style='page-break-after: always;'></div>
+
 ## 4. Punjab Governance, Law & Order & Defamation Act (2024–2026)
 
 _(Last updated: January 2026)_
@@ -292,6 +298,8 @@ _(Last updated: January 2026)_
 - "The 'Maryam Governance Model' is defined by _visible, high-tech interventions_ (Air Ambulance, Safe Cities). It is impressive, but critics ask if these are _islands of excellence_ in a sea of administrative decay."
 - "The recent surrender of Kacha dacoits (Jan 2026) proves that when the state decides to establish its writ through _technological superiority_ (drones/APCs) and _institutional will_, no 'no-go area' can survive."
 
+<div style='page-break-after: always;'></div>
+
 ## 5. Political Stability, Elections & Legitimacy Crisis (2024–2026)
 
 _(Last updated: January 2026)_
@@ -343,6 +351,8 @@ _(Last updated: January 2026)_
 - "Sir, the 'Form 45 vs Form 47' controversy is not just a legal dispute; it is a _crisis of faith_ in the electoral process. Until this is transparently resolved, the government will suffer from a perpetual 'legitimacy tax' on all its decisions."
 - "The tragedy of 2025 is that we have 'stability of tenure' for the government, but not 'stability of politics' for the country. The streets remain volatile even if the parliament is calm."
 - "A 'Grand Dialogue' is the only exit, but it requires a _Charter of Economy_ where all parties agree that IMF reforms are 'off-limits' for political point-scoring—currently, neither side is willing to blink."
+
+<div style='page-break-after: always;'></div>
 
 ## 6. Terrorism Resurgence & Operation Azm-e-Istehkam (2024–2026)
 
@@ -397,6 +407,8 @@ _(Last updated: January 2026)_
 - "The 'Punjab Spillover' in Mianwali is a wake-up call: the Indus River is no longer a security barrier. If TTP is not contained in KP, the battleground will shift to the heartland."
 - "Our Afghan policy has come full circle: we once sought 'Strategic Depth' in Afghanistan; today, the TTP uses Afghanistan as 'Strategic Depth' against us."
 
+<div style='page-break-after: always;'></div>
+
 ## 7. Judiciary–Executive Conflict & Rule of Law (2024–2026)
 
 _(Last updated: January 2026)_
@@ -448,6 +460,8 @@ _(Last updated: January 2026)_
 - "Sir, the Rule of Law Index ranking (130th) tells the story: we have prioritized 'Executive Stability' over 'Judicial Independence.' The courts are now quiet, but justice is silent."
 - "The resignation of Justice Mansoor Ali Shah is a watershed moment; it signifies the defeat of the 'Judicial Independence' narrative that began with the Lawyers' Movement in 2007."
 - "We have moved from a 'Judiciary-Civilian Conflict' to a 'Judiciary-Parliament Alignment,' but at the cost of the Separation of Powers. Parliament is supreme, but the Constitution is now malleable."
+
+<div style='page-break-after: always;'></div>
 
 ## 8. Pakistan-US Relations (Post-Trump Return 2025)
 
@@ -501,6 +515,8 @@ _(Last updated: January 2026)_
 - "Sir, the PTI's hope that 'Trump will release Khan' contradicts the core tenet of Trump's foreign policy: _transactionalism_. He will deal with the GHQ, not the Adiala prisoner, because the former offers security solutions."
 - "We are seeing a _schizophrenic_ US policy: 'State Department Pragmatism' supports the coalition government, while 'Congressional Idealism' attacks it on human rights. Pakistan relies on the former."
 - "The 'Cipher Narrative' has come full circle: The party that accused the US of _ousting_ their leader is now hiring lobbyists in DC to _rescue_ him."
+
+<div style='page-break-after: always;'></div>
 
 ## 9. Pakistan–China: CPEC Reset & Security Crisis (2024–2026)
 
@@ -560,6 +576,8 @@ _(Last updated: January 2026)_
 - "The demand for 'Chinese boots on the ground' is a red line for our sovereignty, but it reflects the depth of Beijing's anxiety. We are testing the patience of our only strategic lender."
 - "Gwadar is a paradox: a world-class port surrounded by a third-world slum. The _Haq Do Tehreek_ protests prove that you cannot build a global hub while alienating the local population."
 
+<div style='page-break-after: always;'></div>
+
 ## 10. Federal-Provincial Fiscal Tensions (NFC & National Fiscal Pact)
 
 _(Last updated: January 2026)_
@@ -617,6 +635,8 @@ _(Last updated: January 2026)_
 
 ---
 
+
+<div style='page-break-after: always;'></div>
 
 # PMS/CSS Interview Dossier – Tier 2 (Very Likely Topics)
 
@@ -697,6 +717,8 @@ A converging crisis of agricultural mismanagement involving a multi-billion rupe
 - **Subsidy Reform vs. Production:** Can we afford to remove fertilizer subsidies (IMF requirement) without destroying our agricultural base?
 - **Solution:** Digitization of crop reporting (SPARCO/satellite data) to prevent data manipulation.
 
+<div style='page-break-after: always;'></div>
+
 ## 12. Energy Circular Debt & Power Sector Reforms (2024–2025)
 
 ### **What It Is**
@@ -766,6 +788,8 @@ A structural crisis where the power sector’s debt stock persists (~Rs 2.4 Tril
 - **Structurally Flawed Contracts:** Why did we sign "Take or Pay" deals in dollars? (1994/2015 policies).
 - **The "Death Spiral":** High tariffs -> people switch to solar/off-grid -> demand drops -> remaining capacity charges spread over fewer units -> tariffs rise further.
 - **Privatization vs. Management Contracts:** Is the Concession model (outsourcing management) better than selling the asset (GEPCO vs FESCO)?
+
+<div style='page-break-after: always;'></div>
 
 ## 13. Climate Change Impacts on Punjab (Smog, Heat & Water)
 
@@ -842,6 +866,8 @@ Punjab is entering an "Unlivable Era" manifested by record-breaking toxic **Smog
 - **Urban Sprawl:** The need for vertical cities to stop eating up agricultural land and recharge zones.
 - **Water Pricing:** Should we tax groundwater extraction for industry/large agriculture?
 
+<div style='page-break-after: always;'></div>
+
 ## 14. Afghan Situation & Border Security (2024–2025)
 
 ### **What It Is**
@@ -910,6 +936,8 @@ Relations with Afghanistan have hit a historic low due to TTP cross-border attac
 - **Border Management:** Is a "Hard Border" (Visas/Passports only) actually enforceable for Pashtun tribes on both sides?
 - **Economic Leverage:** Has choking transit trade worked to pressure the Taliban? (No, they just pivoted to Iran/Chabahar).
 
+<div style='page-break-after: always;'></div>
+
 ## 15. Iran–Pakistan Relations & Gas Pipeline (2024–2025)
 
 ### **What It Is**
@@ -975,6 +1003,8 @@ Relations are recovering after a dramatic tit-for-tat missile exchange in Jan 20
 - **The $18 Billion Dilemma:** Is it better to build the pipe and anger the US, or face the fine and bankrupt the state? (Solution: "Force Majeure" argument vs partial construction).
 - **Strategic Autonomy:** Does Pakistan have the foreign policy independence to pursue its energy interests like India?
 - **Proxy Warfare:** Both sides accuse the other of harboring insurgents (Jaish vs BLA)—how to resolve this trust deficit?
+
+<div style='page-break-after: always;'></div>
 
 ## 16. Middle East Wars & Pakistan’s Posture (2024–2025)
 
@@ -1044,6 +1074,8 @@ Balancing active diplomatic and humanitarian support for Palestine (Gaza) and Le
 - **Economic Statecraft:** Is the SIFC model (military guarantee for investment) the only way to attract FDI?
 - **The "Two-State" Reality:** With the Middle East ablaze, is the Two-State solution still viable, or just a diplomatic talking point?
 - **Asset Monetization:** Is outsourcing airport management a smart reform or selling the family silver?
+
+<div style='page-break-after: always;'></div>
 
 ## 17. Media Freedom & Digital Regulation (2024–2025)
 
@@ -1115,6 +1147,8 @@ A period of intense state regulation of the digital sphere, characterized by a *
 - **Regulation vs Censorship:** Every country regulates the internet (e.g., EU's GDPR), so why is Pakistan's regulation called "Authoritarian"? (Answer: Lack of transparency/parliamentary oversight).
 - **Fifth Generation Warfare:** Is the state justified in controlling narratives if "Hostile Agencies" use social media to destabilize the country?
 
+<div style='page-break-after: always;'></div>
+
 ## 18. Bureaucratic Reforms & Rightsizing (2024–2025)
 
 ### **What It Is**
@@ -1181,6 +1215,8 @@ A major austerity and reform drive to reduce the "colossal" size of the Federal 
 - **Retaining the Elite:** Why abolish the Ministry of Health (provincial subject) but keep dozens of Joint Secretaries in Islamabad doing nothing?
 - **Pension Bombshell:** Is the shift to contributory pension unfair to new officers, or a necessary evil for national survival?
 - **The 18th Amendment Gap:** Why did it take 14 years to realize we didn't need a Federal Public Works Department?
+
+<div style='page-break-after: always;'></div>
 
 ## 19. Urban Governance & Development (Lahore Focus) (2024–2025)
 
@@ -1250,6 +1286,8 @@ Punjab, particularly Lahore, is witnessing a governance overhaul focused on **"S
 - **Public vs Private Management:** Why did we nationalize waste management (kick out Turks) only to privatize it again at double the cost?
 - **Smog Solution:** Are 500 buses enough for a city of 13 million? (Need thousands).
 - **Priorities:** Is spending billions on cameras (Safe City) justified when street crimes are still rising?
+
+<div style='page-break-after: always;'></div>
 
 ## 20. Water Scarcity & Indus Basin Stress (2024–2025)
 
@@ -1325,11 +1363,15 @@ An escalating inter-provincial conflict over water distribution, exacerbated by 
 ---
 
 
+<div style='page-break-after: always;'></div>
+
 # PMS/CSS Interview Dossier – Tier 3 (Social, Legal & Administrative Niche)
 
 _Focus: Administrative maneuvering, policy implementation challenges, and management solutions. Follows the **Master Template**._
 
 ---
+
+<div style='page-break-after: always;'></div>
 
 ## 21. Education Emergency & The "26 Million" Challenge (2025)
 
@@ -1377,6 +1419,8 @@ _Focus: Administrative maneuvering, policy implementation challenges, and manage
 
 ---
 
+<div style='page-break-after: always;'></div>
+
 ## 22. Health Sector Reforms: Sehat Card & Autonomy
 
 ### 1. What it is (Core Definition)
@@ -1420,6 +1464,8 @@ _Focus: Administrative maneuvering, policy implementation challenges, and manage
 - **"The challenge with Polio is not medical, it is administrative. We treat 'Refusals' as a criminal problem (using Police) instead of a social problem (using Local Influencers)."**
 
 ---
+
+<div style='page-break-after: always;'></div>
 
 ## 23. Judicial Reforms: The 26th & 27th Amendments
 
@@ -1465,6 +1511,8 @@ _Focus: Administrative maneuvering, policy implementation challenges, and manage
 
 ---
 
+<div style='page-break-after: always;'></div>
+
 ## 24. Population Explosion: The "Fiscal Trap"
 
 ### 1. What it is (Core Definition)
@@ -1509,6 +1557,8 @@ _Focus: Administrative maneuvering, policy implementation challenges, and manage
 
 ---
 
+<div style='page-break-after: always;'></div>
+
 ## 25. Local Government Stagnation: The "Administrator Raj"
 
 ### 1. What it is (Core Definition)
@@ -1552,6 +1602,8 @@ _Focus: Administrative maneuvering, policy implementation challenges, and manage
 - **"Sir, we have 'Administrator Raj' because MPAs view Mayors as rivals. Until MPAs legislate themselves out of 'Development Politics', Local Governments will never succeed."**
 
 ---
+
+<div style='page-break-after: always;'></div>
 
 ## 26. Youth & IT: The "National Firewall" Challenge (2025)
 
@@ -1598,6 +1650,8 @@ _Focus: Administrative maneuvering, policy implementation challenges, and manage
 
 ---
 
+<div style='page-break-after: always;'></div>
+
 ## 27. Gender: Economic Participation (Global Gap Report 2025)
 
 ### 1. What it is (Core Definition)
@@ -1642,11 +1696,15 @@ _Focus: Administrative maneuvering, policy implementation challenges, and manage
 ---
 
 
+<div style='page-break-after: always;'></div>
+
 # PMS/CSS Interview Dossier – Tier 4 (International Relations & Strategic Case Studies)
 
 _Focus: Geopolitics, Strategic Economic Projects, and Foreign Policy analysis for the interview. Follows the **Master Template**._
 
 ---
+
+<div style='page-break-after: always;'></div>
 
 ## 28. US-Pakistan Relations: The "Transactional" Reset (2025-26)
 
@@ -1694,6 +1752,8 @@ _Focus: Geopolitics, Strategic Economic Projects, and Foreign Policy analysis fo
 
 ---
 
+<div style='page-break-after: always;'></div>
+
 ## 29. CPEC Phase 2 & ML-1: The "Consortium" Model
 
 ### 1. What it is (Core Definition)
@@ -1740,6 +1800,8 @@ _Focus: Geopolitics, Strategic Economic Projects, and Foreign Policy analysis fo
 
 ---
 
+<div style='page-break-after: always;'></div>
+
 ## 30. Pakistan-India Relations: The "Hybrid" Standoff (2025)
 
 ### 1. What it is (Core Definition)
@@ -1785,6 +1847,8 @@ _Focus: Geopolitics, Strategic Economic Projects, and Foreign Policy analysis fo
 - **"Our 'No Trade' policy is increasingly self-harming. We buy Indian wire/medicines via Dubai at a markup. A 'Wagah Border Trade Corridor' for essentials could lower inflation without compromising our Kashmir stance."**
 
 ---
+
+<div style='page-break-after: always;'></div>
 
 ## 31. Reko Diq & SIFC: The Mining Game-Changer (2025-28)
 
@@ -1834,6 +1898,8 @@ _Focus: Geopolitics, Strategic Economic Projects, and Foreign Policy analysis fo
 
 ---
 
+<div style='page-break-after: always;'></div>
+
 ## 32. Climate Diplomacy: COP30 & The "Loss" Fund
 
 ### 1. What it is (Core Definition)
@@ -1882,9 +1948,13 @@ _Focus: Geopolitics, Strategic Economic Projects, and Foreign Policy analysis fo
 ---
 
 
+<div style='page-break-after: always;'></div>
+
 # PMS/CSS Interview Dossier – Tier 5 (District Profile: Vehari & Mailsi)
 
 _Focus: The "Home Ground". This is your stronghold. You must know it better than the interviewer. The focus here is on the **Cotton Economy**, **Tribal Dynamics**, and **Administrative Challenges** specific to Vehari._
+
+<div style='page-break-after: always;'></div>
 
 ## 33. District Anatomy: Deep Dive
 
@@ -1937,6 +2007,8 @@ _Focus: The "Home Ground". This is your stronghold. You must know it better than
 
 ---
 
+<div style='page-break-after: always;'></div>
+
 ## 34. Notable Personalities (Sons of Soil)
 
 ### **1. Politicians (The Power Brokers)**
@@ -1972,6 +2044,8 @@ _Focus: The "Home Ground". This is your stronghold. You must know it better than
 
 ---
 
+<div style='page-break-after: always;'></div>
+
 ## 35. District Snapshot: Vehari
 
 - **Population (2023):** 3.43 Million (Rural: 77% | Urban: 23%) | **Literacy:** 59.1% (Male: 66%, Female: 51%).
@@ -1989,6 +2063,8 @@ _Focus: The "Home Ground". This is your stronghold. You must know it better than
   - 1925: Nili Bar Project launched (Canal irrigation).
   - 1976: Granted District Status (July 1).
   - **"Cotton King":** Historically known as the "Cotton King District" for highest production in Pakistan.
+
+<div style='page-break-after: always;'></div>
 
 ## 36. Tehsil Mailsi: The Strategic & Historical Core
 
@@ -2012,6 +2088,8 @@ _Focus: The "Home Ground". This is your stronghold. You must know it better than
 
 ---
 
+<div style='page-break-after: always;'></div>
+
 ## 37. Key Economic Crisis: The "Cotton Collapse" (2024-26)
 
 - **The Issue:** Vehari is the "King of Cotton" (Cotton Belt). But in 2025, the economy crashed.
@@ -2023,6 +2101,8 @@ _Focus: The "Home Ground". This is your stronghold. You must know it better than
   - _Interview Angle:_ "Sir, the law and order in Vehari is directly linked to the spot price of Cotton. My focus as AC Mailsi would be to ensure the **'Cotton Control Ordinance'** is enforced so farmers get the government support price, keeping the rural economy alive."
 
 ---
+
+<div style='page-break-after: always;'></div>
 
 ## 38. Development Portfolio (ADP 2024-25)
 
@@ -2039,6 +2119,8 @@ _Focus: The "Home Ground". This is your stronghold. You must know it better than
 
 ---
 
+<div style='page-break-after: always;'></div>
+
 ## 39. The "Deputy Commissioner's Diary" (Priorities 2025)
 
 If you are asked, _"What are the challenges of Vehari today?"_
@@ -2052,6 +2134,8 @@ If you are asked, _"What are the challenges of Vehari today?"_
 
 ---
 
+<div style='page-break-after: always;'></div>
+
 ## 40. Interview "Hook" for Mailsi
 
 _"Sir, Mailsi is not just a Tehsil; it is a hydrological command center. With the Syphon Mailsi, we feed the deserts of Cholistan. My district's challenge is that we feed the province (Cotton/Wheat), but we are starved of industrial royalty. My vision for Vehari is to move from 'Raw Cotton' to 'Value Added Textiles' by establishing a specialized **Agri-Industrial Park** in Burewala."_
@@ -2061,11 +2145,15 @@ _"Sir, Mailsi is not just a Tehsil; it is a hydrological command center. With th
 ---
 
 
+<div style='page-break-after: always;'></div>
+
 # PMS/CSS Interview Dossier – Tier 6 (High-Probability & "Curveball" Topics)
 
 _Focus: These are specific, analytical tracks often probed in interviews. This file follows the **Master Template** to ensure zero blind spots._
 
 ---
+
+<div style='page-break-after: always;'></div>
 
 ## 41. Middle East Crisis, Gaza & Pakistan’s Strategic Lens (2025-26)
 
@@ -2114,6 +2202,8 @@ _Focus: These are specific, analytical tracks often probed in interviews. This f
 - **"Pakistan’s position is 'Moral Realism': we support the Palestinian cause morally, but realistically, we align with the OIC consensus to avoid diplomatic isolation."**
 
 ---
+
+<div style='page-break-after: always;'></div>
 
 ## 42. PMS (Provincial Management Service) & Ministerial Quota
 
@@ -2167,6 +2257,8 @@ _Focus: These are specific, analytical tracks often probed in interviews. This f
 
 ---
 
+<div style='page-break-after: always;'></div>
+
 ## 43. Generational Shifts & Demographic Politics (Gen Z vs Boomers)
 
 ### 1. What it is (Core Definition)
@@ -2211,6 +2303,8 @@ _Focus: These are specific, analytical tracks often probed in interviews. This f
 - **"Gen Z does not vote for 'Nali-Sarak' (Drains/Roads); they vote for 'Narrative.' The era of patronage politics is dying with the Boomer generation."**
 
 ---
+
+<div style='page-break-after: always;'></div>
 
 ## 44. AI Revolution in Governance (Punjab Lens)
 
@@ -2261,6 +2355,8 @@ _Focus: These are specific, analytical tracks often probed in interviews. This f
 
 ---
 
+<div style='page-break-after: always;'></div>
+
 ## 45. Pakistan–Saudi Defense Relations (The "SMDA" Shift)
 
 ### 1. What it is (Core Definition)
@@ -2306,6 +2402,8 @@ _Focus: These are specific, analytical tracks often probed in interviews. This f
 - **"Sir, the SMDA shifts us from a 'Client-Patron' relationship to a 'Partner-Partner' relationship. We are no longer just asking for oil; we are offering high-tech defense solutions like the JF-17."**
 
 ---
+
+<div style='page-break-after: always;'></div>
 
 ## 46. Global Order & Sovereignty Erosion (Venezuela/Russia Lens)
 
@@ -2355,6 +2453,8 @@ _Focus: These are specific, analytical tracks often probed in interviews. This f
 ---
 
 
+<div style='page-break-after: always;'></div>
+
 # PMS/CSS Interview Dossier – Tier 7 (Final Conceptual Synthesis)
 
 **"The Thinking Officer's Guide"**
@@ -2362,6 +2462,8 @@ _Focus: These are specific, analytical tracks often probed in interviews. This f
 > **Note:** This final tier addresses the _conceptual_ and _abstract_ gaps. These questions test your _intellectual depth_, not just your data retention. The panel uses these to determine if you have the "Officer's Mindset" (Balanced, Analytical, Futuristic).
 
 ---
+
+<div style='page-break-after: always;'></div>
 
 # I. Islam & Ideology of Pakistan (Applied & Interview-Grade)
 
@@ -2390,6 +2492,8 @@ Pakistan is **not** a Theocracy (rule by clergy) but a **Democratic State with I
 
 ---
 
+<div style='page-break-after: always;'></div>
+
 ## 48. Objectives Resolution (1949): Relevance Today
 
 ### **What It Is:**
@@ -2407,6 +2511,8 @@ Critics argue it relegated minorities to "second-class citizens" by stating the 
 It remains the _Grundnorm_ (Basic Norm). Every constitution (1956, 1962, 1973) is built on it. It serves as the "filter" through which all legislation must pass.
 
 ---
+
+<div style='page-break-after: always;'></div>
 
 ## 49. Islam vs. Extremism: State Response Failures
 
@@ -2426,6 +2532,8 @@ Why has the state failed to defeat the narrative of TTP/extremists who also clai
 
 ---
 
+<div style='page-break-after: always;'></div>
+
 # II. History (Analytical, Lessons-Based)
 
 ## 50. Why Constitutional Systems Failed Repeatedly?
@@ -2442,6 +2550,8 @@ Why has the state failed to defeat the narrative of TTP/extremists who also clai
 
 ---
 
+<div style='page-break-after: always;'></div>
+
 ## 51. Lessons from East Pakistan (1971)
 
 ### **The "Three D's" of Failure:**
@@ -2455,6 +2565,8 @@ Why has the state failed to defeat the narrative of TTP/extremists who also clai
 "Sir, the lesson of 1971 is that _Federation_ is a contract, not a conquest. If we do not devolve power (NFC/18th Amendment) and respect local identity, the 'Centripetal Forces' (pulling together) weaken against 'Centrifugal Forces' (pulling apart)."
 
 ---
+
+<div style='page-break-after: always;'></div>
 
 ## 52. Civil-Military Relations: The Historical Tension
 
@@ -2472,6 +2584,8 @@ The military is the most _organized_, _modern_, and _disciplined_ institution in
 
 ---
 
+<div style='page-break-after: always;'></div>
+
 # III. Scenario-Based Governance (The "Hot Seat")
 
 ## 53. Smog Emergency: Economy vs. Public Health
@@ -2487,6 +2601,8 @@ The military is the most _organized_, _modern_, and _disciplined_ institution in
     - **Compromise (face-saving):** Allow "online delivery" or "wholesale" operations during off-hours, but retail closure is non-negotiable.
 
 ---
+
+<div style='page-break-after: always;'></div>
 
 ## 54. Protest Management: Law Enforcement vs. Civil Liberties
 
@@ -2504,6 +2620,8 @@ The military is the most _organized_, _modern_, and _disciplined_ institution in
 
 ---
 
+<div style='page-break-after: always;'></div>
+
 ## 55. Political Pressure on DC/AC
 
 **Scenario:** _The local MPA demands you transfer a Patwari who is "not listening" to him. The Patwari is honest. The MPA threatens to have you transferred._
@@ -2515,6 +2633,8 @@ The military is the most _organized_, _modern_, and _disciplined_ institution in
 3.  **Logic:** Delay and defuse. Protect the subordinate. If transferred, leave with dignity. Do not compromise the chain of command for political survival.
 
 ---
+
+<div style='page-break-after: always;'></div>
 
 # IV. Future Trends (The "Visionary Section")
 
@@ -2538,6 +2658,8 @@ A "bulge" is neutral. It becomes a **Dividend** if the "3 Es" are met:
 
 ---
 
+<div style='page-break-after: always;'></div>
+
 ## 57. National Security Policy (NSP) 2022-2026: The "Geoeconomics" Pivot
 
 ### **The Concept:**
@@ -2555,6 +2677,8 @@ The NSP marks a paradigm shift from **Geostrategy** (Security/Defense-centric) t
 "Policy is good on paper, but **Geoeconomics requires Geopolitical stability.** You cannot trade with neighbors (India/Afghanistan) if your borders are hot. Thus, our economic potential is currently held hostage by unresolved political disputes."
 
 ---
+
+<div style='page-break-after: always;'></div>
 
 ## 58. The "Soft Power" Deficit
 

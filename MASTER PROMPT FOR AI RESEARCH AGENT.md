@@ -59,6 +59,9 @@ You must capture **both**:
 #### 2. STRUCTURE (USE EXACTLY THIS TEMPLATE)
 
 ```md
+
+<div style='page-break-after: always;'></div>
+
 ## [Topic Title]
 
 _(Last updated: Month Year)_
@@ -152,6 +155,8 @@ Below is a **single, precise master prompt** you can reuse for an **AI research 
 
 ---
 
+<div style='page-break-after: always;'></div>
+
 ## MASTER PROMPT FOR AI RESEARCH AGENT
 
 _(CSS / PMS Interview Deep-Prep Mode)_
@@ -209,6 +214,9 @@ You must capture **both**:
 #### 2. STRUCTURE (USE EXACTLY THIS TEMPLATE)
 
 ```md
+
+<div style='page-break-after: always;'></div>
+
 ## [Topic Title]
 
 _(Last updated: Month Year)_
