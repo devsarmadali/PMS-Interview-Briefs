@@ -1,0 +1,97 @@
+12. SCIENCES OF HADITH (ULOOM-UL-HADITH)
+
+A. CONCEPTUAL FOUNDATION
+
+Definition: Hadith = Sayings, actions, approvals, and attributes of Prophet Muhammad (PBUH).
+Components:
+Matn: Text/content of the Hadith
+Sanad/Isnad: Chain of narrators from collector to Prophet
+
+Importance: Sunnah is second source of Shariah; explains Quran's concise commands; establishes Islamic lifestyle.
+B. CLASSIFICATION OF HADITH
+
+By Chain Strength:
+Sahih (Authentic), Continuous chain; reliable narrators; no defects: Legally binding
+Hasan (Good), Slightly weaker narrators; otherwise sound: Legally binding
+Da'if (Weak), Broken chain or unreliable narrator: Not for legal rulings; may cite for virtue
+Mawdu (Fabricated), Invented; liar in chain: Absolutely rejected
+
+By Chain Continuity:
+Musnad: Chain reaches Prophet
+Mursal: Tabi'i quotes Prophet directly (Companion missing)
+Munqati': Break in chain anywhere
+Mu'dal: Two or more consecutive narrators missing
+Mu'allaq: Beginning of chain omitted
+
+By Number of Narrators:
+Mutawatir, So many narrators at each level that fabrication is impossible: Absolute certainty (Qat'i)
+Ahad, Limited number of narrators: Probable (Zanni); majority accept for law
+Mashhur, Started as Ahad, became widely known: Strong
+Aziz, At least two narrators at each level: Moderate
+Gharib, Only one narrator at some level: Weakest of acceptable
+
+C. MAJOR HADITH COLLECTIONS
+
+Sunni Canonical Collections (Kutub al-Sittah):
+Sahih Bukhari: Muhammad ibn Ismail al-Bukhari; 870 CE; ~7,275 (2,602 unique); Most authentic; strict criteria
+Sahih Muslim: Muslim ibn al-Hajjaj; 875 CE; ~7,500; Systematic arrangement
+Sunan Abu Dawud: Abu Dawud al-Sijistani; 889 CE; ~4,800; Legal focus
+Jami' al-Tirmidhi: Muhammad ibn Isa al-Tirmidhi; 892 CE; ~3,956; Includes grading; Fiqh discussions
+Sunan al-Nasa'i: Ahmad ibn Shu'ayb al-Nasa'i; 915 CE; ~5,700; Strict on narrators
+Sunan Ibn Majah: Ibn Majah al-Qazwini; 887 CE; ~4,341; Contains some weak Hadiths
+
+Other Important Collections:
+Muwatta Imam Malik: Earliest compilation; Madinah practice
+Musnad Ahmad: Comprehensive; organized by Companion
+Sahih Ibn Hibban: Authentic collection with unique arrangement
+Mustadrak al-Hakim: Claims Hadiths meeting Bukhari/Muslim criteria but not included
+
+D. HADITH AUTHENTICATION METHODOLOGY (JARH WA TA'DIL)
+
+Narrator Evaluation Criteria:
+Adl (Uprightness): Muslim, mature, sane, pious, no major sins
+Dabt (Precision): Accurate memory; consistent narration
+Ittisal (Continuity): Met the person they narrate from
+No Shudhudh: Not contradicting stronger narrations
+No Illah: No hidden defects in chain or text
+
+Biographical Sciences (Ilm al-Rijal):
+• Thousands of narrator biographies compiled
+• Each narrator's reliability assessed
+• Birth, death, teachers, students, character documented
+E. HADITH AND QURAN RELATIONSHIP
+
+Confirming (Mu'akkid), Hadith restates Quranic ruling: Prayer, Zakat emphasized in Hadith
+Explaining (Mubayyin), Hadith details Quranic command: Prayer timings, Hajj rituals
+Adding (Za'id), Hadith adds to Quran without contradiction: Prohibition of wearing gold for men
+Specifying (Mukhassas), Hadith limits general Quranic rule: Inheritance—"No Muslim inherits from kafir" limits 4:11
+
+F. COMMON MISCONCEPTIONS & FABRICATED HADITHS
+
+Signs of Fabrication:
+• Excessive reward for minor acts
+• Contradiction with Quran or established Sunnah
+• Known liar in chain
+• Poor Arabic (Prophet was most eloquent)
+• Historical anachronism
+Famous Fabricated "Hadiths":
+"Love of homeland is part of faith": No authentic chain; nationalist invention
+"Seek knowledge even unto China": Extremely weak; scholars divided
+"Differences of my Ummah are mercy": Weak chain; misused to justify disunity
+
+How to Verify: Consult Hadith scholars; use authenticated collections; check grading by classical authorities.
+G. INTERVIEW ANGLES
+
+"CAN HADITH BE REJECTED IF IT SEEMS TO CONTRADICT REASON?"
+
+Authentic Hadith cannot be rejected based on personal discomfort. However, authentication must be verified first—many circulated "Hadiths" are weak or fabricated. If authentically Sahih, apparent contradiction with reason may indicate our misunderstanding. Scholars reconcile seeming contradictions through contextual analysis. Rejecting Sahih Hadith is dangerous—it undermines the entire Sunnah which explains Quran.
+"WHAT IS THE DIFFERENCE BETWEEN HADITH AND SUNNAH?"
+
+Technically: Hadith is the reported saying/action; Sunnah is the established practice. Practically: Hadith is the vehicle; Sunnah is the norm derived from it. Some Sunnah practices are Mutawatir (five daily prayers) even if individual Hadiths about them are Ahad. The distinction matters in legal weight—Mutawatir Sunnah has certainty; Ahad Hadith has probability.
+H. INTERVIEW POINTERS (HIGH-UTILITY)
+
+1. Bukhari's Criteria: Strictest; only 2,602 unique Hadiths from 600,000 examined.
+2. Isnad System: Unique to Islam; no other tradition has comparable verification.
+3. Mutawatir vs. Ahad: Mutawatir = certain; Ahad = probable but actionable.
+4. Fabrication Signs: Know common fabricated "Hadiths" to avoid citing them.
+5. Quotable: "Whoever lies about me intentionally, let him take his seat in Hellfire" (Hadith)—strict verification imperative.

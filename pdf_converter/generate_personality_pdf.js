@@ -8,8 +8,8 @@ const md = require('markdown-it')({
 });
 
 // Input and Output Paths
-const inputPath = path.join('c:\\Users\\SA\\Documents\\PMS- Interview', 'Personality_Interview_Briefs.md');
-const outputPath = path.join('c:\\Users\\SA\\Documents\\PMS- Interview', 'Personality_Interview_Briefs.pdf');
+const inputPath = path.join('c:\\Users\\SA\\Documents\\PMS- Interview', 'markdown', 'Personality_Interview_Briefs.md');
+const outputPath = path.join('c:\\Users\\SA\\Documents\\PMS- Interview', 'pdfs', 'Personality_Interview_Briefs.pdf');
 
 (async () => {
     console.log('--- STARTING PERSONALITY DOSSIER PDF CONVERSION ---');
@@ -30,65 +30,72 @@ const outputPath = path.join('c:\\Users\\SA\\Documents\\PMS- Interview', 'Person
             <style>
                 body {
                     font-family: 'Georgia', serif;
-                    line-height: 1.6;
-                    color: #333;
+                    line-height: 1.25;
+                    color: #000;
+                    background-color: transparent;
                     max-width: 800px;
                     margin: 0 auto;
-                    padding: 40px;
+                    padding: 20px;
+                    font-size: 12pt;
                 }
                 h1 { 
                     text-align: center; 
-                    color: #004080; 
-                    border-bottom: 3px solid #004080; 
+                    color: #000; 
+                    border-bottom: 3px solid #000; 
                     padding-bottom: 10px;
                     margin-top: 0;
-                    font-size: 28px;
+                    font-size: 18pt;
                 }
                 h2 { 
-                    color: #004080; 
-                    border-left: 5px solid #005090; 
+                    color: #000; 
+                    border-left: 5px solid #000; 
                     padding-left: 15px; 
                     margin-top: 40px; 
-                    background-color: #f4f6f9;
+                    background-color: transparent;
                     padding-top: 10px;
                     padding-bottom: 10px;
-                    font-size: 22px;
+                    font-size: 15pt;
                 }
                 h3 { 
-                    color: #2c3e50; 
-                    border-bottom: 1px solid #ddd; 
+                    color: #000; 
+                    border-bottom: 1px solid #000; 
                     padding-bottom: 5px;
                     margin-top: 30px;
-                    font-size: 18px;
+                    font-size: 11pt;
                 }
                 table {
                     width: 100%;
                     border-collapse: collapse;
                     margin: 20px 0;
-                    font-size: 0.95em;
+                    font-size: 11pt;
+                    table-layout: auto;
                 }
                 th, td {
-                    border: 1px solid #ddd;
+                    border: 1px solid #000;
                     padding: 12px;
                     text-align: left;
                     vertical-align: top;
                 }
                 th {
-                    background-color: #004080;
-                    color: white;
-                    width: 25%;
+                    background-color: transparent;
+                    color: #000;
                 }
-                tr:nth-child(even) { background-color: #f9f9f9; }
+                td:first-child, th:first-child {
+                    white-space: nowrap;
+                    width: 1%;
+                    font-weight: bold;
+                }
+                tr:nth-child(even) { background-color: transparent; }
                 blockquote {
                     background: #f9f9f9;
-                    border-left: 10px solid #ccc;
+                    border-left: 10px solid #000;
                     margin: 1.5em 10px;
                     padding: 0.5em 10px;
                     font-style: italic;
-                    color: #555;
+                    color: #000;
                 }
                 code {
-                    background-color: #f4f4f4;
+                    background-color: transparent;
                     padding: 2px 5px;
                     border-radius: 3px;
                 }
@@ -123,15 +130,15 @@ const outputPath = path.join('c:\\Users\\SA\\Documents\\PMS- Interview', 'Person
         await page.pdf({
             path: outputPath,
             format: 'A4',
-            printBackground: true,
+            printBackground: false,
             displayHeaderFooter: true,
             headerTemplate: '<div style="font-size:10px; margin-left:40px; color:grey; margin-top:10px;">CSS/PMS Personality Dossier</div>',
             footerTemplate: '<div style="font-size:10px; text-align:center; width:100%; margin-bottom:10px;">Page <span class="pageNumber"></span> of <span class="totalPages"></span></div>',
             margin: {
-                top: '25mm',
-                bottom: '25mm',
-                left: '20mm',
-                right: '20mm'
+                top: '0.5in',
+                bottom: '0.5in',
+                left: '0.5in',
+                right: '0.5in'
             }
         });
 

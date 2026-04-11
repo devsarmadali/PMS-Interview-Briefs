@@ -1,0 +1,163 @@
+7. ISLAM IN PAKISTAN (CONSTITUTIONAL & INSTITUTIONAL FRAMEWORK)
+
+CONSTITUTIONAL PROVISIONS (1973 CONSTITUTION)
+
+2A, Objectives Resolution: Sovereignty belongs to Allah; State to exercise power as sacred trust. Made substantive part via 8th Amendment (1985).
+2, State Religion: "Islam shall be the State religion of Pakistan."
+31, Islamic Way of Life: State to enable Muslims to order lives per Quran & Sunnah.
+227, Repugnancy Clause: All existing laws to be brought in conformity with Injunctions of Islam; no new law to be repugnant.
+62/63, Qualifications: Sadiq (Truthful) & Ameen (Trustworthy) requirements for Parliamentarians.
+260(3), Definition of Muslim: Believes in Unity of Allah and Finality of Prophethood (Khatm-e-Nabuwwat).
+
+KEY INSTITUTIONS
+
+1. Council of Islamic Ideology (CII) (Articles 228-230)
+• Role: Advisory body.
+• Functions:
+- Recommend ways to encourage Islamic way of life.
+- Advise Parliament/President if a proposed law is repugnant to Islam.
+- Compile guidance on Fiqh issues.
+• Limitation: Advice is not binding on Parliament.
+2. Federal Shariat Court (FSC) (Article 203C)
+• Established: 1980.
+• Powers:
+- Suo Moto Notice: Can examine any law for repugnancy to Islam.
+- Revisional Jurisdiction: Appeals in Hudood cases.
+• Jurisdiction Limits: Cannot review the Constitution, Muslim Personal Law, or Fiscal/Banking laws (though recent Ribah judgments challenge this).
+• Impact: Declared Riba (Interest) haram (historic decision).
+ISLAMIZATION TIMELINE
+
+• 1949: Objectives Resolution passed.
+• 1973: New Constitution declares Islam as State Religion.
+• 1979: Hudood Ordinances (Zina, Qazf, Theft, Alcohol) promulgated by Zia-ul-Haq.
+• 1980: Zakat and Ushr Ordinance; FSC established.
+• 2006: Women's Protection Act (amended Hudood laws to return Zina to Penal Code procedure).
+INTERVIEW ANGLES
+
+"IS THE COUNCIL OF ISLAMIC IDEOLOGY IRRELEVANT IF ITS ADVICE ISN'T BINDING?"
+
+It serves as a moral compass and legislative filter. While not legally binding, its parliamentary weight is significant. Ignoring CII advice carries heavy political cost. Its value lies in scholarly debate—producing reports on DNA evidence, family planning, and procedural laws—bridging the gap between traditional Fiqh and modern statecraft.
+"WHAT IS THE SIGNIFICANCE OF ARTICLE 62 & 63 IN MODERN POLITICS?"
+
+Originally intended to ensure moral integrity of leaders, these articles have become central to judicial activism (e.g., disqualifications of PMs). Critics argue terms like "Sadiq" and "Ameen" are subjective and open to political weaponization. Supporters argue that in an Islamic state, leadership requires higher moral standards than just legality.
+BLASPHEMY LAWS: CONSTITUTIONAL & LEGAL FRAMEWORK
+
+Relevant Provisions (Pakistan Penal Code):
+295, Injuring place of worship: Up to 2 years
+295-A, Deliberate acts to outrage religious feelings: Up to 10 years
+295-B, Defiling the Holy Quran: Imprisonment for life
+295-C, Derogatory remarks against Prophet (PBUH): Death penalty (mandatory since 1990)
+298, Uttering words to wound religious feelings: Up to 1 year
+298-A, Derogatory remarks against holy personages: Up to 3 years
+298-B/C, Ahmadi-specific prohibitions: Up to 3 years
+
+Historical Evolution:
+• 1860: British-era Section 295 (generic)
+• 1927: 295-A added after Rangila Rasul controversy
+• 1980: 298-B (Ahmadi restrictions)
+• 1982: 295-B (Quran desecration)
+• 1984: 298-C (Ahmadi posing as Muslim)
+• 1986: 295-C (Prophet insulting—initially life; death mandatory 1990)
+Concerns & Misuse:
+False Accusations: Personal disputes masked as blasphemy cases
+Mob Violence: Lynching before trial (e.g., Mashal Khan, Priyantha Kumara)
+Minority Targeting: Disproportionate impact on Christians, Ahmadis, Hindus
+No Acquittals Proceed: Even acquitted accused cannot live safely
+Procedural Gaps: No penalty for false accusation (unlike Islamic Qadhf principle)
+
+Islamic Perspective on Procedure:
+Burden of Proof: Accuser must prove; doubt favors accused
+Qadhf Parallel: False accusation of Zina = 80 lashes; should apply to false blasphemy claims
+Intent Matters: Mens rea (criminal intent) essential; accidental statements differ from deliberate
+No Mob Justice: State monopoly on violence; vigilantism is Haram
+
+Panel-Safe Position: Protecting Prophet's (PBUH) honor is legitimate Islamic sentiment. The problem is procedural abuse, not the principle. Reform should focus on:
+1. Penalty for false accusation
+2. Investigation by senior police only
+3. Mandatory evidence threshold before FIR registration
+4. Protection of accused during trial
+AHMADI QUESTION: CONSTITUTIONAL HISTORY
+
+Timeline:
+1889: Mirza Ghulam Ahmad claims to be Messiah/Mahdi
+1914: Split into Lahori and Qadiani factions
+1953: Anti-Ahmadi riots; Martial law in Lahore; Munir Report
+1974: Second Amendment: National Assembly declares Ahmadis non-Muslim for constitutional purposes
+1984: Ordinance XX: Ahmadis prohibited from calling themselves Muslims, using Islamic terminology
+1993: Supreme Court upholds Ordinance XX (Zaheeruddin case)
+
+Constitutional Position:
+Article 260(3): Defines "Muslim" as one believing in Khatm-e-Nabuwwat
+Article 260(3)(b): Specifically lists Ahmadis as non-Muslims
+
+Panel-Safe Framing:
+• This is a settled constitutional matter in Pakistan—not open for debate.
+• The issue is theological (finality of prophethood) on which all Muslim schools agree.
+• Human rights concern: Ahmadis retain citizenship rights; issue is religious classification, not persecution authorization.
+• Violence against any citizen is unconstitutional and un-Islamic.
+FEDERAL SHARIAT COURT: DETAILED ANALYSIS
+
+Establishment: Article 203C, Constitution of Pakistan (1980)
+Composition:
+• Chief Justice + maximum 7 judges
+• 3 must be Ulema (Islamic scholars)
+• Appointed by President
+Jurisdiction:
+Suo Moto: Can examine any law for repugnancy to Islam
+Petitions: Citizens can challenge laws as un-Islamic
+Hudood Appeals: Appellate jurisdiction over Hudood cases
+Advisory: Government can seek opinions
+
+Excluded Matters:
+• Constitution itself
+• Muslim Personal Law
+• Fiscal/banking matters (though 2022 Riba judgment challenged this)
+• Procedural laws
+Landmark Judgments:
+Riba Case, 1991/1999/2022: Interest declared un-Islamic; phased elimination ordered
+Qisas & Diyat, 1990: Recommended Qisas/Diyat Ordinance implementation
+Women's Testimony, 1983: Financial matters testimony requirement not applicable to criminal cases
+Hadood Evidence, Various: Clarified evidentiary requirements
+
+Criticism:
+• Judges often lack deep Fiqh training
+• Rulings sometimes inconsistent with scholarly consensus
+• Government delays implementation of orders
+2022 Riba Judgment: Declared all interest-based banking un-Islamic; 5-year transition period; Supreme Court review ongoing. This is the most consequential FSC ruling—interview hotspot.
+ISLAMIZATION: CRITICAL ASSESSMENT
+
+Zia-era Islamization (1977-1988):
+Hudood Ordinances: Evidentiary requirements caused injustice to women (later reformed 2006)
+Zakat Ordinance: State collection; Shia exemption controversy
+Ushr: Agricultural tax; implementation patchy
+Islamic Banking: Initial steps; now mainstream policy
+Blasphemy Laws: Expanded 295-C; procedural safeguards insufficient
+Ahmadi Ordinance: Religious classification; human rights concerns
+
+Post-Zia Trajectory:
+1988-1999: Democratic governments; limited Islamization reversal
+2006: Women's Protection Act (Hudood reform)
+2010: 18th Amendment affirms Islamic provisions
+2018-: Islamic finance push; Riba elimination target
+
+Interview Assessment: Islamization was politically motivated in parts (legitimacy tool), religiously sincere in others. Implementation often lacked scholarly rigor and created unintended injustices. Future approach should be Maqasid-oriented, gradual, and consultation-based.
+OBJECTIVES RESOLUTION: TEXTUAL ANALYSIS
+
+Key Provisions (Preamble, now Article 2A):
+"Sovereignty over the entire Universe belongs to Almighty Allah alone": Tawheed al-Hakimiyyah
+"Authority delegated to State through its people as sacred trust": Popular sovereignty within Islamic framework
+"State shall exercise powers within limits prescribed by Him": Shariah as supreme law
+"Principles of democracy, freedom, equality, tolerance, social justice as enunciated by Islam": Islamic democracy concept
+"Muslims shall live according to Quran and Sunnah": Islamic way of life
+"Minorities freely profess and practice their religions": Religious freedom guarantee
+
+Liaquat Ali Khan's Vision (March 12, 1949):
+"Pakistan was founded because Muslims wanted a state where they could live according to their faith and traditions... But Pakistan is not a theocracy."
+INTERVIEW POINTERS (HIGH-UTILITY) – ISLAM IN PAKISTAN
+
+1. Objectives Resolution: Foundation document—memorize key phrases for quotation.
+2. Blasphemy Reform: Principle legitimate; procedure needs reform (false accusation penalties, investigation protocols).
+3. Ahmadi Issue: Settled constitutional matter; violence still un-Islamic and unconstitutional.
+4. FSC Riba Judgment: Know timeline and implications—potential interview question on banking transition.
+5. Zia Assessment: Mixed legacy—some institutionalization, some politicization; approach should have been gradualist.
+6. Quotable: "Pakistan was created in the name of Islam and will survive only if it sticks to Islam" – Quaid-e-Azam (August 1, 1947).

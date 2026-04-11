@@ -36,35 +36,35 @@ const md = require('markdown-it')({
                     @page { size: A4; margin: 0.5in; }
                     body {
                         font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-                        line-height: 1.5;
-                        color: #333;
-                        font-size: 11pt;
+                        line-height: 1.25;
+                        color: #000;
+                        font-size: 12pt;
                     }
-                    h1 { color: #1a5276; border-bottom: 2px solid #1a5276; padding-bottom: 10px; font-size: 20pt; }
-                    h2 { color: #2c3e50; border-bottom: 1px solid #ddd; padding-bottom: 8px; margin-top: 25px; font-size: 16pt; }
-                    h3 { color: #34495e; margin-top: 20px; font-size: 13pt; }
-                    h4 { color: #555; font-size: 11pt; margin-top: 15px; }
-                    table { border-collapse: collapse; width: 100%; margin: 15px 0; font-size: 10pt; }
-                    th, td { border: 1px solid #ccc; padding: 6px 8px; text-align: left; }
-                    th { background-color: #2c3e50; color: white; }
-                    tr:nth-child(even) { background-color: #f9f9f9; }
+                    h1 { color: #000; border-bottom: 2px solid #000; padding-bottom: 10px; font-size: 18pt; }
+                    h2 { color: #000; border-bottom: 1px solid #000; padding-bottom: 8px; margin-top: 25px; font-size: 15pt; }
+                    h3 { color: #000; margin-top: 20px; font-size: 11pt; }
+                    h4 { color: #000; font-size: 12pt; margin-top: 15px; }
+                    table { border-collapse: collapse; width: 100%; margin: 15px 0; font-size: 11pt; }
+                    th, td { border: 1px solid #000; padding: 6px 8px; text-align: left; }
+                    th { background-color: transparent; color: #000; }
+                    tr:nth-child(even) { background-color: transparent; }
                     blockquote {
-                        border-left: 4px solid #3498db;
+                        border-left: 4px solid #000;
                         margin: 10px 0;
                         padding: 8px 15px;
-                        color: #555;
-                        background-color: #f0f7fc;
+                        color: #000;
+                        background-color: transparent;
                     }
                     code {
-                        background-color: #f4f4f4;
+                        background-color: transparent;
                         padding: 2px 4px;
                         border-radius: 3px;
                         font-family: Consolas, monospace;
-                        font-size: 10pt;
+                        font-size: 11pt;
                     }
-                    em { color: #2980b9; }
-                    strong { color: #c0392b; }
-                    hr { border: none; border-top: 1px solid #ddd; margin: 20px 0; }
+                    em { color: #000; }
+                    strong { color: #000; }
+                    hr { border: none; border-top: 1px solid #000; margin: 20px 0; }
                 </style>
             </head>
             <body>
@@ -84,7 +84,7 @@ const md = require('markdown-it')({
         await page.pdf({
             path: outputPath,
             format: 'A4',
-            printBackground: true,
+            printBackground: false,
             margin: {
                 top: '0.5in',
                 bottom: '0.5in',

@@ -1,7 +1,7 @@
 const fs = require('fs');
 const path = require('path');
 
-const inputFile = path.join(__dirname, '../Tier 7 - Final Conceptual Synthesis.md');
+const inputFile = path.join(__dirname, '../markdown/Tier 7 - Final Conceptual Synthesis.md');
 
 try {
     let content = fs.readFileSync(inputFile, 'utf-8');

@@ -8,8 +8,8 @@ const md = require('markdown-it')({
 const puppeteer = require('puppeteer');
 
 // Paths
-const inputFile = path.join(__dirname, '../PMS_CSS_Conceptual_Interview_Briefs.md');
-const outputFile = path.join(__dirname, '../PMS_CSS_Conceptual_Interview_Briefs.pdf');
+const inputFile = path.join(__dirname, '../markdown/PMS_CSS_Conceptual_Interview_Briefs.md');
+const outputFile = path.join(__dirname, '../pdfs/PMS_CSS_Conceptual_Interview_Briefs.pdf');
 
 // Professional CSS Styling
 const css = `
@@ -18,25 +18,25 @@ const css = `
 
     body {
         font-family: 'Open Sans', sans-serif;
-        font-size: 11pt;
-        line-height: 1.5;
-        color: #000000;
+        font-size: 12pt;
+        line-height: 1.25;
+        color: #000;
         margin: 0;
         padding: 0;
-        background-color: #ffffff;
+        background-color: transparent;
     }
 
     /* Headings */
     h1, h2, h3, h4, h5, h6 {
         font-family: 'Merriweather', serif;
-        color: #1a1a1a;
+        color: #000;
         margin-top: 1em;
         margin-bottom: 0.5em;
         page-break-after: avoid;
     }
 
     h1 {
-        font-size: 20pt;
+        font-size: 18pt;
         border-bottom: 2px solid #000;
         padding-bottom: 0.2em;
     }
@@ -45,16 +45,16 @@ const css = `
     }
 
     h2 {
-        font-size: 16pt;
-        border-bottom: 1px solid #ccc;
+        font-size: 15pt;
+        border-bottom: 1px solid #000;
         padding-bottom: 5px;
     }
 
     h3 {
-        font-size: 12pt;
+        font-size: 11pt;
         font-weight: 700;
         text-transform: uppercase;
-        color: #333;
+        color: #000;
     }
 
     /* Body Text */
@@ -77,7 +77,7 @@ const css = `
     blockquote {
         font-family: 'Merriweather', serif;
         font-style: italic;
-        color: #333;
+        color: #000;
         background: #ffffff;
         border-left: 4px solid #000;
         margin: 1em 0;
@@ -96,16 +96,16 @@ const css = `
     /* Code - Removed Background */
     code {
         background: #ffffff;
-        border: 1px solid #ddd;
+        border: 1px solid #000;
         padding: 1px 4px;
         border-radius: 2px;
         font-family: 'Courier New', monospace;
-        font-size: 10pt;
+        font-size: 11pt;
     }
 
     /* Links */
     a {
-        color: #0056b3;
+        color: #000;
         text-decoration: none;
     }
     
@@ -121,7 +121,7 @@ const css = `
         width: 100%;
         border-collapse: collapse;
         margin: 1em 0;
-        font-size: 10pt; /* Increased from 9pt */
+        font-size: 11pt; /* Increased from 9pt */
         page-break-inside: auto;
     }
     
@@ -143,22 +143,22 @@ const css = `
     
     /* Table Headers - White Background, Bold Text */
     th {
-        background-color: #ffffff;
+        background-color: transparent;
         color: #000;
         font-family: 'Merriweather', serif;
         font-weight: 900;
-        font-size: 10pt;
+        font-size: 11pt;
         text-transform: uppercase;
         border-bottom: 2px solid #000;
     }
     
     /* Removed Zebra Striping */
     tbody tr:nth-child(even) {
-        background-color: #ffffff;
+        background-color: transparent;
     }
     
     tbody tr:hover {
-        background-color: #fafafa;
+        background-color: transparent;
     }
     
     td:first-child {
@@ -209,12 +209,12 @@ const css = `
         await page.pdf({
             path: outputFile,
             format: 'A4',
-            printBackground: true,
+            printBackground: false,
             displayHeaderFooter: true,
             // Header/Footer Templates (HTML)
             headerTemplate: '<div></div>',
             footerTemplate: `
-                <div style="font-size: 8px; font-family: sans-serif; color: #7f8c8d; margin: 0 auto; width: 100%; text-align: center;">
+                <div style="font-size: 9pt; font-family: sans-serif; color: #7f8c8d; margin: 0 auto; width: 100%; text-align: center;">
                     PMS/CSS Conceptual Interview Briefs 2026 | Page <span class="pageNumber"></span> of <span class="totalPages"></span>
                 </div>
             `,

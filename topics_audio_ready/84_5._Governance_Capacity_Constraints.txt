@@ -1,0 +1,79 @@
+5. GOVERNANCE CAPACITY CONSTRAINTS
+
+A. CONCEPTUAL OVERVIEW
+
+• Definition: Governance capacity refers to the ability of state institutions to formulate, implement, and enforce policies effectively. Constraints are structural or systemic limitations on this capacity.
+• Scope: Includes human resources, financial resources, institutional design, and political economy factors.
+• Interview Relevance: Panel tests whether candidate understands why government struggles to deliver despite policies and resources.
+B. CATEGORIES OF CAPACITY CONSTRAINTS
+
+1. HUMAN RESOURCE CONSTRAINTS
+
+Vacancies, 30-40% positions vacant: Frontline services understaffed
+Skill Gaps, Technical skills lacking: Complex policies can't be implemented
+Training Deficit, Ad-hoc, not competency-based: Staff unprepared for roles
+Motivation, Low pay, poor conditions: High turnover, absenteeism
+Politicization, Political appointments: Merit undermined
+
+2. FINANCIAL CONSTRAINTS
+
+Low Revenue, Tax-to-GDP 9%: Insufficient resources
+Fiscal Space, 70%+ to debt, defense, salaries: Little for development
+Non-Salary Shortage, 80%+ to salaries: No operational budget
+Arrears, Delayed payments: Contractor flight
+Provincial Dependence, NFC transfers dominant: Limited own-source
+
+3. INSTITUTIONAL DESIGN CONSTRAINTS
+
+Over-Centralization, Provincial  District weak: Local responsiveness lacking
+Fragmentation, Multiple agencies, silos: Coordination failure
+Unclear Mandates, Overlapping responsibilities: Accountability gaps
+Rules Over Results, Procedural compliance focus: Outcomes neglected
+Weak Incentives, Performance not rewarded: No improvement motivation
+
+4. POLITICAL ECONOMY CONSTRAINTS
+
+Elite Capture, Powerful resist reforms: Status quo persists
+Short-Termism, Electoral cycle focus: Long-term neglected
+Patronage, Jobs as favors: Merit undermined
+Clientelism, Resources for votes: Inefficient allocation
+Resistance to Change, Bureaucratic inertia: Reforms reversed
+
+C. CAPACITY CONSTRAINTS — CASE APPLICATIONS
+
+DISTRICT ADMINISTRATION CAPACITY
+
+Revenue Collection, Staff shortage, weak enforcement: Low recovery
+Development, Non-salary budget squeezed: Projects stall
+Coordination, DC lacks authority over line depts: Siloed implementation
+Data/M&E, No statistical capacity: Blind flying
+Citizen Interface, Khidmat centers understaffed: Service delays
+
+SERVICE DELIVERY CAPACITY (EDUCATION EXAMPLE)
+
+Policy, Evidence-based policy capacity weak: Poor design
+Provincial, Too few subject specialists: Curriculum issues
+District, DEO without authority or resources: Can't supervise
+School, Teacher absenteeism, vacancies: Learning loss
+Community, SMC capacity weak: No accountability
+
+REFORM CAPACITY
+
+Civil Service, Political economy: Bureaucratic resistance
+Taxation, Vested interests: Elite opposition
+Local Government, Provincial resistance: Political economy
+Regulatory, Capture: Industry influence
+Justice, Institutional inertia: Judge shortage, procedures
+
+D. INTERVIEW APPLICATION
+
+HOW TO DISCUSS CAPACITY CONSTRAINTS
+
+1. Be specific: Name the constraint type (HR, financial, institutional, political)
+2. Give examples: Draw from your experience or knowledge
+3. Propose solutions: Capacity building is not just training — include institutional reform
+4. Acknowledge trade-offs: Quick fixes vs systemic reform
+SAMPLE PANEL RESPONSE
+
+Q: Why does government struggle to deliver services despite resources?
+"Governance capacity constraints operate at multiple levels. At human resource level, 30-40% vacancies in frontline positions like teachers and health workers mean services are understaffed. At financial level, with 80%+ of budgets going to salaries, non-salary operational budgets are squeezed — schools have teachers but no supplies. At institutional level, over-centralization means district administrators can't respond to local needs without provincial approval. And at political economy level, reforms face resistance from those benefiting from status quo — attempts to enforce teacher attendance or tax compliance face pushback. Addressing this requires not just training but institutional redesign, financial restructuring, and political coalition-building for reform."

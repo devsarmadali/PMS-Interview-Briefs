@@ -8,8 +8,8 @@ const md = require("markdown-it")({
 const puppeteer = require("puppeteer");
 
 // Paths
-const inputFile = path.join(__dirname, "../Subject_Conceptual_Briefs.md");
-const outputFile = path.join(__dirname, "../Subject_Conceptual_Briefs.pdf");
+const inputFile = path.join(__dirname, "../markdown/Subject_Conceptual_Briefs.md");
+const outputFile = path.join(__dirname, "../pdfs/Subject_Conceptual_Briefs.pdf");
 
 // Professional CSS Styling
 const css = `
@@ -18,26 +18,26 @@ const css = `
 
     body {
         font-family: 'Open Sans', sans-serif;
-        font-size: 10pt;
-        line-height: 1.35;
-        color: #1a1a1a;
+        font-size: 12pt;
+        line-height: 1.25;
+        color: #000;
         margin: 0;
         padding: 0;
-        background-color: #ffffff;
+        background-color: transparent;
     }
 
     /* Headings */
     h1, h2, h3, h4, h5, h6 {
         font-family: 'Merriweather', serif;
-        color: #2c3e50;
+        color: #000;
         margin-top: 0.6em;
         margin-bottom: 0.2em;
         page-break-after: avoid;
     }
 
     h1 {
-        font-size: 16pt;
-        border-bottom: 2px solid #2c3e50;
+        font-size: 18pt;
+        border-bottom: 2px solid #000;
         padding-bottom: 0.2em;
         margin-top: 0.8em;
     }
@@ -46,23 +46,23 @@ const css = `
     }
 
     h2 {
-        font-size: 12pt;
-        border-bottom: 1px solid #3498db;
+        font-size: 15pt;
+        border-bottom: 1px solid #000;
         padding-bottom: 2px;
         margin-top: 0.8em;
-        color: #2980b9;
+        color: #000;
     }
 
     h3 {
-        font-size: 10pt;
+        font-size: 11pt;
         font-weight: 700;
         text-transform: uppercase;
-        color: #34495e;
+        color: #000;
         margin-top: 0.6em;
     }
 
     h4, h5, h6 {
-        font-size: 9pt;
+        font-size: 7pt;
         margin-top: 0.4em;
     }
 
@@ -86,12 +86,12 @@ const css = `
     blockquote {
         font-family: 'Open Sans', sans-serif;
         font-style: italic;
-        color: #2c3e50;
+        color: #000;
         background: #e8f4f8;
-        border-left: 3px solid #3498db;
+        border-left: 3px solid #000;
         margin: 0.3em 0;
         padding: 0.4em 0.8em;
-        font-size: 9pt;
+        font-size: 11pt;
     }
 
     blockquote p {
@@ -104,7 +104,7 @@ const css = `
     }
 
     em {
-        color: #c0392b;
+        color: #000;
     }
 
     /* Code Blocks */
@@ -113,12 +113,12 @@ const css = `
         padding: 1px 3px;
         border-radius: 2px;
         font-family: 'Courier New', monospace;
-        font-size: 8pt;
+        font-size: 11pt;
     }
 
     /* Links */
     a {
-        color: #2980b9;
+        color: #000;
         text-decoration: none;
     }
     
@@ -135,7 +135,7 @@ const css = `
         width: 100%;
         border-collapse: collapse;
         margin: 0.4em 0;
-        font-size: 8.5pt;
+        font-size: 11pt;
         page-break-inside: auto;
     }
     
@@ -149,35 +149,35 @@ const css = `
     }
     
     th, td {
-        border: 1px solid #bdc3c7;
+        border: 1px solid #000;
         padding: 5px 8px;
         text-align: left;
         vertical-align: top;
     }
     
     th {
-        background-color: #2c3e50;
-        color: white;
+        background-color: transparent;
+        color: #000;
         font-family: 'Merriweather', serif;
         font-weight: 700;
-        font-size: 8pt;
+        font-size: 11pt;
         text-transform: uppercase;
         letter-spacing: 0.5px;
     }
     
     tbody tr:nth-child(even) {
-        background-color: #f8f9fa;
+        background-color: transparent;
     }
     
     td:first-child {
         font-weight: 600;
-        color: #34495e;
+        color: #000;
     }
 
     /* Cross-Links */
     p:last-child {
-        font-size: 8pt;
-        color: #7f8c8d;
+        font-size: 11pt;
+        color: #000;
     }
 </style>
 `;
@@ -223,7 +223,7 @@ const css = `
     await page.pdf({
       path: outputFile,
       format: "A4",
-      printBackground: true,
+      printBackground: false,
       displayHeaderFooter: true,
       headerTemplate: "<div></div>",
       footerTemplate: `
@@ -232,11 +232,11 @@ const css = `
                 </div>
             `,
       margin: {
-        top: "0.5in",
-        bottom: "0.5in",
-        left: "0.5in",
-        right: "0.5in",
-      },
+                top: '0.5in',
+                bottom: '0.5in',
+                left: '0.5in',
+                right: '0.5in'
+            },
     });
 
     await browser.close();

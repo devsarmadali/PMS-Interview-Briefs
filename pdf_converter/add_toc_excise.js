@@ -1,7 +1,7 @@
 const fs = require('fs');
 const path = require('path');
 
-const inputFile = path.join(__dirname, '../Exhaustive Master Research Report_ Excise, Taxation, and Narcotics Control Department, Punjab.md');
+const inputFile = path.join(__dirname, '../markdown/Exhaustive Master Research Report_ Excise, Taxation, and Narcotics Control Department, Punjab.md');
 
 try {
     let content = fs.readFileSync(inputFile, 'utf-8');

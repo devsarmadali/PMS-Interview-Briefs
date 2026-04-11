@@ -1,8 +1,8 @@
 const fs = require('fs');
 const path = require('path');
 
-const filePath = path.join(__dirname, '../PMS_CSS_Conceptual_Interview_Briefs.md');
-const backupPath = path.join(__dirname, '../PMS_CSS_Conceptual_Interview_Briefs.md.bak');
+const filePath = path.join(__dirname, '../markdown/PMS_CSS_Conceptual_Interview_Briefs.md');
+const backupPath = path.join(__dirname, '../markdown/PMS_CSS_Conceptual_Interview_Briefs.md.bak');
 
 try {
     if (!fs.existsSync(filePath)) {

@@ -8,8 +8,8 @@ const md = require('markdown-it')({
 const puppeteer = require('puppeteer');
 
 // Paths
-const inputFile = path.join(__dirname, '../Tier 7 - Final Conceptual Synthesis.md');
-const outputFile = path.join(__dirname, '../Tier_7_Final_Conceptual_Synthesis.pdf');
+const inputFile = path.join(__dirname, '../markdown/Tier 7 - Final Conceptual Synthesis.md');
+const outputFile = path.join(__dirname, '../pdfs/Tier_7_Final_Conceptual_Synthesis.pdf');
 
 // CSS Styling (Reusing the professional style)
 const css = `
@@ -18,81 +18,88 @@ const css = `
 
     body {
         font-family: 'Open Sans', sans-serif;
-        font-size: 11pt;
-        line-height: 1.6;
-        color: #333;
+        font-size: 12pt;
+        line-height: 1.25;
+        color: #000;
         margin: 0;
-        padding: 0;
-        background-color: white;
+        padding: 15px;
+        background-color: transparent;
     }
 
     /* Headings */
     h1, h2, h3, h4, h5, h6 {
         font-family: 'Merriweather', serif;
-        color: #2c3e50;
-        margin-top: 1.5em;
-        margin-bottom: 0.5em;
+        color: #000;
+        margin-top: 0.6em;
+        margin-bottom: 0.3em;
         page-break-after: avoid;
     }
 
     h1 {
-        font-size: 24pt;
-        border-bottom: 3px solid #2c3e50;
-        padding-bottom: 0.3em;
-        margin-top: 0;
-        page-break-before: always; 
-    }
-    h1:first-of-type {
-        page-break-before: auto;
+        font-size: 18pt;
+        border-bottom: 3px solid #000;
+        padding-bottom: 6px;
+        padding-top: 8px;
+        margin-top: 1em;
+        margin-bottom: 0.5em;
     }
 
     h2 {
-        font-size: 18pt;
-        border-bottom: 1px solid #bdc3c7;
+        font-size: 15pt;
+        border-bottom: 1px solid #000;
         padding-bottom: 5px;
-        margin-top: 2em;
+        padding-top: 6px;
+        margin-top: 0.8em;
+        margin-bottom: 0.4em;
     }
     
     h3 {
-        font-size: 14pt;
-        color: #34495e;
+        font-size: 11pt;
+        color: #000;
+        margin-top: 0.6em;
+        margin-bottom: 0.3em;
+        font-weight: 600;
+        padding-top: 4px;
     }
 
     /* Body Text */
     p {
-        margin-bottom: 1em;
+        margin-bottom: 0.4em;
         text-align: justify;
     }
 
     /* Lists */
     ul, ol {
-        margin-bottom: 1em;
-        padding-left: 1.5em;
+        margin-bottom: 0.4em;
+        margin-top: 0.2em;
+        padding-left: 20px;
     }
     li {
-        margin-bottom: 0.4em;
+        margin-bottom: 0.2em;
+        line-height: 1.25;
     }
 
     /* Blockquotes/Highlights */
     blockquote {
         font-family: 'Merriweather', serif;
         font-style: italic;
-        color: #555;
+        color: #000;
         background: #f4f6f7;
-        border-left: 5px solid #3498db;
-        margin: 1.5em 0;
-        padding: 1em 1.5em;
+        border-left: 5px solid #000;
+        margin: 0.6em 0;
+        padding: 0.6em 1em;
+        font-size: 11pt;
     }
     
     /* Code Blocks */
     code {
         background: #ecf0f1;
-        padding: 2px 5px;
+        padding: 1px 3px;
         border-radius: 3px;
         font-family: 'Courier New', monospace;
     }
     
-    a { color: #2980b9; text-decoration: none; }
+    a { color: #000; text-decoration: none; }
 </style>
 `;
 
@@ -132,15 +139,20 @@ const css = `
         await page.pdf({
             path: outputFile,
             format: 'A4',
-            printBackground: true,
+            printBackground: false,
             displayHeaderFooter: true,
             headerTemplate: '<div></div>',
             footerTemplate: `
-                <div style="font-size: 8px; font-family: sans-serif; color: #7f8c8d; margin: 0 auto; width: 100%; text-align: center;">
+                <div style="font-size: 9pt; font-family: sans-serif; color: #7f8c8d; margin: 0 auto; width: 100%; text-align: center;">
                     Tier 7 - Final Conceptual Synthesis | PMS Interview Prep | Page <span class="pageNumber"></span> of <span class="totalPages"></span>
                 </div>
             `,
-            margin: { top: '2.5cm', bottom: '2.5cm', left: '2cm', right: '2cm' }
+            margin: {
+                top: '0.5in',
+                bottom: '0.5in',
+                left: '0.5in',
+                right: '0.5in'
+            }
         });
 
         await browser.close();

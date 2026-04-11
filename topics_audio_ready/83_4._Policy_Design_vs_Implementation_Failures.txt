@@ -1,0 +1,88 @@
+4. POLICY DESIGN VS IMPLEMENTATION FAILURES
+
+A. CONCEPTUAL OVERVIEW
+
+• Definition: Distinction between policies that fail because of poor design (wrong theory, inadequate analysis) versus those that fail in implementation (poor execution of good design).
+• Purpose: Enables precise diagnosis of why programs don't achieve objectives.
+• Interview Relevance: Panel tests whether candidate can distinguish design from implementation failure; critical for reform proposals.
+B. FRAMEWORK FOR ANALYSIS
+
+POLICY FAILURE CATEGORIES
+
+Design Failure, Policy based on wrong theory, inadequate evidence, or poor analysis: Agricultural subsidy encouraging over-extraction
+Implementation Failure, Good design but poor execution, capacity, or coordination: BISP exclusion errors despite good targeting model
+Political Economy Failure, Design and implementation capacity exist but political will absent: Land reform legislation not enforced
+Capacity Failure, Neither design nor implementation capacity exists: Complex technology reforms in low-capacity agencies
+
+DESIGN FAILURE INDICATORS
+
+• Policy based on assumption not tested locally
+• Inadequate stakeholder analysis
+• Unintended consequences not anticipated
+• One-size-fits-all ignoring local variation
+• No theory of change articulated
+IMPLEMENTATION FAILURE INDICATORS
+
+• Frontline staff not trained
+• Resources not reaching service points
+• Monitoring absent or ignored
+• Coordination across agencies broken
+• Beneficiaries not aware of entitlements
+C. CASE STUDIES — DESIGN VS IMPLEMENTATION
+
+CASE 1: EDUCATION SECTOR
+
+Free Textbooks: Good (removes barrier); Delayed distribution; Implementation
+Teacher Recruitment: Flawed (political hiring); NA — design failed; Design
+Assessment (PEC exams): Good (measures outcomes); Results not used for decisions; Implementation
+Single National Curriculum: Debated (content issues); Too rapid rollout; Both
+
+CASE 2: HEALTH SECTOR
+
+LHW Program: Good (evidence-based); Underpaid, undertrained; Implementation
+Sehat Card/Insaf Card: Innovative; Hospital quality not ensured; Implementation
+Polio Eradication: Good (WHO protocol); Community resistance; Political economy
+Stunting Prevention: Good (multi-sectoral); Coordination weak; Implementation
+
+CASE 3: GOVERNANCE
+
+Local Government Acts: Good principles; Political resistance, no elections; Political economy
+E-Governance: Good (efficiency); Training, connectivity gaps; Implementation
+Civil Service Reform: Partial (incremental); Resistance, reversal; Political economy
+Regulatory Independence: Good principle; Appointments politicized; Political economy
+
+CASE 4: ECONOMIC
+
+Export Subsidies: Flawed (distorts market); NA; Design
+Agricultural Support Price: Debatable; Procurement inefficient; Both
+Solar Net Metering: Good (incentivizes); Grid integration issues; Implementation
+Circular Debt Plan: Repeated designs; None implemented fully; Political economy
+
+D. DIAGNOSTIC QUESTIONS
+
+QUESTIONS TO IDENTIFY FAILURE TYPE
+
+1. Was the theory of change valid? If no  Design failure
+2. Were resources allocated? If no  Implementation failure
+3. Were frontline staff capable? If no  Capacity/implementation failure
+4. Was there political resistance? If yes  Political economy failure
+5. Were there unintended consequences? If yes  Design failure
+COMMON PATTERNS IN PAKISTAN
+
+1. Design Without Local Evidence: Policies imported without local testing.
+2. Pilots That Don't Scale: Successful pilots fail at scale.
+3. Coordination Failure: Multi-agency policies fail at interfaces.
+4. Political Override: Good technical design overridden by political considerations.
+5. Capacity Mismatch: Complex policies in low-capacity environments.
+E. INTERVIEW APPLICATION
+
+HOW TO USE THIS FRAMEWORK
+
+1. Diagnose precisely: "This policy failed primarily due to..."
+2. Don't blame generically: Avoid "implementation is always the problem"
+3. Propose appropriate fix: Design failure needs redesign; implementation failure needs operational fix
+4. Acknowledge complexity: Some failures are multiple types
+SAMPLE PANEL RESPONSE
+
+Q: Why do policies fail in Pakistan?
+"Policy failure has multiple causes that we should distinguish. Design failures occur when policies are based on untested assumptions — like agricultural subsidies that encourage unsustainable water extraction. Implementation failures happen when good designs aren't executed — like BISP's targeting model which is sound but suffers from exclusion errors due to NSER update delays. Political economy failures occur when design and capacity exist but political will is absent — like local government reforms that face resistance from provincial politicians and bureaucrats. Precise diagnosis matters because fixes differ: design failures need evidence-based redesign; implementation failures need operational strengthening; political economy failures need coalition building and political strategy."

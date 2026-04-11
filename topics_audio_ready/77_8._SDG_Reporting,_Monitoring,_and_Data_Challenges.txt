@@ -1,0 +1,18 @@
+8. SDG REPORTING, MONITORING, AND DATA CHALLENGES
+
+A. CONCEPTUAL OVERVIEW
+
+• Definition: SDG monitoring involves collecting, analyzing, and reporting data on 231 indicators to track progress toward 2030 targets. Reporting includes national dashboards and international mechanisms like Voluntary National Reviews (VNRs).
+• Scope: Covers PBS capacity, PSLM/HIES/MICS surveys, data gaps, coordination challenges, and VNR quality.
+• Interview Relevance: Panels may test understanding of how SDG progress is measured, what data gaps exist, and what can be done to improve monitoring.
+B. CURRENT SITUATION (FACTS & STATS)
+
+DATA AVAILABILITY
+
+SDG indicators (total): 231 unique indicators
+Indicators with national data: ~60%
+Indicators with no data: ~40%
+Indicators with district data:  "Pakistan has data gaps for 40% of SDG indicators — strengthening PBS and regularizing surveys is essential for evidence-based planning."
+ONE POLICY REFERENCE TO CITE
+
+"The National Strategy for Development of Statistics (NSDS) aims to strengthen PBS capacity with donor support, but implementation has been slow."

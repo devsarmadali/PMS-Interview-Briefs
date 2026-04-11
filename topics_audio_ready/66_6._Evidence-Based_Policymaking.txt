@@ -1,0 +1,155 @@
+6. EVIDENCE-BASED POLICYMAKING
+
+A. CONCEPTUAL OVERVIEW
+
+• Definition: Evidence-Based Policymaking (EBPM) is the systematic use of rigorous evidence — empirical data, research findings, program evaluations — in the design, implementation, and review of public policies.
+• Core Principles:
+- Data-Driven Decisions: Policies grounded in statistical analysis, not anecdote or ideology.
+- Rigorous Evaluation: Programs assessed through randomized controlled trials (RCTs), quasi-experimental designs.
+- Learning Culture: Institutional mechanisms to generate, disseminate, and use evidence.
+- Transparency: Data and research publicly available for scrutiny.
+• Evidence Hierarchy: Systematic reviews > RCTs > Quasi-experiments > Observational studies > Expert opinion.
+• Interview Relevance: Modern governance expectation. Panels test whether candidates understand data use in policy and can critique current practice.
+B. CURRENT SITUATION (FACTS & STATS)
+
+NATIONAL DATA (PAKISTAN)
+
+• Pakistan Bureau of Statistics (PBS): National statistical agency; capacity constraints; political influence allegations.
+• PSLM (Pakistan Social and Living Standards Measurement): Key household survey; irregular (latest 2019–20 at national level).
+• HIES (Household Integrated Economic Survey): Income/expenditure data; used for poverty estimation.
+• Census 2023: First digital census; initial results released; provincial disputes on methodology.
+• Policy Research Institutes: PIDE, SDPI, IPP — produce research but weak policy linkage.
+PUNJAB-SPECIFIC DATA
+
+• Bureau of Statistics Punjab (BoS): Conducts MICS, labor force surveys; better capacity than other provinces.
+• Punjab MICS 2022: District-level data on health, education, WASH — SDG indicators.
+• Punjab Economic Research Institute (PERI): Provincial policy research; limited influence on decisions.
+• P&D Research Wing: Exists but understaffed; evaluation culture weak.
+DISTRICT-LEVEL (VEHARI)
+
+• District Development Profile: Prepared by P&D; basic indicators available.
+• MICS 2022 Data: Vehari-specific indicators on child health, education, water access.
+• Administrative Data: E&T collects property, vehicle data; Revenue collects land data — not integrated.
+C. KEY CAUSES
+
+STRUCTURAL CAUSES (WEAK EBPM)
+
+1. Data Poverty: Many indicators have 3–5 year data gaps; real-time data absent.
+2. Institutional Capacity: PBS and provincial bureaus understaffed; surveyor cadre depleted.
+3. Research-Policy Gap: Academic research not designed for policy; policymakers don't commission research.
+4. Political Short-Termism: Electoral cycles prioritize visible projects over evidence-based long-term investments.
+GOVERNANCE AND ADMINISTRATIVE CAUSES
+
+1. No Evaluation Mandate: Projects approved without baseline; no requirement for impact evaluation.
+2. Budget Process: MTBF and ADP based on incremental budgeting, not outcome evidence.
+3. Data Quality Issues: Self-reported administrative data unreliable; incentives to inflate performance.
+4. Siloed Information: Departments guard data; no data sharing protocols.
+D. GOVERNANCE AND ADMINISTRATIVE IMPACT
+
+IMPACT ON SERVICE DELIVERY
+
+• Misallocation: Resources directed to visible projects, not high-impact interventions.
+• Program Inefficiency: Cash transfer programs (BISP) improved with NSER targeting; exceptions remain.
+• Policy Reversals: Programs initiated without evidence, abandoned without evaluation.
+• Missed Learning: Successful pilots not scaled due to lack of evaluation evidence.
+INSTITUTIONAL AND COORDINATION WEAKNESSES
+
+• PBS Credibility: Census 2023 disputes undermine trust in official statistics.
+• Think Tank Marginalization: PIDE, SDPI produce quality research but not integrated into policy cycle.
+• M&E Deficit: Development projects complete without outcome evaluation; PC-IV (completion reports) delayed years.
+• International Dependence: World Bank, UNDP provide data and analysis; domestic capacity underdeveloped.
+E. CURRENT POLICIES AND REFORMS
+
+NATIONAL POLICIES AND PROGRAMS
+
+1. Statistics Act (Draft): Proposed to strengthen PBS independence; pending.
+2. BISP/Ehsaas NSER: National Socio-Economic Registry — evidence-based targeting; best practice example.
+3. Planning Commission Guidelines: PC-I requires feasibility; implementation weak.
+4. Public Finance Management Reforms: Attempting results-based budgeting; partial progress.
+PUNJAB-SPECIFIC INITIATIVES
+
+1. MICS Partnership: Punjab BoS conducts MICS with UNICEF support; high-quality district data.
+2. P&D Reforms: Outcome-based planning documents; implementation varies.
+3. PITB Dashboards: Real-time administrative data on some services; quality varies.
+4. Third-Party Monitoring: Some programs (education vouchers) externally evaluated.
+SDG ALIGNMENT
+
+• SDG 17.18: Increase availability of high-quality, timely, reliable data.
+• SDG 17.19: Develop measurements of progress beyond GDP.
+• All SDGs: Monitoring requires data; Pakistan has data for only 60% of SDG indicators.
+F. POLICY OPTIONS AND RECOMMENDATIONS (INTERVIEW-READY)
+
+EXISTING POLICY-BACKED OPTIONS
+
+1. Enact Statistics Act: Provide PBS independence; improve data quality and trust.
+2. Mandate Impact Evaluations: Require evaluation for all programs above threshold (PKR 1 billion).
+3. Regular PSLM/HIES: Commit to annual or biennial surveys; fill data gaps.
+INNOVATIVE BUT FEASIBLE RECOMMENDATIONS
+
+1. Policy Research-Approval Link (Short-Term)
+- Require cabinet summaries to cite evidence base; reference existing research or commission quick studies.
+- Feasibility: Cabinet Secretariat procedural change; no legislation.
+- Risk: May delay decisions; weak enforcement.
+2. Evaluation Fund (Medium-Term)
+- Create dedicated fund (0.5% of ADP) for third-party program evaluations.
+- Feasibility: Finance Department allocation; implementation through P&D.
+- Trade-off: Opportunity cost; may reveal program failures.
+3. Government-Think Tank Partnership (Long-Term)
+- Institutionalize relationship between policy departments and research institutes (PIDE, SDPI, LUMS).
+- Feasibility: MoU-based; requires culture change.
+- Risk: Research quality varies; politicization risk.
+ADMINISTRATIVE FEASIBILITY AND CONSTRAINTS
+
+• Short-term reforms require procedural changes; medium-term require budget allocation; long-term require institutional culture shift.
+• Key constraint: Political incentives favor popular projects over evidence-based priorities.
+G. GAPS AND RISKS
+
+DESIGN GAPS
+
+1. PBS Independence: PBS under Ministry of Planning; political influence on sensitive data.
+2. Evaluation Exemption: No mandatory evaluation; even mega-projects escape scrutiny.
+3. Data Standards: No national standards for administrative data quality.
+IMPLEMENTATION GAPS
+
+1. PSLM Delays: National PSLM 2019–20; 5+ years old; poverty data outdated.
+2. PC-IV Compliance: Completion reports years overdue for most projects.
+3. Research Utilization: PIDE reports rarely cited in policy documents.
+CAPACITY AND POLITICAL ECONOMY RISKS
+
+1. Evidence Threatening Power: Data may contradict political narratives; suppression risk.
+2. Capacity Constraints: PBS lacks resources for regular, quality surveys.
+3. Evaluation Resistance: Departments resist external evaluation fearing criticism.
+H. INTERVIEW ANGLES & CROSS-QUESTION TRAPS
+
+LIKELY PANEL QUESTIONS
+
+1. "What is evidence-based policymaking? How is Pakistan performing?"
+2. "What are the main constraints to EBPM in Pakistan's bureaucracy?"
+3. "How can administrative data be used for better policymaking?"
+4. "What role should think tanks play in government decision-making?"
+5. "Should all government programs be evaluated? What are the practical constraints?"
+SENSITIVE ANGLES TO HANDLE CAREFULLY
+
+• PBS Credibility: Acknowledge issues without appearing to question specific census results.
+• Political Interference: Frame as institutional design issue, not accusation.
+• Own Practice: Be ready to discuss how you use data in your work (E&T tax collection, property surveys).
+HOW THE ISSUE MAY BE REFRAMED BY THE PANEL
+
+• Panel may test whether you can distinguish evidence from anecdote in your own domain.
+• May ask you to cite data from your district — be prepared with Vehari statistics.
+• May challenge EBPM as "paralysis by analysis" — respond that evidence speeds good decisions.
+I. INTERVIEW POINTERS (SAFE USE)
+
+DEFENSIBLE TALKING POINTS
+
+1. Evidence-based policymaking is not optional for SDG monitoring — we need data to measure progress.
+2. BISP/Ehsaas NSER shows Pakistan can do evidence-based targeting when there's commitment.
+3. PBS needs independence through legislation — credibility of data is foundational.
+4. Administrative data (NADRA, FBR, E&T) is underutilized; integration can enable real-time policy.
+5. Evaluation is investment, not cost — learning from success and failure improves resource use.
+CRITICAL STATISTIC TO QUOTE
+
+• "Pakistan has data for only 60% of SDG indicators, and much of that data is 3–5 years old — evidence-based policymaking requires closing this data gap."
+POLICY REFERENCE TO CITE
+
+• "The BISP National Socio-Economic Registry (NSER) is Pakistan's best example of evidence-based targeting — covering 35 million households and enabling accurate beneficiary identification."

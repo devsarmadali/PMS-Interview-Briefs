@@ -1,0 +1,24 @@
+# PDF Generation CSS & Styling Rules (STRICTLY LOCKED)
+
+The following styling constraints MUST be explicitly observed, respected, and implemented in **all** current and future PDF generation scripts (`generate_*.js` or similar) within this project. 
+
+**Do NOT deviate from these properties. Do NOT modify them for "aesthetic" reasons unless specifically and explicitly overridden by the user.**
+
+## 1. Font Size (Strict 12pt Base)
+- **Base Body Font Size:** `12pt` (Never 14pt, never 10pt/11pt).
+- **Table / th / td / blockquote / code Font Size:** `11pt` or `12pt` maximum.
+- **Header Rendering:** proportionally sized (e.g. `h1` at 18pt, `h2` at 15pt).
+- Do not use pixel (`px`) sizes for print reliability. Always use `pt`.
+
+## 2. Text Opacity & Contrast (Absolute Black)
+- **Text Color:** Must be pure black (`color: #000;`).
+- Do NOT use `#333`, `#555`, `#666` or any greyscale hex codes for text.
+- **Borders:** Must be pure black (`border: 1px solid #000;`).
+
+## 3. Background Filling (Completely Transparent)
+- **Background Colors:** Must be completely transparent (`background-color: transparent;`).
+- Do NOT use grey or tinted background fills for blockquotes, code blocks, or table rows (`#f4f8fb`, `#f9f9f9`, etc. are strictly forbidden).
+- Puppeteer `printBackground` setting should generally be set to `false` in script configurations to ensure no unexpected backgrounds render.
+
+## Enforcement
+If you are an AI generating, updating, or debugging a PDF compilation script, you must inject or verify the presence of these exact constraints in the CSS block before concluding your task.

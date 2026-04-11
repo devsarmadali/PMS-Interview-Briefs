@@ -8,8 +8,8 @@ const md = require("markdown-it")({
 const puppeteer = require("puppeteer");
 
 // Paths
-const inputFile = path.join(__dirname, "../Islamic_Studies_Interview_Briefs.md");
-const outputFile = path.join(__dirname, "../Islamic_Studies_Interview_Briefs.pdf");
+const inputFile = path.join(__dirname, "../markdown/Islamic_Studies_Interview_Briefs.md");
+const outputFile = path.join(__dirname, "../pdfs/Islamic_Studies_Interview_Briefs.pdf");
 
 // Professional CSS Styling (Same as approved Subject Briefs style)
 const css = `
@@ -19,11 +19,11 @@ const css = `
     body {
         font-family: 'Open Sans', sans-serif;
         font-size: 12pt;
-        line-height: 1.5;
-        color: #1a1a1a;
+        line-height: 1.25;
+        color: #000;
         margin: 0;
         padding: 0;
-        background-color: #ffffff;
+        background-color: transparent;
     }
 
     /* Page Break Handling */
@@ -38,15 +38,15 @@ const css = `
     /* Headings */
     h1, h2, h3, h4, h5, h6 {
         font-family: 'Merriweather', serif;
-        color: #2c3e50;
+        color: #000;
         margin-top: 0.8em;
         margin-bottom: 0.3em;
         page-break-after: avoid;
     }
 
     h1 {
-        font-size: 22pt;
-        border-bottom: 2px solid #2c3e50;
+        font-size: 18pt;
+        border-bottom: 2px solid #000;
         padding-bottom: 0.3em;
         margin-top: 1em;
     }
@@ -55,18 +55,18 @@ const css = `
     }
 
     h2 {
-        font-size: 16pt;
-        border-bottom: 1px solid #3498db;
+        font-size: 15pt;
+        border-bottom: 1px solid #000;
         padding-bottom: 4px;
         margin-top: 1em;
-        color: #2980b9;
+        color: #000;
     }
 
     h3 {
-        font-size: 13pt;
+        font-size: 11pt;
         font-weight: 700;
         text-transform: uppercase;
-        color: #34495e;
+        color: #000;
         margin-top: 0.8em;
     }
 
@@ -75,11 +75,11 @@ const css = `
         font-weight: 700;
         margin-top: 1em;
         margin-bottom: 0.5em;
-        color: #2c3e50;
+        color: #000;
     }
 
     h5, h6 {
-        font-size: 11pt;
+        font-size: 9pt;
         margin-top: 0.5em;
     }
 
@@ -103,9 +103,9 @@ const css = `
     blockquote {
         font-family: 'Open Sans', sans-serif;
         font-style: italic;
-        color: #2c3e50;
+        color: #000;
         background: transparent; /* No fill */
-        border-left: 4px solid #3498db;
+        border-left: 4px solid #000;
         margin: 0.5em 0;
         padding: 0.5em 1em;
         font-size: 11pt;
@@ -121,7 +121,7 @@ const css = `
     }
 
     em {
-        color: #c0392b;
+        color: #000;
     }
 
     /* Code Blocks */
@@ -130,13 +130,13 @@ const css = `
         padding: 1px 3px;
         border-radius: 0;
         font-family: 'Courier New', monospace;
-        font-size: 10pt;
-        border: 1px solid #bdc3c7;
+        font-size: 11pt;
+        border: 1px solid #000;
     }
 
     /* Links */
     a {
-        color: #2980b9;
+        color: #000;
         text-decoration: none;
     }
     
@@ -167,15 +167,15 @@ const css = `
     }
     
     th, td {
-        border: 1px solid #bdc3c7;
+        border: 1px solid #000;
         padding: 8px 10px;
         text-align: left;
         vertical-align: top;
     }
     
     th {
-        background-color: #2c3e50;
-        color: white;
+        background-color: transparent;
+        color: #000;
         font-family: 'Merriweather', serif;
         font-weight: 700;
         font-size: 11pt;
@@ -184,17 +184,17 @@ const css = `
     }
     
     /* Removed alternating background for "no fill" look */
-    /* tbody tr:nth-child(even) { background-color: #f8f9fa; } */
+    /* tbody tr:nth-child(even) { background-color: transparent; } */
     
     td:first-child {
         font-weight: 600;
-        color: #34495e;
+        color: #000;
     }
 
     /* Cross-Links */
     p:last-child {
-        font-size: 10pt;
-        color: #7f8c8d;
+        font-size: 11pt;
+        color: #000;
     }
 </style>
 `;
@@ -240,7 +240,7 @@ const css = `
     await page.pdf({
       path: outputFile,
       format: "A4",
-      printBackground: true,
+      printBackground: false,
       displayHeaderFooter: true,
       headerTemplate: "<div></div>",
       footerTemplate: `
@@ -249,11 +249,11 @@ const css = `
                 </div>
             `,
       margin: {
-        top: "0.5in",
-        bottom: "0.5in",
-        left: "0.5in",
-        right: "0.5in",
-      },
+                top: '0.5in',
+                bottom: '0.5in',
+                left: '0.5in',
+                right: '0.5in'
+            },
     });
 
     await browser.close();

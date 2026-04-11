@@ -1,0 +1,33 @@
+4. PAKISTAN'S PROGRESS ON SDGS (SDG INDEX & INDICATORS)
+
+A. CONCEPTUAL OVERVIEW
+
+• Definition: SDG progress measurement uses the SDG Index (published by Sustainable Development Solutions Network) and official national data (PBS, PSLM) to track Pakistan's performance against 2030 targets.
+• Scope: The SDG Index provides an overall score (0–100) and goal-specific ratings (major challenges, significant challenges, moderate challenges, on track). National data provides indicator-level detail.
+• Interview Relevance: Panels expect candidates to know Pakistan's SDG ranking, trajectory (improving/declining), and specific goal-level performance. The 2024 decline in ranking is a critical talking point.
+B. CURRENT SITUATION (FACTS & STATS)
+
+SDG INDEX PERFORMANCE
+
+2019: 56.8; 122; —
+2020: 55.6; 134; Declined
+2021: 54.2; 129; Declined
+2022: 54.0; 125; Declined
+2023: 55.6; 129; Improved
+2024: 54.9; 134; Declined
+
+GOAL-LEVEL RATINGS (SDG INDEX 2024)
+
+Major Challenges (Red): SDG 2, 3, 4, 5, 6, 7, 9, 13, 16
+Significant Challenges (Orange): SDG 1, 8, 10, 11
+Moderate Challenges (Yellow): SDG 12, 15, 17
+On Track (Green): None
+
+KEY NATIONAL INDICATORS
+
+Poverty headcount (national poverty line), 21.9% (2018-19): 0% by 2030
+Multidimensional Poverty Index (MPI), 38.3% (2018-19): Reduce by half
+Stunting (under-5), 37.6% (PDHS 2017-18):  "Pakistan's SDG Index ranking fell from 129th (2023) to 134th (2024) — we are not converging toward 2030 targets."
+ONE POLICY REFERENCE TO CITE
+
+"Pakistan's Voluntary National Review 2022 acknowledged challenges but was criticized for lacking rigorous, independently verified data."
